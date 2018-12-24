@@ -1,5 +1,3 @@
-# Shared Clustering
-
 Shared Clustering is a tool that allows an advanced or expert genetic genealogist to extract more information -- and more useful information -- from [Ancestry DNA](http://www.ancestry.com) shared match lists. Rather than providing a single list of matches ordered only by the strength of the match, Shared Clustering divides that list into smaller clusters of matches that are likely related to each other. Knowing which matches are related to each other can often be a huge help in figuring out how those people are related to you, the test taker.
 
 ## Why cluster?
