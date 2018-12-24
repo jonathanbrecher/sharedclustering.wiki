@@ -16,7 +16,7 @@ Each cluster contains a group of people who are more similar to each other than 
 
 In most cases, a cluster represents a group of people who have some DNA segment shared among them. That makes sense. Clusters are built from the shared match lists reported by Ancestry, and Ancestry builds those lists from the DNA data.
 
-## Caveats
+### Caveats
 
 There can be exceptions, especially in small clusters, where the relations between cluster members are more complicated than sharing a single segment. There is also no guarantee even with a shared segment that the segment is [identical by descent](https://isogg.org/wiki/Identical_by_descent) (IBD). The segment could have been inherited from different sources, and simply [identical by state](https://isogg.org/wiki/Identical_by_state) (IBS). Clustering can't tell the difference.
 
