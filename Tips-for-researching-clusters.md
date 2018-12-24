@@ -8,7 +8,7 @@ You probably already know how some of your matches are related to you. Find the 
 
 Public trees, both linked and unlinked, can be a great source of easy information. Looks at the trees for names that you recognize. Look for names that you don't recognize, but which appear in several trees. Look for geographical locations that show up in several trees.
 
-Remember that while all members of a cluster likely share the same DNA segment, that does not mean that they all necessarily share the same common ancestors. A cluster could contain a mix of second cousins, fourth cousins, sixth cousins, etc. If a tree has some familiar names or locations, see if you can extend the tree earlier in time to find ancestors that are in your tree already. 
+Remember that while all members of a cluster likely share the same DNA segment, that does not mean that they all necessarily share the same common ancestors. A cluster could contain a mix of second cousins, fourth cousins, sixth cousins, etc. If a tree has some familiar names or locations, try creating a [quick and dirty tree](https://www.youtube.com/watch?v=UmOZXCxsqNU) to see if you can extend the tree earlier in time to find ancestors that are in your tree already. 
 
 # Send messages to the matches
 
