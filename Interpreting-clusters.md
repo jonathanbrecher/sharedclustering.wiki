@@ -11,6 +11,15 @@ First, because the matches within the overlap area share (at least) two DNA segm
 
 Second, if can can identify the common ancestor for you and the overlapping match, you know that the DNA segments represented by those two clusters coexisted in that ancestral pair. This is a GOLDEN tool for breaking through brickwalls. You don't know immediately whether the two segments codescended, both from the nth-great grandfather or grandmother, or whether they descended independently, one each from the paternal and maternal branches. That's a subject for further research!
 
+## Overlapping clusters with large overlap
+
+![Overlapping clusters with a large overlap](examples/overlapping-clusters-large-overlap.png)  
+**Overlapping clusters with a large overlap**
+
+Overlapping clusters with a large overlap tend to be much less useful than ones with small overlap. These clusters typically represent a largish segment shared among the matches in the overlap area, with the two non-overlapping clusters representing slightly smaller segments on the "left side" or the "right side" of the larger ones. In the example above, matches in the overlap area had shared centimorgans in the 25-30 cM range, while the rest were in the 20-25 cM range. 
+
+Clusters of this sort likely represent a long period of descent, giving time for the presumed original longer segment to get shorter in various ways on either end. Members of this sort of overlapping cluster likely are related through a single common line of descent. That's a big difference from the clusters with small overlap shown earlier. There may be a large spread of common ancestors for the matches within these clusters, with a single cluster possibly including a mix of third cousins through eighth or even more distant cousins.
+
 ## Sparse clusters
 
 ![A sparse 31 x 31 cluster](examples/sparse-cluster-31x31.png)  
