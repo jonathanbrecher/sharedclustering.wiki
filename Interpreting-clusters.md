@@ -1,5 +1,27 @@
 Part of the value in clustering is in the clusters themselves. You can learn a lot from looking at just the clusters. But you can learn even more when you start recognizing the relationships between clusters.
 
+## Overlapping clusters with small overlap
+
+![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png)  
+**Overlapping clusters with a small overlap**
+
+Clusters with a small overlap between them typically represent two distinct DNA segments, where the only matches with both segments are the ones in the overlap area. These are some of the most useful parts of a clustering analysis for several reasons.
+
+First, because the matches within the overlap area share (at least) two DNA segments with the test taker, they tend to have much higher total shared centimorgans. In the example above, nearly all of the matches have shared centimorgans in the 20-25 cM range -- except for the one match that overlaps both clusters. That one came in at 160 cM, comfortably in the second to third cousin range for this test taker. That's strong enough that you might have already identified the shared ancestor for that match. That's a huge help for identifying the two clusters that overlap. 
+
+Second, if can can identify the common ancestor for you and the overlapping match, you know that the DNA segments represented by those two clusters coexisted in that ancestral pair. This is a GOLDEN tool for breaking through brickwalls. You don't know immediately whether the two segments codescended, both from the nth-great grandfather or grandmother, or whether they descended independently, one each from the paternal and maternal branches. That's a subject for further research!
+
+## Sparse clusters
+
+![A sparse 31 x 31 cluster](examples/sparse-cluster-31x31.png)  
+**A sparse 31 x 31 cluster**
+
+Sparse clusters have a gray background filling out the square pattern behind a very non-square pattern of red. These clusters represent matches with an irregular pattern of overlapping shared DNA segments. Each member of the cluster overlaps with some of the others... But ALL of the cluster members match some of the others, making a valid cluster even if not a perfect one.
+
+Clusters of this sort can be interesting because they tend not to be obvious when looking at matches by hand. You may not have noticed this clusters before, even if you've been working with your matches for a while. For that reason, they might have some useful surprises.
+
+Sparse clusters may contain close or distant cousins. They can be useful if you can identify a few people in the cluster to give guidance on the rest.
+
 ## Simple perfect or nearly perfect clusters
 
 ![A perfect 8 x 8 cluster](examples/perfect-cluster-8x8.png)  
@@ -15,14 +37,3 @@ These clusters are very seducing. They look so good on the screen, they practica
 Unfortunately, very simple, fully isolated clusters tend to be the least useful as genealogical tools. For starters, these clusters are very easy to find by hand, so you very likely know about them already if you've been working with your DNA results for a while. If you look at the shared match list for any one of them, it will list all of the other members of the cluster very neatly with little other distraction.
 
 These clusters often represent distant cousins, with most recent common ancestors as far back as 8th-great-grandparents or older. You can learn a lot from these clusters, but only if you already have your tree extended that far back. Otherwise, it can be easiest to start somewhere else.
-
-## Sparse clusters
-
-![A sparse 31 x 31 cluster](examples/sparse-cluster-31x31.png)  
-**A sparse 31 x 31 cluster**
-
-Sparse clusters have a gray background filling out the square pattern behind a very non-square pattern of red. These clusters represent matches with an irregular pattern of overlapping shared DNA segments. Each member of the cluster overlaps with some of the others... But ALL of the cluster members match some of the others, making a valid cluster even if not a perfect one.
-
-Clusters of this sort can be interesting because they tend not to be obvious when looking at matches by hand. You may not have noticed this clusters before, even if you've been working with your matches for a while. For that reason, they might have some useful surprises.
-
-Sparse clusters may contain close or distant cousins. They can be useful if you can identify a few people in the cluster to give guidance on the rest.
