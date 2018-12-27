@@ -25,7 +25,9 @@ In the example above, there actually is a direct overlap between the two cluster
 ![Complex overlapping clusters](examples/overlapping-complex.png)  
 **Complex overlapping clusters**
 
-Clusters with a small overlap between them typically represent two distinct DNA segments, where the only matches with both segments are the ones in the overlap area. These are some of the most useful parts of a clustering analysis for several reasons.
+Sometimes clusters can overlap in complex ways. In this example with three large clusters, the top two clusters overlap with one match that shares 70 cM with the test taker. The bottom cluster is very irregular, with dense areas and sparse areas. The members of this cluster share between 20-34 cM with the test taker.
+
+The second and third clusters, however, overlap with three matches of 155, 553, and 105 cM. One of these overlaps with only the second cluster. The second one overlaps with the second and third clusters. The third one overlaps with all three clusters. This is a HUGE lead for interpreting the genealogical relations between the three clusters!
 
 ## Overlapping clusters with large overlap
 
