@@ -5,11 +5,27 @@ Part of the value in clustering is in the clusters themselves. You can learn a l
 ![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png)  
 **Overlapping clusters with a small overlap**
 
-Clusters with a small overlap between them typically represent two distinct DNA segments, where the only matches with both segments are the ones in the overlap area. These are some of the most useful parts of a clustering analysis for several reasons.
+Red overlap between clusters represents matches that share more than one DNA segment with the test taker. These are some of the most useful parts of a clustering analysis for several reasons.
 
 First, because the matches within the overlap area share (at least) two DNA segments with the test taker, they tend to have much higher total shared centimorgans. In the example above, nearly all of the matches have shared centimorgans in the 20-25 cM range -- except for the one match that overlaps both clusters. That one came in at 160 cM, comfortably in the second to third cousin range for this test taker. That's strong enough that you might have already identified the shared ancestor for that match. That's a huge help for identifying the two clusters that overlap. 
 
-Second, if can can identify the common ancestor for you and the overlapping match, you know that the DNA segments represented by those two clusters coexisted in that ancestral pair. This is a GOLDEN tool for breaking through brickwalls. You don't know immediately whether the two segments codescended, both from the nth-great grandfather or grandmother, or whether they descended independently, one each from the paternal and maternal branches. That's a subject for further research!
+Second, if can can identify the common ancestor for you and the overlapping match, you know that the DNA segments represented by those two clusters coexisted in that ancestral pair. This is a GOLDEN tool for breaking through brickwalls. You don't know immediately whether the two segments co-descended, both from the nth-great grandfather or grandmother, or whether they descended independently, one each from the paternal and maternal branches. That's a subject for further research!
+
+## Using gray background to highlight overlap
+
+![Overlapping clusters highlighted by gray background](examples/overlapping-clusters-small-overlap.png)  
+**Overlapping clusters highlighted by gray background**
+
+Gray background between clusters, or gray background shared between clusters, indicates clusters that are indirectly related. The gray background is also also a very useful part of cluster analysis -- and one of the most annoying because "indirectly related" could mean a lot of things. Small speckles of gray probably don't mean much. Large rectangles as shown here can indicate co-descent in the same way as red overlap.
+
+
+
+## Overlapping clusters with small overlap
+
+![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png)  
+**Overlapping clusters with a small overlap**
+
+Clusters with a small overlap between them typically represent two distinct DNA segments, where the only matches with both segments are the ones in the overlap area. These are some of the most useful parts of a clustering analysis for several reasons.
 
 ## Overlapping clusters with large overlap
 
