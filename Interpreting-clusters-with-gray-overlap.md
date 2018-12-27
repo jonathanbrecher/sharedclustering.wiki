@@ -23,4 +23,4 @@ The second and third clusters, however, overlap with three matches of 155, 553, 
 ![Very complex overlapping clusters](examples/overlapping-very-complex.png)  
 **Very complex overlapping clusters**
 
-Gray areas can be extremely complex. When you see an area like the one shown, you can know immediately that all of these clusters are from the same general area of your family tree. Beyond that... there's little to do but research each cluster one by one.
+Gray areas can be extremely complex. When you see an area like the one shown, you can know immediately that all of these clusters are from the same general area of your family tree. This pattern represents a set of DNA segments that co-descended, likely for many generations. Different descendants inherited different combinations of the various segments. Beyond that... there's little to do but research each cluster one by one. If you can identify the common ancestor between the test taker and even one match, you may have a good lead at the common ancestry of everyone.
