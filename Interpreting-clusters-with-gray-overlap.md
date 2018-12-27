@@ -1,3 +1,5 @@
+Overlap involving gray areas can be more difficult to interpret.
+
 ## Using gray background to highlight overlap
 
 ![Overlapping clusters highlighted by gray background](examples/overlapping-57x57.png)  
@@ -14,4 +16,11 @@ In the example above, there actually is a direct overlap between the two cluster
 
 Sometimes clusters can overlap in complex ways. In this example with three large clusters, the top two clusters overlap with one match that shares 70 cM with the test taker. The bottom cluster is very irregular, with dense areas and sparse areas. The members of this cluster share between 20-34 cM with the test taker.
 
-The second and third clusters, however, overlap with three matches of 155, 553, and 105 cM. One of these overlaps with only the second cluster. The second one overlaps with the second and third clusters. The third one overlaps with all three clusters. This is a HUGE lead for interpreting the genealogical relati
+The second and third clusters, however, overlap with three matches of 155, 553, and 105 cM. One of these overlaps with only the second cluster. The second one overlaps with the second and third clusters. The third one overlaps with all three clusters. This is a HUGE lead for interpreting the genealogical relations between clusters!
+
+## Very complex overlapping clusters
+
+![Very complex overlapping clusters](examples/overlapping-very-complex.png)  
+**Very complex overlapping clusters**
+
+Gray areas can be extremely complex. When you see an area like the one shown, you can know immediately that all of these clusters are from the same general area of your family tree. Beyond that... there's little to do but research each cluster one by one.
