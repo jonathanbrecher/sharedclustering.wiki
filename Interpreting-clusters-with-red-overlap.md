@@ -1,4 +1,4 @@
-The key to getting the most information out of a cluster analysis is understanding the various ways that clusters can overlap.
+The key to getting the most information out of a cluster analysis is understanding the various ways that clusters can overlap. Overlap is easiest to interpret when it involves the red areas of the clusters.
 
 ## Overlapping clusters with small overlap
 
