@@ -20,10 +20,10 @@ Gray background between clusters, or gray background shared between clusters, in
 
 In the example above, there actually is a direct overlap between the two clusters. The match at the overlap shared 33 cM with the test taker, while the other matches shared 20-25 cM. You can see the overlap a little bit, using the gray background as a hint to look for it.
 
-## Overlapping clusters with small overlap
+## Complex overlapping clusters
 
-![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png)  
-**Overlapping clusters with a small overlap**
+![Complex overlapping clusters](examples/overlapping-complex.png)  
+**Complex overlapping clusters**
 
 Clusters with a small overlap between them typically represent two distinct DNA segments, where the only matches with both segments are the ones in the overlap area. These are some of the most useful parts of a clustering analysis for several reasons.
 
