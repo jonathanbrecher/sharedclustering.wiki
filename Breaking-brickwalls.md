@@ -12,8 +12,16 @@ John had been working on his tree for a while, so he already knew a few of the p
 
 ![Mary Goodman clusters unlabeled](examples/goodman-brickwall-clusters-unlabeled.png) 
 
-## Cluster analysis
+## Labeling common ancestors
 
 The simplest step after a cluster analysis is simply looking at the public linked and unlinked trees for each match. He was able to combine that with the information he already had, and labeled the most recent common ancestors for several of the people in these clusters:
 
 ![Mary Goodman clusters labeled](examples/goodman-brickwall-clusters-labeled.png) 
+
+## Removing unrelated clusters
+
+With the common ancestors labeled, it's easy to see that the bottom few clusters include people who have common ancestors including Andrew Edwards and Susan Finch. Andrew and Susan are Mary's inlaws, so they won't be helpful in understanding Mary's ancestors, so they can be excluded for now.
+
+It's also easy to see the the top left cluster is associated only with clusters containing Henry Parker and Delilah Edwards as common ancestors. That top left cluster is NOT associated with the clusters containing Mary and her husband Joseph Edwards. Most likely this cluster is associated to the Parker branch, through Mary's son-in-law. The Parkers won't be helpful in understanding Mary's ancestors, so this cluster can also be excluded for now.
+
+![Mary Goodman clusters outliers](examples/goodman-brickwall-clusters-outliers.png) 
