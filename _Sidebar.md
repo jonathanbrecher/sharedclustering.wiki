@@ -4,4 +4,5 @@
   * [Clusters with red overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-red-overlap)
   * [Clusters with gray overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-gray-overlap)
   * [Isolated clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-isolated-clusters)
+  * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
