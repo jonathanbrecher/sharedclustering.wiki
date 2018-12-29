@@ -32,6 +32,8 @@ That leaves a small set of 32 matches in 5 clusters that might give some leads o
 
 Since clusters represent shared DNA segments, all we can say without more information is that any of these 32 people _might_ be related through one of Mary's ancestors. They also might be related through Mary's husband, or through Delilah's in-laws. The next step is to do research: Create quick and dirty trees, and contact these matches and hope that they respond with more information.
 
+Of these, clusters 3, 4 and cluster 5 are particularly interesting because they contain people who have Mary as one of their common ancestors. That means that these clusters couldn't be from the Parker branch. There's a 50/50 chance that each one of these clusters could be the Goodman clusters that John is looking for, and that will lead to Mary Goodman's unknown parents.
+
 As soon as even one match in a cluster is identified with ancestors related through Mary's husband or through Delilah's in-laws, that entire cluster can be excluded. Until then, everything is in play. Clustering can focus the research, but the research is still needed!
 
-![Edwards and Goodman clusters](examples/goodman-brickwall-clusters-edwards-goodman.png) 
+![Edwards and Goodman clusters](examples/goodman-brickwall-clusters-numbered.png) 
