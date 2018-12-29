@@ -1,6 +1,6 @@
 Dark stripes extending the entire height of the cluster diagram indicate very close relatives within about 600 cM or so.
 
-![Close relatives](examples/Close-relatives.png)  
+![Close relatives](examples/close-relatives.png)  
 **Close relatives**
 
 Very close relatives tend not to be helpful when interpreting clusters. Children and grandchildren contribute nothing to the analysis. Parents, aunts/uncles, and first cousins will each match half of the clusters. Grandparents, great aunts/uncles, and second cousins will each match a quarter of the clusters on average. That's better than nothing, of course. Just not a huge help.
