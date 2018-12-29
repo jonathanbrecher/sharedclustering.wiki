@@ -6,4 +6,5 @@
   * [Isolated clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-isolated-clusters)
   * [Close relatives](https://github.com/jonathanbrecher/sharedclustering/wiki/Close-relatives)
   * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
+* [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
