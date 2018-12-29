@@ -20,7 +20,7 @@ The simplest step after a cluster analysis is simply looking at the public linke
 
 ## Removing unrelated clusters
 
-With the common ancestors labeled, it's easy to see that the bottom few clusters include people who have common ancestors including Andrew Edwards and Susan Finch. Andrew and Susan are Mary's inlaws, so they won't be helpful in understanding Mary's ancestors, so they can be excluded for now.
+With the common ancestors labeled, it's easy to see that the bottom few clusters include people who have common ancestors including Andrew Edwards and Susan Finch. Andrew and Susan are Mary's in-laws, so they won't be helpful in understanding Mary's ancestors, so they can be excluded for now.
 
 It's also easy to see the the top left cluster is associated only with clusters containing Henry Parker and Delilah Edwards as common ancestors. That top left cluster is NOT associated with the clusters containing Mary and her husband Joseph Edwards. Most likely this cluster is associated to the Parker branch, through Mary's son-in-law. The Parkers won't be helpful in understanding Mary's ancestors, so this cluster can also be excluded for now.
 
@@ -28,8 +28,10 @@ It's also easy to see the the top left cluster is associated only with clusters 
 
 ## Edwards clusters
 
-That leaves a small set of 32 matches that might give some leads on Mary's parents. These clusters contain five matches with known MCRAs of either Mary and her husband or Mary's daughter Delilah and Delilah's husband.
+That leaves a small set of 32 matches in 5 clusters that might give some leads on Mary's parents. These clusters contain five matches with known MCRAs of either Mary and her husband or Mary's daughter Delilah and Delilah's husband.
 
-Since clusters represent shared DNA segments, all we can say without more information is that any of these 32 people _might_ be related through one of Mary's ancestors. They also might be related through Mary's husband, or through Delilah's inlaws. The next step is to do research: Create quick and dirty trees, and contact these matches and hope that they respond with more information.
+Since clusters represent shared DNA segments, all we can say without more information is that any of these 32 people _might_ be related through one of Mary's ancestors. They also might be related through Mary's husband, or through Delilah's in-laws. The next step is to do research: Create quick and dirty trees, and contact these matches and hope that they respond with more information.
+
+As soon as even one match in a cluster is identified with ancestors related through Mary's husband or through Delilah's in-laws, that entire cluster can be excluded. Until then, everything is in play. Clustering can focus the research, but the research is still needed!
 
 ![Edwards and Goodman clusters](examples/goodman-brickwall-clusters-edwards-goodman.png) 
