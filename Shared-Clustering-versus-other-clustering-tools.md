@@ -22,6 +22,10 @@ Ancestry does not normally include matches under 20 cM when displaying shared ma
 
 Shared Clustering can add the under-20 cM matches to the clusters formed from the stronger matches. To do that, it needs a complete download of all of your matches. A complete download can take a very long time, often as long as 12-24 hours. The time is worthwhile, though, as adding the under-20 cM matches will typically _triple_ the size of the clusters. This is another HUGE benefit when doing research!
 
+## Association between clusters
+
+In many cases, Shared Clustering can highlight how clusters are associated with each other. That gives a tremendous head start when doing research, knowing that common ancestors for several clusters are likely from all from the same general area of your family tree.
+
 ## Cost
 
 Shared Clustering is free to use, without restrictions.
