@@ -69,11 +69,17 @@ Unlinked trees always report a zero tree size.
 
 ![Correlated Clusters](output/correlated-clusters.png)
 
+If a row is correlated with other clusters, the numbers of those clusters (from the first column in the spreadsheet) will be shown in this column. 
 
+Two clusters are correlated (or associated) when you can read horizontally from one cluster and vertically from another cluster and find some red squares in the intersection. Those red squares outside of the main clusters indicate matches that could be part of both clusters. Another way to say the same thing is that the shared match lists for those people include shared matches that are included in both clusters. 
+
+There are lots of reasons that one match might appear in several clusters, and many of the reasons are unhelpful to a genetic genealogist. If one or two members of a cluster are correlated with another cluster, that probably doesn't mean much. Correlated clusters become interesting when many matches are correlated between the same clusters. In the example shown here, cluster 3 appears as a correlated cluster for several matches. That is probably worth some time for a researcher to investigate.
 
 ## Note
 
 ![Note](output/note.png)
+
+If you used the note feature on the Ancestry website to attach comments to your matches, those notes will be repeated here for convenience. This can save a lot of time when interpreting the clusters, since you have easy access to the research you have already completed.
 
 Clusters
 
