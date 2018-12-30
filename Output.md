@@ -81,6 +81,10 @@ There are lots of reasons that one match might appear in several clusters, and m
 
 If you used the note feature on the Ancestry website to attach comments to your matches, those notes will be repeated here for convenience. This can save a lot of time when interpreting the clusters, since you have easy access to the research you have already completed.
 
-Clusters
+## Clusters
 
 ![Matrix](output/matrix.png)
+
+The main part of the spreadsheet shows the clusters themselves. The clusters are shown as red squares arranged on the diagonal. Each red square includes a group of matches that are more similar -- based on the shared matches of each match -- to each other than to any of the other matches.
+
+More about the cluster output can be seen in the discussions of [Interpreting clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters).
