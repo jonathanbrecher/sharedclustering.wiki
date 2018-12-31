@@ -3,7 +3,6 @@ Isolated clusters are clusters that have no overlap with other clusters. In othe
 ## Sparse clusters
 
 ![A sparse 31 x 31 cluster](examples/sparse-cluster-31x31.png)  
-**A sparse 31 x 31 cluster**
 
 Sparse clusters have a gray background filling out the square pattern behind a very non-square pattern of red. These clusters represent matches with an irregular pattern of overlapping shared DNA segments. Each member of the cluster overlaps with some of the others... But ALL of the cluster members match some of the others, making a valid cluster even if not a perfect one.
 
@@ -14,10 +13,8 @@ Sparse clusters may contain close or distant cousins. They can be useful if you 
 ## Simple perfect or nearly perfect clusters
 
 ![A perfect 8 x 8 cluster](examples/perfect-cluster-8x8.png)  
-**A perfect 8 x 8 cluster**
 
-![A nearly perfect 16 x 16 cluster](examples/nearly-perfect-cluster-16x16.png)  
-**A nearly perfect 16 x 16 cluster**
+![A nearly perfect 16 x 16 cluster](examples/nearly-perfect-cluster-16x16.png) 
 
 The simplest clusters look like perfect or nearly perfect squares with little or no gray surrounding them. These clusters represent groups of matches where all or nearly all matches appear in the in the list of shared matches from nearly every other match. In most cases there is a single DNA segment shared almost exactly by all members of the cluster.
 
