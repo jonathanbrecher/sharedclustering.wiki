@@ -2,8 +2,7 @@ The key to getting the most information out of a cluster analysis is understandi
 
 ## Overlapping clusters with small overlap
 
-![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png)  
-**Overlapping clusters with a small overlap**
+![Overlapping clusters with a small overlap](examples/overlapping-clusters-small-overlap.png) 
 
 Red overlap between clusters represents matches that share more than one DNA segment with the test taker. These are some of the most useful parts of a clustering analysis for several reasons.
 
@@ -14,7 +13,6 @@ Second, if can can identify the common ancestor for you and the overlapping matc
 ## Overlapping clusters with large overlap
 
 ![Overlapping clusters with a large overlap](examples/overlapping-clusters-large-overlap.png)  
-**Overlapping clusters with a large overlap**
 
 Overlapping clusters with a large overlap tend to be much less useful than ones with small overlap. These clusters typically represent a largish segment shared among the matches in the overlap area, with the two non-overlapping clusters representing slightly smaller segments on the "left side" or the "right side" of the larger ones. In the example above, matches in the overlap area had shared centimorgans in the 25-30 cM range, while the rest were in the 20-25 cM range. 
 
