@@ -5,7 +5,7 @@
 * [Using the Shared Clustering application](https://github.com/jonathanbrecher/sharedclustering/wiki/Using-the-Shared-Clustering-application)
   * [Introduction tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Introduction-tab)
   * [Download tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Download-tab)
-  * [Correlation tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Correlation-tab)
+  * [Cluster tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Cluster-tab)
 * [Interpreting clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters)
   * [Clusters with red overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-red-overlap)
   * [Clusters with gray overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-gray-overlap)
