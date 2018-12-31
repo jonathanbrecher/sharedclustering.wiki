@@ -35,22 +35,36 @@ In general, you want to download as much data as possible. But downloading tens 
 
 **To repeat**: You want as much data as you can get. Really. The clustering cannot be harmed by having more data. The clustering _can_ be harmed by having less data or incomplete data.
 
-## Download completeness
-
-![Download completeness](download/download-completeness.png)
-
 ## Advanced options
 
 ![Advanced options](download/advanced-options.png)
+
+The advanced options are provided to give more control over the two default options for download completeness. If you change the values in the advanced options, then both of the two options for download completeness will be unselected.
+
+Adjusting the advanced options is rarely necessary. It's mainly useful for people with endogamy, who have hundreds of thousands of total matches and thousands of shared matches per match. It can take literally weeks to download that much data, so even tough it's not a good idea to limit the amount of data to be downloaded, sometimes it's necessary just to get something to work with at all.
 
 ### Number of tests to retrieve
 
 ![Number of tests to retrieve](download/number-of-tests.png)
 
+This value controls how many tests to retrieve, starting from the strongest match. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
+
 ### Highest shared match to retrieve
 
 ![Highest shared match to retrieve](download/highest-shared-match.png)
 
+This value controls how many shared matches should be retrieved for each match. 
+
+Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
+
+For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
+
+**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
+
 ### Progress bar
 
 ![Progress bar](download/progress-bar.png)
+
+The progress bar shows how much data has been downloaded. 
+
+Downloading progresses in two stages. First, all of the match names are downloaded. This is equivalent to paging through the matches on the Ancestry web site, 50 matches per page. After all of the match names have been downloaded, a second patch downloads the shared matches for each match. Unsurprisingly, the first stage is fairly quick, while most of the download time is spent downloading the shared matches.
