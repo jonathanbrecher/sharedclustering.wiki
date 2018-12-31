@@ -13,9 +13,9 @@ Go to the Download tab:
 
 ## Cluster
 
-Go to the Correlation tab:
+Go to the Cluster tab:
 
-![Download default](correlation/default.png)
+![Cluster default](cluster/default.png)
 
 1. Select the file that you just downloaded
 2. Select the file where you will save the correlated clusters.
