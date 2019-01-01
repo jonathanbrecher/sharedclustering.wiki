@@ -13,6 +13,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
   * [Clusters with gray overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-gray-overlap)
   * [Isolated clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-isolated-clusters)
   * [Close relatives](https://github.com/jonathanbrecher/sharedclustering/wiki/Close-relatives)
+  * [Distant matches](https://github.com/jonathanbrecher/sharedclustering/wiki/Distant-matches)
   * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
 * [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
