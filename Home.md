@@ -16,6 +16,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
   * [Distant matches](https://github.com/jonathanbrecher/sharedclustering/wiki/Distant-matches)
   * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
 * [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
+* [Caveats](https://github.com/jonathanbrecher/sharedclustering/wiki/Caveats)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
 * [Open Source](https://github.com/jonathanbrecher/sharedclustering/wiki/Open-Source)
 * [Payment](https://github.com/jonathanbrecher/sharedclustering/wiki/Payment)
@@ -37,9 +38,3 @@ In most cases, a cluster represents a group of people who have some DNA segment 
 Clusters are displayed visually as red squared in a spreadsheet, along with other identifying information about each match within the cluster:
 
 ![Clusters overview](examples/clusters-overview.png)
-
-### Caveats
-
-There can be exceptions, especially in small clusters, where the relations between cluster members are more complicated than sharing a single segment. There is also no guarantee even with a shared segment that the segment is [identical by descent](https://isogg.org/wiki/Identical_by_descent) (IBD). The segment could have been inherited from different sources, and simply [identical by state](https://isogg.org/wiki/Identical_by_state) (IBS). Clustering can't tell the difference.
-
-Fortunately, exceptions seem to be, well, exceptions. Most clusters do seem to highlight people who share a DNA segment, and are related through the the genealogical path taken by that segment
