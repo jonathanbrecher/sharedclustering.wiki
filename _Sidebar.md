@@ -14,6 +14,7 @@
   * [Distant matches](https://github.com/jonathanbrecher/sharedclustering/wiki/Distant-matches)
   * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
 * [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
+* [Caveats](https://github.com/jonathanbrecher/sharedclustering/wiki/Caveats)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
 * [Open Source](https://github.com/jonathanbrecher/sharedclustering/wiki/Open-Source)
 * [Payment](https://github.com/jonathanbrecher/sharedclustering/wiki/Payment)
