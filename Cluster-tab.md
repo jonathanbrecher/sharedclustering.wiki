@@ -68,37 +68,13 @@ The one case where it does make sense to reduce the cluster size is if you are w
 
 ![Lowest centimorgans to cluster](cluster/lowest-centimorgans-to-cluster.png)
 
-This value controls how many shared matches should be retrieved for each match. 
-
-Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
-
-For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
-
-**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
+This value is tied to the options for cluster completeness. As discussed above, there are really only two useful values here: 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
 
 ### Lowest centimorgans in shared matches
 
 ![Lowest centimorgans in shared matches](cluster/lowest-centimorgans-in-shared-matches.png)
 
-This value controls how many shared matches should be retrieved for each match. 
-
-Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
-
-For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
-
-**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
-
-### Lowest centimorgans in shared matches
-
-![Lowest centimorgans in shared matches](cluster/lowest-centimorgans-in-shared-matches.png)
-
-This value controls how many shared matches should be retrieved for each match. 
-
-Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
-
-For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
-
-**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
+This value controls which shared matches should be considered when generating clusters, and is also tied to the options for cluster completeness. As discussed above, there are really only two useful values here: 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
 
 ### Filter Test GUIDs to
 
