@@ -2,17 +2,17 @@ The Cluster tab lets you create cluster diagrams using the data that you downloa
 
 ![Cluster default](cluster/default.png)
 
-## Username and password
+## Saved data file
 
-![Username and password](download/username-password.png)
+![Saved data file](cluster/saved-data-file.png)
 
 You must enter your Ancestry DNA username and password and then click Sign In before using the rest of this tab.
 
 The username will be saved, and restored if you quit and relaunch the application. For security, your password will not be saved and must be entered when you need it.
 
-## Test name
+## Cluster output file
 
-![Test name](download/test-name.png)
+![Cluster output file](cluster/cluster-output-file.png)
 
 The test name lets you specify which test to download data from.
 
@@ -20,9 +20,9 @@ Some people have access to multiple tests, either because they manage tests for 
 
 For convenience, the number of matches in the test is shown to the right of the test name, after the test name is selected.
 
-## Download completeness
+## Cluster completeness
 
-![Download completeness](download/download-completeness.png)
+![Cluster completeness](cluster/cluster-completeness.png)
 
 There are three options for download completeness:
 
@@ -37,21 +37,34 @@ In general, you want to download as much data as possible. But downloading tens 
 
 ## Advanced options
 
-![Advanced options](download/advanced-options.png)
+![Advanced options](cluster/advanced-options.png)
 
 The advanced options are provided to give more control over the two default options for download completeness. If you change the values in the advanced options, then both of the two options for download completeness will be unselected.
 
 Adjusting the advanced options is rarely necessary. It's mainly useful for people with endogamy, who have hundreds of thousands of total matches and thousands of shared matches per match. It can take literally weeks to download that much data, so even tough it's not a good idea to limit the amount of data to be downloaded, sometimes it's necessary just to get something to work with at all.
 
-### Number of tests to retrieve
+### Minimum cluster size
 
-![Number of tests to retrieve](download/number-of-tests.png)
+![Minimum cluster size](download/minimum-cluster-size.png)
 
 This value controls how many tests to retrieve, starting from the strongest match. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
 
-### Highest shared match to retrieve
+### Lowest centimorgans to cluster
 
-![Highest shared match to retrieve](download/highest-shared-match.png)
+![Lowest centimorgans to cluster](cluster/lowest-centimorgans-to-cluster.png)
+
+This value controls how many shared matches should be retrieved for each match. 
+
+Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
+
+For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
+
+**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
+
+
+### Lowest centimorgans in shared matches
+
+![Lowest centimorgans in shared matches](cluster/lowest-centimorgans-in-shared-matches.png)
 
 This value controls how many shared matches should be retrieved for each match. 
 
