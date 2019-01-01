@@ -8,11 +8,11 @@ A complete clustering analysis produces output that is similar to the over-20 cM
 
 That takes a normal over-20 cM clustering analysis from this:
 
-![Clusters without distant matches](distant/just-custers.png)
+![Clusters without distant matches](distant/just-clusters.png)
 
 to this:
 
-![Clusters without distant matches](distant/including-under-20.png)
+![Clusters with distant matches](distant/including-under-20.png)
 
 Most people have a few hundred to a few thousand matches over 20 cM. Even though only some of the under-20 cM matches can be associated with the over-20 cM clusters, the complete clustering analysis typically includes triple the number of matches as in the over-20 cM clusters by themselves. This is a HUGE resource to the genetic genealogist researcher who has probably never looked at most of those matches before.
 
