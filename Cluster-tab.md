@@ -80,14 +80,14 @@ This value controls which shared matches should be considered when generating cl
 
 ![Filter Test GUIDs to](cluster/filter-test-guids-to.png)
 
-The progress bar shows how much data has been downloaded. 
+This section accepts a list of test guids, one per line, and creates a cluster diagram that contains only the matches with those guids. If you're interested in looking at several clusters that are spread out on your main cluster diagram, you can copy the test guids from your original clusters and paste them here. Reclustering in this way can be somewhat easier (and quicker!) than editing the spreadsheet by hand. 
 
-Downloading progresses in two stages. First, all of the match names are downloaded. This is equivalent to paging through the matches on the Ancestry web site, 50 matches per page. After all of the match names have been downloaded, a second patch downloads the shared matches for each match. Unsurprisingly, the first stage is fairly quick, while most of the download time is spent downloading the shared matches.
+Filtering the clusters to a smaller number of matches can also be helpful when investigating the under-20 cM matches, so that you are not overwhelmed by the huge number of low-strength matches in areas that you are not currently researching.
 
 ### Progress bar
 
 ![Progress bar](cluster/progress-bar.png)
 
-The progress bar shows how much data has been downloaded. 
+The progress bar shows the clustering. 
 
-Downloading progresses in two stages. First, all of the match names are downloaded. This is equivalent to paging through the matches on the Ancestry web site, 50 matches per page. After all of the match names have been downloaded, a second patch downloads the shared matches for each match. Unsurprisingly, the first stage is fairly quick, while most of the download time is spent downloading the shared matches.
+Clustering progresses in two or three stages. First, the software compares every pair of matches to find which ones are most similar. This stage takes the longest amount of time. Then the clusters are formed by grouping the most similar matches together. If you are clustering he under-20 cM matches, those will be added as a third stage before the cluster report is saved at the end.
