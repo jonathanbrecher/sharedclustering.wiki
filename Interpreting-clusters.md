@@ -12,7 +12,7 @@ A red color means that the the person in the column header is included in the sh
 
 A gray color means that the person in the column header is _not_ included in the shared match list between the test taker and the person in the row header, but both of those people _are_ included in the shared match list of some other person. 
 
-In short, a red color indicates two people who very likely share some DNA segment. A gray color indicates two people who do not share DNA directly between them, but likely do share DNA with a third person. A red color indicates people who are likely on the same line of descent. A gray color indicates people who might be on the same line of descent, or might be on two different lines of descent that are joined by marriage at some earlier generation in your tree.
+In short, a red color indicates two people who very likely share some DNA segment. A gray color indicates two people who do not share DNA directly between them, but likely do share DNA with the same third person. A red color indicates people who are likely on the same line of descent. A gray color indicates people who might be on the same line of descent, or might be on two different lines of descent that are joined by marriage at some earlier generation in your tree.
 
 ## Examples
 
