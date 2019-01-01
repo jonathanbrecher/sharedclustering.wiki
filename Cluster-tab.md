@@ -6,34 +6,49 @@ The Cluster tab lets you create cluster diagrams using the data that you downloa
 
 ![Saved data file](cluster/saved-data-file.png)
 
-You must enter your Ancestry DNA username and password and then click Sign In before using the rest of this tab.
+The saved data file is the file that you saved previously using the [Download tab](Download-tab). You can type the path to the file or click the Select button to choose it from disk.
 
-The username will be saved, and restored if you quit and relaunch the application. For security, your password will not be saved and must be entered when you need it.
+This field will be saved and restored if you relaunch the application.
 
 ## Cluster output file
 
 ![Cluster output file](cluster/cluster-output-file.png)
 
-The test name lets you specify which test to download data from.
+This is the name of the file that will contain the cluster analysis. You can type the path to the file or click the Select button to choose a location to save the file on disk.
 
-Some people have access to multiple tests, either because they manage tests for several people or because other tests have been shared with them. If you only have access to one test, that will be the only option. 
-
-For convenience, the number of matches in the test is shown to the right of the test name, after the test name is selected.
+This field will be saved and restored if you relaunch the application.
 
 ## Cluster completeness
 
 ![Cluster completeness](cluster/cluster-completeness.png)
 
-There are three options for download completeness:
+There are three options for cluster completeness:
 
-* Fast but incomplete (fourth cousin matches or higher &#x2014; usually 10 minutes or less)
-* Slow and complete (all matches &#x2014; usually at least several hours)
+* Very close relatives only (90 cM and greater)
+* All visible shared matches (20 cM and greater)
+* Complete (6 cM and greater)
 
-In general, you want to download as much data as possible. But downloading tens of thousands of matches can take a long time. Downloading just the fourth cousin matches is faster than downloading everything.
+###  Very close relatives only (90 cM and greater)
 
-**Recommendation**: First, download just the fourth cousin matches quickly. Then start a new download to download all matches to a separate file. You can get a lot of information from clustering the fourth cousin matches while waiting for the rest of the data to download, then repeat the clustering when you have all of the data.
+The first option isn't terribly useful. Most people have relative few very close relatives. You probably have spent a lot of time looking at your close relatives already, and you won't learn much from clustering only your close relatives. This option is provided mainly as an easy way to start clustering, where you can see how the clusters match what you already know.
 
-**To repeat**: You want as much data as you can get. Really. The clustering cannot be harmed by having more data. The clustering _can_ be harmed by having less data or incomplete data.
+### All visible shared matches (20 cM and greater)
+
+**The second option is the workhorse of cluster analysis.** If you've been working with your DNA matches for a while, you may already have some idea which of your shared cousin matches seem to "go together". This level of cluster analysis should show you a lot that looks familiar to you, while also giving insights that you haven't thought of before.
+
+### Complete (6 cM and greater)
+
+The third option is the researcher's delight. Ancestry doesn't show shared matches below 20 cM on their website, and most people have tens of thousands of them. The weak matches only show up in a few places, for example in DNA Circles. They will also sometimes appear as search results if you search your matches by last name and the match has an accurate tree linked to their test results. Hardly anyone has looked at even a small fraction of their matches below 20 cM.
+
+But the low strength matches can have incredibly useful information! There's nothing magical about the 20 cM cutoff used by Ancestry. You can have third cousins far below 20 cM. You can also have eighth cousins far above 20 cM. A clustering diagram groups matches based on similarity without regard to the happenstance of the strength of the match.
+
+A complete clustering analysis produces output that is similar to the over-20 cM cluster, but then goes a step further by adding the matches under 20 cM into the clusters where they belong. Because Ancestry does not show the under-20 cM shared matches, those matches do not contribute to the nice square clusters lined up along the diagonal. Instead, the clusters are more spread out, with the associated under-20 cM matches added above and below each one.
+
+Most people have a few hundred to a few thousand matches over 20 cM. Even though only some of the under-20 cM matches can be associated with the over-20 cM clusters, the complete clustering analysis typically includes _triple_ the number of matches as in the over-20 cM clusters by themselves. This is a HUGE resource to the genetic genealogist researcher who has probably never looked at most of those matches before.
+
+The are only a few drawbacks to the complete analysis that prevent it from being the preferred clustering option. The first is obvious, but bears stating: You can't cluster data until you have downloaded that data, and downloading all matches can take a very long time. Also, the sheer amount of data can make the complete clustering report a little overwhelming. And the non-square clusters make it a little more difficult to interpret the clusters if you're not already familiar with what you're looking at. 
+
+But in terms of useful data, nothing beats the complete analysis.
 
 ## Advanced options
 
