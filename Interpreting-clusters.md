@@ -41,3 +41,9 @@ The values in the range of 0...1 are shown in shades of gray. The ones in the ra
 Note that the correlations are not symmetric. Even if every shared match list that includes Amy also includes Bill, that does _not_ guarantee that every shared match list that includes Bill also includes Amy.
 
 This asymmetry can be seen most clearly for [very close relatives](Close-relatives) such as parents. If your mother has been tested, then every maternal match also includes your mother in their shared matches. But if Cindy is one of your maternal relatives, then she may be included in only a very small fraction of the match lists that include your mother. This results in very dark vertical red stripes in the columns for close relatives, but very light horizontal stripes for in the rows.
+
+### OK, but why those numbers?
+
+Mostly, just "because". I tried a lot of different ways to measure the correlation between matches. I've left some of the failed attempts visible in the source code so that other people can think about different approaches. I went with the approach that produced the clusters that I thought looked the best. 
+
+Deciding what clusters looked the best is also a judgement call. In general, I looked for a smaller number of larger clusters, ideally with the associated clusters near each other on the cluster diagram. There are lots of different ways to make valid clusters, since many matches could be included in more than one cluster. There isn't a single correct answer.
