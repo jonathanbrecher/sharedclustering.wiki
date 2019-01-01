@@ -45,7 +45,7 @@ Adjusting the advanced options is rarely necessary. It's mainly useful for peopl
 
 ### Minimum cluster size
 
-![Minimum cluster size](download/minimum-cluster-size.png)
+![Minimum cluster size](cluster/minimum-cluster-size.png)
 
 This value controls how many tests to retrieve, starting from the strongest match. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
 
@@ -61,6 +61,17 @@ For tests with endogamy, each match may have thousands of shared matches, making
 
 **Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
 
+### Lowest centimorgans in shared matches
+
+![Lowest centimorgans in shared matches](cluster/lowest-centimorgans-in-shared-matches.png)
+
+This value controls how many shared matches should be retrieved for each match. 
+
+Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
+
+For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
+
+**Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
 
 ### Lowest centimorgans in shared matches
 
@@ -74,9 +85,9 @@ For tests with endogamy, each match may have thousands of shared matches, making
 
 **Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
 
-### Progress bar
+### Filter Test GUIDs to
 
-![Progress bar](download/progress-bar.png)
+![Filter Test GUIDs to](download/filter-test-guids-to.png)
 
 The progress bar shows how much data has been downloaded. 
 
