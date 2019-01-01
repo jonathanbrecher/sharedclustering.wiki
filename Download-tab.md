@@ -1,6 +1,6 @@
-The Download tab lets you download data from Ancestry. You need to download your data before you can cluster it on your local computer.
+The Cluster tab lets you create cluster diagrams using the data that you downloaded from Ancestry.
 
-![Download default](download/default.png)
+![Cluster default](download/default.png)
 
 ## Username and password
 
