@@ -87,7 +87,15 @@ For tests with endogamy, each match may have thousands of shared matches, making
 
 ### Filter Test GUIDs to
 
-![Filter Test GUIDs to](download/filter-test-guids-to.png)
+![Filter Test GUIDs to](cluster/filter-test-guids-to.png)
+
+The progress bar shows how much data has been downloaded. 
+
+Downloading progresses in two stages. First, all of the match names are downloaded. This is equivalent to paging through the matches on the Ancestry web site, 50 matches per page. After all of the match names have been downloaded, a second patch downloads the shared matches for each match. Unsurprisingly, the first stage is fairly quick, while most of the download time is spent downloading the shared matches.
+
+### Progress bar
+
+![Progress bar](cluster/progress-bar.png)
 
 The progress bar shows how much data has been downloaded. 
 
