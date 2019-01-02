@@ -18,6 +18,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 * [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
 * [Caveats](https://github.com/jonathanbrecher/sharedclustering/wiki/Caveats)
 * [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
+* [Clustering algorithm](https://github.com/jonathanbrecher/sharedclustering/wiki/Clustering-algorithm)
 * [Open Source](https://github.com/jonathanbrecher/sharedclustering/wiki/Open-Source)
 * [Payment](https://github.com/jonathanbrecher/sharedclustering/wiki/Payment)
 
