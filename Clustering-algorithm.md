@@ -30,3 +30,13 @@ The first step in a clustering algorithm is converting the textual shared match 
 Shared Clustering creates its correlation matrix by taking each shared match in order, starting with the strongest match, and assigning each match a sequential index in the range 0 . . . _n_, where _n_ is the number of matches.
 
 Each match is then assigned an _n_-dimensional array representing some information about each of the other matches.
+
+One simple approach would be to populate the _x_-th position array with a value of 1 if the _x_-th match is included in the shared match list, and 0 otherwise. Shared Clustering does not use this approach.
+
+Shared Clustering works by looking at the _frequency_ of how often each pair of matches appear together in the same match list. The vector is populated with that frequency, on scale from 0 to 1. 
+
+Consider two matches, Amy and Bill. If Amy and Bill never ever appear in the same shared match list, then they are correlated with a frequency of 0. Zero values are shown as blanks in the cluster output.
+
+If every shared match list that includes Amy also includes Bill, then they are correlated with a frequency of 1. If half of the shared match lists that include Amy also include Bill, then they are correlated with a frequency of 0.5, and so on.
+
+There are many other ways to build a correlation matrix. Some of them were tried and rejected because they produced worse results. Others might be better. It is possible to build the correlation matrix in different ways without invalidating the overall approach to clustering.
