@@ -46,3 +46,11 @@ There are many other ways to build a correlation matrix. Some of them were tried
 As there are many ways to build a correlation matrix, so are there many ways to compare _n_-dimensional arrays. These are most often considered as distance measures, where two vectors have the greatest similarity when the distance between them is smallest. Common distance measures include the [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance), the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry), and many others.
 
 Shared Clustering uses a modified version of Euclidean distance, considering only those values in the range 1 . . . 2, but downweighted by the total overlap between the vectors including all values. This builds clusters that maximize members that are present in the same shared match lists (values in the range 1 . . . 2) while simultaneously encouraging clusters that are as large as possible.
+
+## Clustering
+
+Finally, just are there are many ways to build a correlation matrix and many ways to calculate similarity, so are there many ways to perform clustering. Shared Clustering uses a variation of [hierarchical agglomerative clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) that only considers the two edges of each intermediate cluster when performing agglomeration rather than their centroids. As above, both of those algorithms (and several others) were considered and evaluated, with the centroid approach disfavored because its results were not as aesthetic as when using the edge points.
+
+## Source code
+
+All of these computational methods are exposed in the Open Source source code for Shared Clustering, so that they can be evaluated (and possibly improved upon) by anyone who cares to work on them.
