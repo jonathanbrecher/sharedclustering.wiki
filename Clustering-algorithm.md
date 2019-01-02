@@ -40,3 +40,9 @@ Consider two matches, Amy and Bill. If Amy and Bill never ever appear in the sam
 If every shared match list that includes Amy also includes Bill, then they are correlated with a frequency of 1. If half of the shared match lists that include Amy also include Bill, then they are correlated with a frequency of 0.5, and so on.
 
 There are many other ways to build a correlation matrix. Some of them were tried and rejected because they produced worse results. Others might be better. It is possible to build the correlation matrix in different ways without invalidating the overall approach to clustering.
+
+## Similarity
+
+As there are many ways to build a correlation matrix, so are there many ways to compare _n_-dimensional arrays. These are most often considered as distance measures, where two vectors have the greatest similarity when the distance between them is smallest. Common distance measures include the [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance), the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry), and many others.
+
+Shared Clustering uses a modified version of Euclidean distance, considering only those values in the range 1 . . . 2, but downweighted by the total overlap between the vectors including all values. This builds clusters that maximize members that are present in the same shared match lists (values in the range 1 . . . 2) while simultaneously encouraging clusters that are as large as possible.
