@@ -1,4 +1,5 @@
-* [Introduction](https://github.com/jonathanbrecher/sharedclustering/wiki)
+* [Introduction](/sharedclustering/wiki)
+* [Introduction](/wiki)
 * [System requirements](https://github.com/jonathanbrecher/sharedclustering/wiki/System-requirements)
 * [Quick start](https://github.com/jonathanbrecher/sharedclustering/wiki/Quick-start)
 * [Output](https://github.com/jonathanbrecher/sharedclustering/wiki/Output)
