@@ -1,5 +1,9 @@
-<span style="color:red">test</span><font color="red">test</font>
+```diff
+- Downloading is currently disabled pending some sort of acknowledgement
+- from Ancestry that this tool will not overload or otherwise harm their website.
 
+- Clustering can still be performed on m_*.csv and icw_*.csv files from DNAGedcom.
+```
 The Download tab lets you download data from Ancestry. You need to download your data before you can cluster it on your local computer.
 
 ![Cluster default](download/default.png)
