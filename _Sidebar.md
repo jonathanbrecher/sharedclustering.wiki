@@ -1,22 +1,22 @@
-* [[Introduction]]
+* [[Introduction|Home]]
 * [[Download]]
 * [[Quick start]]
-* [Output](https://github.com/jonathanbrecher/sharedclustering/wiki/Output)
-* [Tips for researching clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Tips-for-researching-clusters)
-* [Using the Shared Clustering application](https://github.com/jonathanbrecher/sharedclustering/wiki/Using-the-Shared-Clustering-application)
-  * [Introduction tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Introduction-tab)
-  * [Download tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Download-tab)
-  * [Cluster tab](https://github.com/jonathanbrecher/sharedclustering/wiki/Cluster-tab)
-* [Interpreting clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters)
-  * [Clusters with red overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-red-overlap)
-  * [Clusters with gray overlap](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-clusters-with-gray-overlap)
-  * [Isolated clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Interpreting-isolated-clusters)
-  * [Close relatives](https://github.com/jonathanbrecher/sharedclustering/wiki/Close-relatives)
-  * [Distant matches](https://github.com/jonathanbrecher/sharedclustering/wiki/Distant-matches)
-  * [Endogamy](https://github.com/jonathanbrecher/sharedclustering/wiki/Endogamy)
-* [Breaking brickwalls](https://github.com/jonathanbrecher/sharedclustering/wiki/Breaking-brickwalls)
-* [Caveats](https://github.com/jonathanbrecher/sharedclustering/wiki/Caveats)
-* [Shared Clustering versus other clustering tools](https://github.com/jonathanbrecher/sharedclustering/wiki/Shared-Clustering-versus-other-clustering-tools)
-* [Clustering algorithm](https://github.com/jonathanbrecher/sharedclustering/wiki/Clustering-algorithm)
-* [Open Source](https://github.com/jonathanbrecher/sharedclustering/wiki/Open-Source)
-* [Payment](https://github.com/jonathanbrecher/sharedclustering/wiki/Payment)
+* [[Output]]
+* [[Tips for researching clusters]]
+* [[Using the Shared Clustering application]]
+  * [[Introduction tab]]
+  * [[Download tab]]
+  * [[Cluster tab]]
+* [[Interpreting clusters]]
+  * [[Clusters with red overlap|Interpreting clusters with red overlap]]
+  * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
+  * [[Isolated clusters|Interpreting isolated clusters]]
+  * [[Close relatives]]
+  * [[Distant matches]]
+  * [[Endogamy]]
+* [[Breaking brickwalls]]
+* [[Caveats]]
+* [[Shared Clustering versus other clustering tools]]
+* [[Clustering algorithm]]
+* [[Open Source]]
+* [[Payment]]
