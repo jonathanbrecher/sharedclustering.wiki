@@ -1,6 +1,8 @@
 Shared Clustering is a tool that allows an advanced or expert genetic genealogist to extract more information -- and more useful information -- from [Ancestry DNA](http://www.ancestry.com) shared match lists. Rather than providing a single list of matches ordered only by the strength of the match, Shared Clustering divides that list into smaller clusters of matches that are likely related to each other. Knowing which matches are related to each other can often be a huge help in figuring out how those people are related to you, the test taker.
 
 * [[Introduction|Home]]
+  * [[Why cluster?]]
+  * [[Caveats]]
 * [[Download]]
 * [[Quick start]]
 * [[The saved cluster diagram]]
@@ -23,14 +25,6 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 * [[Open Source]]
 * [[Technical support]]
 * [[Payment]]
-
-## Why cluster?
-
-Clustering is a tool, one of many ways that a researcher can hone in on information that they are trying to find. Clustering does not answer genealogical questions on its own. It does, however, provide some extremely focused guidance for further research.
-
-Many people have match lists at Ancestry containing thousands, tens of thousands, or even hundreds of thousands of matches. A dedicated researcher could review thousands of matches individually, given enough time. No human can review hundreds of thousands of matches by hand. A cluster of a few dozen matches is something that anyone can look at easily.
-
-Clusters are most important because a researcher cannot predict where the next lead will come from. The last member of a cluster might be the one person who inherited a family bible from the 1700s. Several members of a cluster might have public trees that share ancestors with the same unusual family name. Or they might share ancestors with family names that vary by spelling, where the similarities are obvious only when you look at them next to each other. Proving the links can be harder... but there's nothing to prove until you find the links in the first place.
 
 ## What is a cluster?
 
