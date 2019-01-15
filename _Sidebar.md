@@ -1,5 +1,5 @@
 * [[Introduction|Home]]
-  * [[Why cluster?]]
+  * [[Why cluster?|Why cluster]]
   * [[Caveats]]
 * [[Download]]
 * [[Quick start]]
