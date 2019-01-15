@@ -1,6 +1,6 @@
-* [Introduction](https://github.com/jonathanbrecher/sharedclustering/wiki)
-* [Download](https://github.com/jonathanbrecher/sharedclustering/wiki/Download)
-* [Quick start](https://github.com/jonathanbrecher/sharedclustering/wiki/Quick-start)
+* [[Introduction]]
+* [[Download]]
+* [[Quick start]]
 * [Output](https://github.com/jonathanbrecher/sharedclustering/wiki/Output)
 * [Tips for researching clusters](https://github.com/jonathanbrecher/sharedclustering/wiki/Tips-for-researching-clusters)
 * [Using the Shared Clustering application](https://github.com/jonathanbrecher/sharedclustering/wiki/Using-the-Shared-Clustering-application)
