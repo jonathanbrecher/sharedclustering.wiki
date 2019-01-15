@@ -3,7 +3,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 * [[Introduction|Home]]
 * [[Download]]
 * [[Quick start]]
-* [[Output]]
+* [[The saved cluster diagram]]
 * [[Tips for researching clusters]]
 * [[Using the Shared Clustering application]]
   * [[Introduction tab]]
