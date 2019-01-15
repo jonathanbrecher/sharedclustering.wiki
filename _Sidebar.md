@@ -19,4 +19,5 @@
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
 * [[Open Source]]
+* [[Technical support]]
 * [[Payment]]
