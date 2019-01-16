@@ -10,4 +10,22 @@ I'm sure it's possible to download data from Ancestry in a way that would not be
 
 Ancestry has far more match data than anyone other site, so I've focused on them. But other sites do have data also. It would be great to be able to download from other sites. 
 
-See [AncestryTestsRetriever.cs](https://github.com/jonathanbrecher/sharedclustering/blob/master/Models/AncestryTestsRetriever.cs) and [https://github.com/jonathanbrecher/sharedclustering/blob/master/Models/AncestryMatchesRetriever.cs](AncestryMatchesRetriever.cs) for simple stubs that could be extended to other sources
+See [AncestryTestsRetriever.cs](https://github.com/jonathanbrecher/sharedclustering/blob/master/Models/AncestryTestsRetriever.cs) and [AncestryMatchesRetriever.cs](https://github.com/jonathanbrecher/sharedclustering/blob/master/Models/AncestryMatchesRetriever.cs) for simple stubs that could be extended to other sources
+
+## Other matrix builders
+
+Building an adjacency matrix is the first step in generating clusters. There are lots of ways to populate an adjacency matrix. The default in Shared Clustering is pretty good. Can you do better?
+
+See the [MatrixBuilders](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/MatrixBuilders) directory for a couple of examples and an interface that could be extended to different implementations.
+
+## Other distance metrics
+
+Just there are many ways to populate an adjacency matrix, so are there lots of ways to measure the similarity (or distance) between two rows in that matrix.
+
+See the [Distance](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/Distance) directory for several experiments at measuring the distance between matches. Many of those produce subtly different results that aren't clearly better. Can you find one that produces better output?
+
+## Identifying clusters
+
+Humans are good at identifying clusters by sight. Computers, not so much -- especially when clusters have fuzzy edges and when several clusters overlap. The algorithm used by Shared Clustering to identify primary clusters is 'adequate' but honestly not much better than that. There is a lot of room for improvement here.
+
+See the [PrimaryClusterFinders](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/PrimaryClusterFinders) directory for the current algorithm and an interface that could be extended to better implementations.
