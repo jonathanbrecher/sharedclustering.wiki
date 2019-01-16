@@ -22,6 +22,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 * [[Caveats]]
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
+* [[Shared Clustering vs others]]
 * [[Open Source]]
 * [[Help needed!|Help needed]]
 * [[Technical support]]
