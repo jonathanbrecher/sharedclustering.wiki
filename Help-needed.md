@@ -29,3 +29,19 @@ See the [Distance](https://github.com/jonathanbrecher/sharedclustering/tree/mast
 Humans are good at identifying clusters by sight. Computers, not so much -- especially when clusters have fuzzy edges and when several clusters overlap. The algorithm used by Shared Clustering to identify primary clusters is 'adequate' but honestly not much better than that. There is a lot of room for improvement here.
 
 See the [PrimaryClusterFinders](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/PrimaryClusterFinders) directory for the current algorithm and an interface that could be extended to better implementations.
+
+## New types of output
+
+Shared Clustering produces its cluster diagrams in *.xlss format that is native to Microsoft Excel and can be read by most other spreadsheet applications. It's a pretty good way to view this data. There aren't many other ways to view thousands of rows and columns at one time.
+
+What other output format would you like to see? I'm not sure that HTML could handle the display of a matrix that is thousands of cells on a side... but I haven't tried it either. Does someone want to take a shot?
+
+See the [https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/CorrelationWriters](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/CorrelationWriters) for the current *.xlsx writer and an interface that could be used as the basis for other output.
+
+## Interpretation
+
+Clusters come in various 'shapes' that may have physical meaning. Some interpretations are included in this documentation. Can you figure out the meaning of any other cluster shapes, so that other people can learn more about their results?
+
+## Macintosh version, Linux version
+
+Shared clustering is currently available only for Windows. There's no reason the same couldn't be done on other platforms. The algorithms are pretty much straight math, and should translate cleanly. You'd simply need to wrap a user interface around it.
