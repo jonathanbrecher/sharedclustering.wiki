@@ -19,6 +19,7 @@
 * [[Breaking brickwalls]]
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
+* [[Shared Clustering vs others]]
 * [[Open Source]]
 * [[Help needed!|Help needed]]
 * [[Technical support]]
