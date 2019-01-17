@@ -22,5 +22,5 @@
 * [[Shared Clustering vs others]]
 * [[Open Source]]
 * [[Help needed!|Help needed]]
-* [[Technical support]]
+* [[Technical support / User group|Technical support]]
 * [[Payment]]
