@@ -1,4 +1,12 @@
-Here are some comments about Shared Clustering provided by others, with some _slight_ editing (typically for length or to fix obvious typos). Most recent on top.
+Here are some comments about Shared Clustering provided by others, with some _slight_ editing typically for length or to fix obvious typos. 
+
+These are personal opinions of someone else. Your mileage may vary!
+
+Most recent on top.
+
+
+
+* What I like best about it is the great explanation of how it works, which greatly simplifies interpretation of results and spotting of potential errors. It is also nice that the output is in a spreadsheet, which precludes unreadable graphs with too many names.  *- T. S.*
 
 * Not 3 minutes, I need a stopwatch to tell you how fast it completed. *- S. B.*
 
