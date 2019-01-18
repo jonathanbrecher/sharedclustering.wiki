@@ -6,6 +6,18 @@ Shared Clustering is a Windows application. It requires a Windows system to run.
 
 Shared Clustering is distributed using Microsoft [ClickOnce](https://en.wikipedia.org/wiki/ClickOnce) technology. That means that it will connect to the internet when you launch it to check for updates, and it will automatically download an update if it finds one.
 
+### Security warning during installation
+
+Because Shared Clustering is not a signed using Windows Authenticode Code Signing, a security warning will be shown during installation. That warning will look something like this (exact content will vary based on your version of Windows):
+
+![Security warning during installation](downloading/security-warning.png)
+
+It would cost [several hundred dollars per year](https://www.google.com/search?q=windows+authenticode+code+signing+certificate) to turn off that warning. I'm not in a hurry to spend money on an application that everyone can use for free.
+
+Plus, buying the certificate accomplishes _nothing_ beyond turning off the warning. The warning is correct in general. Downloading software from the Internet indeed can potentially harm your computer. That's true whether the installer displays the warning or not. 
+
+I know that I'm trustworthy. If you're technically inclined, you can download the source code and build your own application and bypass the installer completely. For everyone else, if you don't already trust me then you certainly shouldn't trust anything I say that tries to convince you otherwise.
+
 ### What about a Macintosh version? A Linux version?
 
 Right now, Shared Clustering is only available for Windows. Sorry. However, Shared Clustering is also Open Source. I think it would be great if someone would like to take the source code and compile it into a Macintosh or Linux (or any other) version.
