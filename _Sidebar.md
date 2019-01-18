@@ -1,7 +1,7 @@
 * [[Introduction|Home]]
   * [[Why cluster?|Why cluster]]
   * [[Caveats]]
-* [[Download]]
+* [[System requirements]]
 * [[Quick start]]
 * [[The saved cluster diagram]]
 * [[Tips for researching clusters]]
