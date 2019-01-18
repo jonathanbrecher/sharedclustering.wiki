@@ -11,3 +11,5 @@ Most recent on top.
 * Not 3 minutes, I need a stopwatch to tell you how fast it completed. *- S. B.*
 
 * I was able to confirm about 10 new matches that I hadn't previously been able to because of the way it groups and exposes common matches. *- A. C.*
+
+* I pinned down the fourth maternal cluster this past week *- Cathy Meder-Dempsey, [Opening Doors in Brick Walls](https://openingdoorsinbrickwalls.wordpress.com/2019/01/11/returning-to-blogging-in-the-new-year-refreshed-and-excited/) blog*
