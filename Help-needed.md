@@ -36,7 +36,7 @@ Shared Clustering produces its cluster diagrams in *.xlss format that is native 
 
 What other output format would you like to see? I'm not sure that HTML could handle the display of a matrix that is thousands of cells on a side... but I haven't tried it either. Does someone want to take a shot?
 
-See the [https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/CorrelationWriters](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/CorrelationWriters) for the current *.xlsx writer and an interface that could be used as the basis for other output.
+See the [CorrelationWriters](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/CorrelationWriters) directory for the current *.xlsx writer and an interface that could be used as the basis for other output.
 
 ## Interpretation
 
