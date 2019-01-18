@@ -1,4 +1,4 @@
-[Click here to download](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)
+**[Click here to download](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)**
 
 * [[Introduction|Home]]
   * [[Why cluster?|Why cluster]]
