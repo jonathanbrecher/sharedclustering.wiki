@@ -1,4 +1,4 @@
-# [Download the Shared Clustering application for Windows](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)
+# [Click here to download the Shared Clustering application for Windows](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)
 
 ## System requirements
 
