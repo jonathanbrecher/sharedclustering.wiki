@@ -1,5 +1,7 @@
 # [Click here to download the Shared Clustering application for Windows](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)
 
+If the previous link doesn't work for you, [click here to download the same thing in *.zip format](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe). But try the main link first. It seems to work fine for most people.
+
 ## System requirements
 
 Shared Clustering is a Windows application. It requires a Windows system to run.
