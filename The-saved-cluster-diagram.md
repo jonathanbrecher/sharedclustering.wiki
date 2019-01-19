@@ -8,6 +8,8 @@ Shared Clustering saves its output in a .xlsx spreadsheet. Most of the spreadshe
 
 Each cluster recognized by Shared Clustering is numbered, starting at 1 at the top of the file. The numbers are completely arbitrary; Cluster 1 isn't any more important than cluster 10 or cluster 100. These numbers simply provide a way to refer to the clusters, for example in the Correlated Clusters column.
 
+When a row has no cluster number, that means that Shared Clustering didn't have a cluster to assign that person to. There's a minimum cluster size that gets specified in the [[advanced options|Cluster-tab#Advanced-options]] when you create the diagram. The minimum cluster size defaults to 3, and there aren't many reasons to change the value. That means that anyone who is off by themselves in a cluster of one or two people are considered not to be in a cluster and they don't get numbered.
+
 Sometimes it can be hard to tell where one cluster ends and another begins. This is especially true when the clusters overlap. Remember that the numbers are arbitrary. You should make your own interpretations.
 
 ## Name
