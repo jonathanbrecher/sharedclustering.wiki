@@ -2,7 +2,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 
 # [Click here to download the Shared Clustering application for Windows](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)
 
-If the previous link doesn't work for you, [click here to download the same thing in *.zip format](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe). But try the main link first. It seems to work fine for most people.
+If the previous link doesn't work for you, [click here to download the same thing in *.zip format](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.zip). But try the main link first. It seems to work fine for most people.
 
 
 * [[Introduction|Home]]
