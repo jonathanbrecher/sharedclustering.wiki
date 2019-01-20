@@ -6,6 +6,8 @@ Most recent on top.
 
 
 
+* I just ran it on my own kit with a minimum of 20 cM and have about 70 clusters, many that I was unaware of before. *- R. C.*
+
 * What I like best about it is the great explanation of how it works, which greatly simplifies interpretation of results and spotting of potential errors. It is also nice that the output is in a spreadsheet, which precludes unreadable graphs with too many names.  *- T. S.*
 
 * Not 3 minutes, I need a stopwatch to tell you how fast it completed. *- S. B.*
