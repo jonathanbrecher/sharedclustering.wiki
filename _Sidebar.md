@@ -18,6 +18,7 @@
   * [[Close relatives]]
   * [[Distant matches]]
   * [[Endogamy]]
+  * [[Clusters represent shared segments]]
 * [[Breaking brickwalls]]
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
