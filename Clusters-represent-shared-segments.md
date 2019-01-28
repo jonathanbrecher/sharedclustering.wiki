@@ -1,4 +1,4 @@
-This is an interesting example of a real life analysis, originally posted to the [Shared Clustering User Group](https://www.facebook.com/groups/1210379019118379/?ref=group_header) by Brian Schuck:
+This is an interesting example of a real life analysis, originally posted to the [Shared Clustering User Group](https://www.facebook.com/groups/1210379019118379/?ref=group_header) by Brian Schuck. This is a comples example of [[interpreting clusters with red overlap]]:
 
 ***
 
