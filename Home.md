@@ -23,6 +23,7 @@ If the previous link doesn't work for you, [click here to download the same thin
   * [[Close relatives]]
   * [[Distant matches]]
   * [[Endogamy]]
+  * [[Clusters represent shared segments]]
 * [[Breaking brickwalls]]
 * [[Caveats]]
 * [[Shared Clustering versus other clustering tools]]
