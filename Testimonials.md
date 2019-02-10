@@ -5,6 +5,7 @@ These are personal opinions of someone else. Your mileage may vary!
 Most recent on top.
 
 
+* It's the best one I've ever tried and the MOST helpful because it helps me find the clusters within the tangled web of my father's endogamous Creole ancestors from Louisiana. *-R. S.*
 
 * I just ran it on my own kit with a minimum of 20 cM and have about 70 clusters, many that I was unaware of before.... I've used the other available clustering tools but this one seems the easiest to use to me with all of the information that is right there on the spreadsheet. *- R. C.*
 
