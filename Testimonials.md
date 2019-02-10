@@ -7,7 +7,7 @@ Most recent on top.
 
 * It's the best one I've ever tried and the MOST helpful because it helps me find the clusters within the tangled web of my father's endogamous Creole ancestors from Louisiana. *-R. S.*
 
-* Think of it as a clue detector. The clusters don’t prove relationships, but they provide insights. *- Andrea Ackermann, [DNAsleuth: Genetic genealogy to find your roots](https://dnasleuth.wordpress.com/2019/02/01/clustering-tools-for-dna-matches/) blog* (This comment isn't specific to Shared Clustering, but it's an excellent way of looking at things!)
+* Think of it as a clue detector. The clusters don’t prove relationships, but they provide insights. *- Andrea Ackermann, [DNAsleuth: Genetic genealogy to find your roots!](https://dnasleuth.wordpress.com/2019/02/01/clustering-tools-for-dna-matches/) blog* (This comment isn't specific to Shared Clustering, but it's an excellent way of looking at things!)
 
 * I just ran it on my own kit with a minimum of 20 cM and have about 70 clusters, many that I was unaware of before.... I've used the other available clustering tools but this one seems the easiest to use to me with all of the information that is right there on the spreadsheet. *- R. C.*
 
