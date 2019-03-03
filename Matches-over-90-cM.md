@@ -16,13 +16,15 @@ In this example, the cluster at the top left probably indicates relatives throug
 
 ![Example 6](over90/example-6.png)
 
+This example shows two clear clusters at the top left and a large one at the bottom right. That could mean that there are no relatives via the fourth grandparent who got tested:
+
+![Example 7](over90/example-7.png)
+
 ![Example 1](over90/example-1.png)
 
 ![Example 2](over90/example-2.png)
 
 ![Example 5](over90/example-5.png)
-
-![Example 7](over90/example-7.png)
 
 ![Example 8](over90/example-8.png)
 
