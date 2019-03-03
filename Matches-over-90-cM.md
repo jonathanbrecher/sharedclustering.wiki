@@ -24,13 +24,15 @@ This example is even less clear, with one large cluster at top left and maybe as
 
 ![Example 8](over90/example-8.png)
 
+This example is from an Ashkenazi test taker with significant endogamy. The two clusters in the middle of the diagram really do represent relatives through two different grandparents. The rest of the diagram has basically no information. The sort-of cluster at the bottom right is simply endogamic noise with no genealogical significance:
+
+![Example 9](over90/example-9.png)
+
 ![Example 1](over90/example-1.png)
 
 ![Example 2](over90/example-2.png)
 
 ![Example 5](over90/example-5.png)
-
-![Example 9](over90/example-9.png)
 
 Very close relatives tend not to be helpful when interpreting clusters. Children and grandchildren contribute nothing to the analysis. Parents, aunts/uncles, and first cousins will each match half of the clusters. Grandparents, great aunts/uncles, and second cousins will each match a quarter of the clusters on average. That's better than nothing, of course. Just not a huge help.
 
