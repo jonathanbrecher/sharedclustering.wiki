@@ -30,11 +30,11 @@ This example is from an Ashkenazi test taker with significant endogamy. The two 
 
 Sometimes a tester will get lucky, and they really will be able to see their matches nicely divided into four clear, distinct clusters:
 
-![Example 5](over90/example-5.png)
+![Example 2](over90/example-2.png)
 
 Even when there are four clusters, the clusters are rarely split evenly:
 
-![Example 2](over90/example-2.png)
+![Example 5](over90/example-5.png)
 
 And sometimes there might even be more than four clusters:
 
