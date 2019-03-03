@@ -1,6 +1,6 @@
 Many people may be tempted to start exploring their cluster diagrams by generating clusters that show only their closest matches, for example only their matches over 90 cM. This is usually a bad idea. Limiting the matches included in cluster diagram will indeed produce a smaller diagram. A smaller diagram is not always a simpler diagram, though.
 
-For many people, there simply aren't enough matches over 90 cM to produce a diagram worth looking at.
+For many people, there simply aren't enough matches over 90 cM to produce a diagram worth looking at. These, like all examples on this page, are real examples from real people:
 
 ![Example 3](over90/example-3.png)
 
