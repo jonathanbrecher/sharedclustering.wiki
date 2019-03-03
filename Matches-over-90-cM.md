@@ -30,7 +30,7 @@ This example is from an Ashkenazi test taker with significant endogamy. The two 
 
 Sometimes a tester will get lucky, and they really will be able to see their matches nicely divided into four clear, distinct clusters:
 
-![Example 1](over90/example-1.png)
+![Example 5](over90/example-5.png)
 
 Even when there are four clusters, the clusters are rarely split evenly:
 
@@ -38,6 +38,6 @@ Even when there are four clusters, the clusters are rarely split evenly:
 
 And sometimes there might even be more than four clusters:
 
-![Example 5](over90/example-5.png)
+![Example 1](over90/example-1.png)
 
 There is certainly no harm in generating cluster diagrams that contain only your closest matches. Just keep in mind that diagrams of this sort tend to be very difficult to interpret, and these very limited diagrams also tend to be very different from cluster diagrams generated from your full set of matches. You shouldn't let yourself get distracted by spending too long looking only at an over-90 cM cluster diagram. There is MUCH more information to be learned when you include the rest of your matches in your clusters.
