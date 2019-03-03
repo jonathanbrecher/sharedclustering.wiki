@@ -14,13 +14,13 @@ Some people happen to have more relatives who have been tested on one branch of 
 
 In this example, the cluster at the top left probably indicates relatives through one grandparent. The cluster in the middle has a large amount of gray that shows an association with the first cluster, so the second cluster probably represents relatives through the spouse of the first grandparent. By process of elimination, the smaller area at the bottom right then would likely represent relatives though the other two grandparents in some way:
 
+![Example 6](over90/example-6.png)
+
 ![Example 1](over90/example-1.png)
 
 ![Example 2](over90/example-2.png)
 
 ![Example 5](over90/example-5.png)
-
-![Example 6](over90/example-6.png)
 
 ![Example 7](over90/example-7.png)
 
