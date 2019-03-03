@@ -20,13 +20,15 @@ This example shows two clear clusters at the top left and a large one at the bot
 
 ![Example 7](over90/example-7.png)
 
+This example is even less clear, with one large cluster at top left and maybe as few as one or as many as three clusters (depending on how you count) at bottom right:
+
+![Example 8](over90/example-8.png)
+
 ![Example 1](over90/example-1.png)
 
 ![Example 2](over90/example-2.png)
 
 ![Example 5](over90/example-5.png)
-
-![Example 8](over90/example-8.png)
 
 ![Example 9](over90/example-9.png)
 
