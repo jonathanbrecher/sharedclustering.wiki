@@ -1,12 +1,22 @@
 Many people may be tempted to start exploring their cluster diagrams by generating clusters that show only their closest matches, for example only their matches over 90 cM. This is usually a bad idea. Limiting the matches included in cluster diagram will indeed produce a smaller diagram. A smaller diagram is not always a simpler diagram, though.
 
-![Example 1](over90/example-1.png)
-
-![Example 2](over90/example-2.png)
+For many people, there simply aren't enough matches over 90 cM to produce a diagram worth looking at.
 
 ![Example 3](over90/example-3.png)
 
 ![Example 4](over90/example-4.png)
+
+Looking at only the matches over 90 cM "should" limit the matches to third cousins and closer. That means that a cluster diagram "should" show four distinct clusters representing matches related to the test taker through each of the test taker's four grandparents.
+
+That's the idea. It doesn't always work.
+
+Some people happen to have more relatives who have been tested on one branch of the family than on others. This has nothing to do with the test taker, and nothing to do with genealogy. It's mostly a matter of random chance, and which relatives happened to get themselves tested.
+
+In this example, the cluster at the top left probably indicates relatives through one grandparent. The cluster in the middle has a large amount of gray that shows an association with the first cluster, so the second cluster probably represents relatives through the spouse of the first grandparent. By process of elimination, the smaller area at the bottom right then would likely represent relatives though the other two grandparents in some way:
+
+![Example 1](over90/example-1.png)
+
+![Example 2](over90/example-2.png)
 
 ![Example 5](over90/example-5.png)
 
