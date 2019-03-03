@@ -16,6 +16,7 @@
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
   * [[Isolated clusters|Interpreting isolated clusters]]
   * [[Close relatives]]
+  * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
   * [[Clusters represent shared segments]]
