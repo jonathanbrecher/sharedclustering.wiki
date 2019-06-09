@@ -90,4 +90,4 @@ Filtering the clusters to a smaller number of matches can also be helpful when i
 
 The progress bar shows the clustering. 
 
-Clustering progresses in two or three stages. First, the software compares every pair of matches to find which ones are most similar. This stage takes the longest amount of time. Then the clusters are formed by grouping the most similar matches together. If you are clustering he under-20 cM matches, those will be added as a third stage before the cluster report is saved at the end.
+Clustering progresses in two or three stages. First, the software compares every pair of matches to find which ones are most similar. This stage takes the longest amount of time. Then the clusters are formed by grouping the most similar matches together. If you are clustering the under-20 cM matches, those will be added as a third stage before the cluster report is saved at the end.
