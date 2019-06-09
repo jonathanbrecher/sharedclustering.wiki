@@ -18,13 +18,13 @@ Sometimes it can be hard to tell where one cluster ends and another begins. This
 
 This is the name of the match, as shown in the Ancestry DNA results.
 
-## Test Guid
+## Test ID
 
 ![Test Guid](output/test-guid.png)
 
-The Test Guid is a way that Ancestry uses to identify each test uniquely. It's possible for two people to have the same names. It is not possible for two people to have the same [guid](https://betterexplained.com/articles/the-quick-guide-to-guids/). Even if one person takes the test twice, each test will have a different guid.
+The Test ID is a way that Ancestry uses to identify each test uniquely. It's possible for two people to have the same names. It is not possible for two people to have the same [guid](https://betterexplained.com/articles/the-quick-guide-to-guids/). Even if one person takes the test twice, each test will have a different ID.
 
-Shared Clustering can use the test guids to produce custom reports showing a subset of the total matches.
+Shared Clustering can use the test IDs to produce custom reports showing a subset of the total matches.
 
 ## Link
 
