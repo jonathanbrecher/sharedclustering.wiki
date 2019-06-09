@@ -1,10 +1,3 @@
-```diff
-- Downloading is currently disabled pending some sort of acknowledgement
-- from Ancestry that this tool will not overload or otherwise harm their website.
-
-- Clustering can still be performed on m_*.csv and icw_*.csv files from DNAGedcom
-- and on *.csv files from provided by MyHeritage for their AutoCluster feature.
-```
 The Download tab lets you download data from Ancestry. You need to download your data before you can cluster it on your local computer.
 
 ![Cluster default](download/default.png)
@@ -61,25 +54,27 @@ Again, this option should not be used in cases where it is possible to download 
 
 ![Advanced options](download/advanced-options.png)
 
-The advanced options are provided to give more control over the two default options for download completeness. If you change the values in the advanced options, then both of the two options for download completeness will be unselected.
+The advanced options are provided to give more control over the two default options for download completeness. If you change the values in the advanced options, then all of the three options for download completeness will be unselected.
 
 Adjusting the advanced options is rarely necessary. It's mainly useful for people with endogamy, who have hundreds of thousands of total matches and thousands of shared matches per match. It can take literally weeks to download that much data, so even tough it's not a good idea to limit the amount of data to be downloaded, sometimes it's necessary just to get something to work with at all.
 
-### Number of tests to retrieve
+### Lowest centimorgans to retrieve
 
-![Number of tests to retrieve](download/number-of-tests.png)
+![Lowest centimorgans to retrieve](download/lowest-centimorgans.png)
 
-This value controls how many tests to retrieve, starting from the strongest match. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
+This value controls how many tests to retrieve. The tests retrieve will starting from the strongest match and ending with the matches at this number of centimorgans. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
 
-### Highest shared match to retrieve
+It is always best to download as many matches as possible, meaning that this value should be as low as possible.
 
-![Highest shared match to retrieve](download/highest-shared-match.png)
+### Lowest centimorgans of shared matches
+
+![Lowest centimorgans of shared matches](download/lowest-centimorgans-shared-matches.png)
 
 This value controls how many shared matches should be retrieved for each match. 
 
-Since Ancestry never returns shared matches below 20 cM, the highest meaningful value here is the number of fourth cousin matches, as shown to the right of the test name.
+Since Ancestry never returns shared matches below 20 cM, the lowest meaningful value here is 20 cM.
 
-For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the top 200 shared matches -- can reduce download time significantly.
+For tests with endogamy, each match may have thousands of shared matches, making clustering both impractical and unhelpful. Downloading only the highest shared matches -- for example, only the shared matches above 50 cM -- can reduce download time significantly.
 
 **Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
 
