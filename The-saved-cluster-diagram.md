@@ -67,6 +67,16 @@ Sometimes trees have only one or two people. That's hardly any more helpful than
 
 Unlinked trees always report a zero tree size.
 
+## Starred
+
+![Starred](output/starred.png)
+
+Any matches marked as Starred on the Ancestry site will be shown with an asterisk.
+
+This column will only be shown if at least one match is starred.
+
+Unlinked trees always report a zero tree size.
+
 ## Correlated Clusters
 
 ![Correlated Clusters](output/correlated-clusters.png)
