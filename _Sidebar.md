@@ -11,6 +11,7 @@
   * [[Introduction tab]]
   * [[Download tab]]
   * [[Cluster tab]]
+  * [[Similarity tab]]
 * [[Interpreting clusters]]
   * [[Clusters with red overlap|Interpreting clusters with red overlap]]
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
