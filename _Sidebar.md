@@ -12,6 +12,7 @@
   * [[Download tab]]
   * [[Cluster tab]]
   * [[Similarity tab]]
+  * * [[The saved similarity report]]
 * [[Interpreting clusters]]
   * [[Clusters with red overlap|Interpreting clusters with red overlap]]
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
