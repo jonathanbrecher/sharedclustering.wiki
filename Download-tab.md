@@ -35,12 +35,27 @@ There are three options for download completeness:
 
 * Fast but incomplete (fourth cousin matches or higher &#x2014; usually 10 minutes or less)
 * Slow and complete (all matches &#x2014; usually at least several hours)
+* Endogamy special, for use with heavy endogamy (all matches, but only shared matches over 50 cM &#x2014; can take 24 hours or longer)
 
 In general, you want to download as much data as possible. But downloading tens of thousands of matches can take a long time. Downloading just the fourth cousin matches is faster than downloading everything.
 
 **Recommendation**: First, download just the fourth cousin matches quickly. Then start a new download to download all matches to a separate file. You can get a lot of information from clustering the fourth cousin matches while waiting for the rest of the data to download, then repeat the clustering when you have all of the data.
 
 **To repeat**: You want as much data as you can get. Really. The clustering cannot be harmed by having more data. The clustering _can_ be harmed by having less data or incomplete data.
+
+## Special notes for test takers with endogamy
+
+The third downloading option, 'Endogamy special', is designed for test takers with heavy endogamy. This option should not be used in cases where it is possible to download all matches using the second option.
+
+Endogamy is a term that means different things to different people. In Ancestry test results, endogamy results in lots of matches and LOTS of shared matches. A test taker with heavy endogamy could easily have 20,000 fourth cousin matches and 200,000 total matches. And every one of those 200,000 total matches could have hundreds or even thousands of shared matches. Since the downloading time is related to the number of shared matches to download, it could easily take weeks (or months!) to download all matches for a test taker with heavy endogamy.
+
+The 'Endogamy special' downloading option downloads all matches, just as the second option does, but it only downloads the shared matches over 50 cM for each match. That much data can still take more than a day to download, but a few days is a lot more reasonable than a few months.
+
+Again, this option should not be used in cases where it is possible to download all matches using the second option. But it's a functional backup for tests that simply cannot be downloaded completely in a reasonable amount of time.
+
+
+
+
 
 ## Advanced options
 
