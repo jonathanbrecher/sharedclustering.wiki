@@ -56,6 +56,9 @@ Test IDs may be copied from the appropriate column in a cluster diagram. Test ID
 https://www.ancestry.com/discoveryui-matches/compare-ng/0EBB869C-2C05-4412-B0A8-7AF57494D924/with/A5F420FF-491D-4059-98AE-0A9D3A390F37
 
 has an ID of **A5F420FF-491D-4059-98AE-0A9D3A390F37**
+
+If you leave this section blank, you will get a report showing which matches are most similar to each individual match. This report can be _extremely_ long.
+
 ## Advanced options
 
 ![Advanced options](similarity/advanced-options.png)
