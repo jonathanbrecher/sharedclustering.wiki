@@ -16,17 +16,17 @@ For test takers with heavy endogamy, similarity works well in combination with t
 
 ## Saved data file
 
-![Saved data file](cluster/saved-data-file.png)
+![Saved data file](similarity/saved-data-file.png)
 
 The saved data file is the file that you saved previously using the [Download tab](Download-tab). You can type the path to the file or click the Select button to choose it from disk.
 
 This field will be saved and restored if you relaunch the application.
 
-## Cluster output file
+## Similarity output file
 
-![Cluster output file](cluster/cluster-output-file.png)
+![Similarity output file](similarity/similarity-output-file.png)
 
-This is the name of the file that will contain the cluster analysis. You can type the path to the file or click the Select button to choose a location to save the file on disk.
+This is the name of the file that will contain the similarity analysis. You can type the path to the file or click the Select button to choose a location to save the file on disk.
 
 This field will be saved and restored if you relaunch the application.
 
