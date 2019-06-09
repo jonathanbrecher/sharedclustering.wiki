@@ -85,3 +85,13 @@ For tests with endogamy, each match may have thousands of shared matches, making
 The progress bar shows how much data has been downloaded. 
 
 Downloading progresses in two stages. First, all of the match names are downloaded. This is equivalent to paging through the matches on the Ancestry web site, 50 matches per page. After all of the match names have been downloaded, a second patch downloads the shared matches for each match. Unsurprisingly, the first stage is fairly quick, while most of the download time is spent downloading the shared matches.
+
+#### Downloading speed
+
+Ancestry throttles the rate at which Shared Clustering (or any application) can download data from their site. Shared clustering respects their limits, and for safety backs off even a bit further. That means that the download speed is mostly not limited by network issues, and will be a fairly constant value for everyone.
+
+The downloading speed does depend on how many matches you have, and how many shared matches are shown for each match. 
+
+People without significant endogamy might typically have fewer than 50,000 matches, and each of those matches might average fewer than a dozen shared matches. It should be possible to perform a complete download of test results without endogamy in a few hours or less, at rates well over 10,000 matches per hour.
+
+People with endogamy have a lot more data. It is normal for test results with heavy endogamy to have over 200,000 matches, where each of those matches has hundreds or even thousands of shared matches. That's a HUGE amount of data, and it could take literally months to download everything. The 'Endogamy special' downloading option is designed to get some useful data downloaded in a reasonable amount of time, even in the presence of endogamy. At a rate near 10,000 matches per hour, it could still take more than a full day to download even a limited amount of data from over 200,000 matches.
