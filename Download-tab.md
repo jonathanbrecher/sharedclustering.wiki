@@ -62,7 +62,7 @@ Adjusting the advanced options is rarely necessary. It's mainly useful for peopl
 
 ![Lowest centimorgans to retrieve](download/lowest-centimorgans.png)
 
-This value controls how many tests to retrieve. The tests retrieve will starting from the strongest match and ending with the matches at this number of centimorgans. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
+This value controls how many tests to retrieve. The tests retrieved will starting from the strongest match and ending with the matches at this number of centimorgans. For convenience, the number of third cousin matches, fourth cousin matches, and total matches is shown above, to the right of the test name.
 
 It is always best to download as many matches as possible, meaning that this value should be as low as possible.
 
