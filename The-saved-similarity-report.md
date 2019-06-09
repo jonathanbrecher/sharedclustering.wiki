@@ -2,15 +2,27 @@ Shared Clustering saves its similarity output in the first several columns of a 
 
 ![Spreadsheet Overview](similarityoutput/spreadsheet-overview.png)
 
-## Cluster Number
+The results shown her are for a known third cousin of mine, with names changed. Due to severe endogamy, I had downloaded her results using the 'Endogamy special' downloading option: all matches, but only shared matches greater than 50 cM for each match. Denise, Melissa, Bonnie, my father, cgussie, and myself are all confirmed cousins and those are the Test IDs that I used to calculate similarity. Sarah is a first cousin to the test taker; I did not include her in the Test IDs because I'm most interested in more distant matches to the test taker.
 
-![Cluster Number](output/cluster-number.png)
+Larry was not among the Test IDs that I provided, but he is indeed also a confirmed cousin, so Shared Clustering was right to find him even with his relatively low shared centimorgans. 
 
-Each cluster recognized by Shared Clustering is numbered, starting at 1 at the top of the file. The numbers are completely arbitrary; Cluster 1 isn't any more important than cluster 10 or cluster 100. These numbers simply provide a way to refer to the clusters, for example in the Correlated Clusters column.
+Rose, M.S., Alane, and ssenden are not known to me. Those would be good leads for continued research on this family branch. They might be related to the test taker and to me, or they might be false results. Sometimes a match will have a public tree that makes things clear right away. More often, there's no way to know without more research.
 
-When a row has no cluster number, that means that Shared Clustering didn't have a cluster to assign that person to. There's a minimum cluster size that gets specified in the [[advanced options|Cluster-tab#Advanced-options]] when you create the diagram. The minimum cluster size defaults to 3, and there aren't many reasons to change the value. That means that anyone who is off by themselves in a cluster of one or two people are considered not to be in a cluster and they don't get numbered.
+## Shared matches total
 
-Sometimes it can be hard to tell where one cluster ends and another begins. This is especially true when the clusters overlap. Remember that the numbers are arbitrary. You should make your own interpretations.
+![Shared matches total](similarityoutput/shared-matches-total.png)
+
+This is the total number of shared matches between the test taker and this match, down to the lowest shared centimorgans limit specified when generating the similarity report.
+
+## Shared matches with overlap
+
+![Shared matches total](similarityoutput/shared-matches-with-overlap.png)
+
+This is the number of shared matches that this match shares, and that were also specified as Test IDs, down to the lowest shared centimorgans limit specified when generating the similarity report.
+
+The 'most similar' matches are the ones that have high numbers of shared matches with overlap, and where the shared matches with overlap are a large faction of the total shared matches. By default, the report has the most similar matches at the top of the list.
+
+It can also be useful to resort the list to look at the matches with the highest overlap, ignoring the total shared matches.
 
 ## Name
 
@@ -32,23 +44,23 @@ Shared Clustering can use the test IDs to produce custom reports showing a subse
 
 The Link is a clickable hyperlink that will open the test results for that match in your default browser.
 
-## Centimorgans
+## Shared centimorgans
 
-![Centimorgans](similarityoutput/shared-centimorgans.png)
+![Shared centimorgans](similarityoutput/shared-centimorgans.png)
 
-The Centimorgans value is a standard measure of the strength of a match. Higher values indicate stronger matches. Most values tend to be fairly low.
+The Shared centimorgans value is a standard measure of the strength of a match. Higher values indicate stronger matches. Most values tend to be fairly low.
 
 The Ancestry DNA website only shows matches of at least 20 centimorgans in the shared match lists. Shared Clustering can include matches down to 6 centimorgans, which is the absolute lowest limit of the results returned by Ancestry.
 
-## Shared Segments
+## Shared segments
 
-![Shared Segments](similarityoutput/shared-segments.png)
+![Shared segments](similarityoutput/shared-segments.png)
 
-While the Centimorgans value shows the total strength of each match, the Shared Segments value shows how many segments those centimorgans are split into. Weak matches tend to share only a single segment. Strong matches can share a dozen or more segments.
+While the shared centimorgans value shows the total strength of each match, the shared segments value shows how many segments those centimorgans are split into. Weak matches tend to share only a single segment. Strong matches can share a dozen or more segments.
 
-## Tree Type
+## Tree type
 
-![Tree Type](similarityoutput/tree-type.png)
+![Tree type](similarityoutput/tree-type.png)
 
 It can be helpful to know if each match has a tree linked to their DNA results. If you are trying to do research based on family names or locations and the match doesn't have any tree linked to their results at all, there's no point even opening the test results.
 
@@ -59,9 +71,9 @@ Possible tree types include:
 * Private
 * Public
 
-## Tree Size
+## Tree size
 
-![Tree Size](similarityoutput/tree-size.png)
+![Tree size](similarityoutput/tree-size.png)
 
 Sometimes trees have only one or two people. That's hardly any more helpful than having no tree at all.
 
@@ -75,17 +87,13 @@ Any matches marked as Starred on the Ancestry site will be shown with an asteris
 
 This column will only be shown if at least one match is starred.
 
-Unlinked trees always report a zero tree size.
+## Shared ancestor hint
 
-## Correlated Clusters
+![Shared ancestor hint](similarityoutput/shared-ancestor-hint.png)
 
-![Correlated Clusters](similarityoutput/correlated-clusters.png)
+Any matches with a Shared Ancestor Hint on the Ancestry site will be shown with an asterisk.
 
-If a row is correlated with other clusters, the numbers of those clusters (from the first column in the spreadsheet) will be shown in this column. 
-
-Two clusters are correlated (or associated) when you can read horizontally from one cluster and vertically from another cluster and find some red squares in the intersection. Those red squares outside of the main clusters indicate matches that could be part of both clusters. Another way to say the same thing is that the shared match lists for those people include shared matches that are included in both clusters. 
-
-There are lots of reasons that one match might appear in several clusters, and many of the reasons are unhelpful to a genetic genealogist. If one or two members of a cluster are correlated with another cluster, that probably doesn't mean much. Correlated clusters become interesting when many matches are correlated between the same clusters. In the example shown here, cluster 3 appears as a correlated cluster for several matches. That is probably worth some time for a researcher to investigate.
+This column will only be shown if at least one match has a hint.
 
 ## Note
 
