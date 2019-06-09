@@ -1,6 +1,18 @@
-The Cluster tab lets you create cluster diagrams using the data that you downloaded from Ancestry.
+The Similarity tab provides an alternate way of analyzing data that you downloaded from Ancestry. This tab is intended only when normal clustering isn't an option, and is mainly designed for test takers with heavy endogamy. 
 
-![Cluster default](cluster/default.png)
+Test takers with heavy endogamy can easily have hundreds of thousands of matches, each with hundreds or even thousands of shared matches. Almost none of those matches are 'real' in the sense of being genealogically useful, and the huge glut of endogamic matches makes it extremely difficult to interpret normal clusters. 
+
+Similarity can be used by people who have already identified some true relatives in their DNA results. Given that hint of some matches who are definitely related to each other, Shared Clustering can look for other matches that are most similar to the known matches. The most similar additional matches are often (but not always!) related to the test taker in similar ways as the known matches.
+
+For example, if you provide a group of third cousins who are known to be related to each other, then the similarity results might highlight other third cousins who are related to them. And possibly some fourth cousins and fifth cousins as well. And some people who might not be related in any identifiable way.
+
+Unfortunately, the results found by similarity are always less certain than the results found by clustering. Clustering has the advantage of showing which matches are match _each other_. That cross-matching reinforces the true matches when building clusters, and tends to exclude the false matches. Similarity does not have the reinforcement of cross-matching, and so similarity tends to include many more false matches than clustering does.
+
+So why use similarity at all, when it includes false matches? There is one simple answer: Similarity also finds real matches -- and often finds many real matches -- that cannot be found in any other way. Similarity looks at _all_ of the matches, all the way down to 6 cM if that many matches were downloaded. Ancestry provides no good way to look at matches under 20 cM, short of one at a time. Again, clustering will be more accurate... but similarity will work even when clustering will not.
+
+For test takers with heavy endogamy, similarity works well in combination with the 'Endogamy special' downloading option.
+
+![Similarity default](similarity/default.png)
 
 ## Saved data file
 
