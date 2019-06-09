@@ -11,6 +11,7 @@
   * [[Introduction tab]]
   * [[Download tab]]
   * [[Cluster tab]]
+  * * [[The saved cluster diagram]]
   * [[Similarity tab]]
   * * [[The saved similarity report]]
 * [[Interpreting clusters]]
