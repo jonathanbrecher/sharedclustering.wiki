@@ -5,6 +5,8 @@ These are personal opinions of someone else. Your mileage may vary!
 Most recent on top.
 
 
+* This is a powerful tool. The best shared-clustering tool I've used. Nice work. *-D. R.*
+
 * Aria Burrell has a nice example of analyzing her clusters (with many pictures) in the [Farbrente Research Blog](https://farbrente.ca/dna-shared-clustering/), along with comparisons to other clustering tools.
 
 * It's the best one I've ever tried and the MOST helpful because it helps me find the clusters within the tangled web of my father's endogamous Creole ancestors from Louisiana. *-R. S.*
