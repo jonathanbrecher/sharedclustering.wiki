@@ -19,3 +19,13 @@ Most people have a few hundred to a few thousand matches over 20 cM. Even though
 The are only a few drawbacks to the complete analysis that prevent it from being the preferred clustering option. The first is obvious, but bears stating: You can't cluster data until you have downloaded that data, and downloading all matches can take a very long time. Also, the sheer amount of data can make the complete clustering report a little overwhelming. And the non-square clusters make it a little more difficult to interpret the clusters if you're not already familiar with what you're looking at.
 
 But in terms of useful data, nothing beats the complete analysis.
+
+## Why are the clusters not square when including matches under 20 cM?
+
+The "normal" square parts of the diagram show clusters where the various matches match each other: A is in the shared matches for B _and_ B is in the shared matches for A. That cross-matching is one of the strengths of clustering, as it helps reinforce the real matches and weed out the any data errors.
+
+Ancestry never shows shared matches below 20 cM. If A is below 20 cM and B is above, then A will not appear in the shared matches for B. In case like that I think it's likely that A _should_ be a shared match to B... but if we put that in the diagram we'd be inventing info that didn't exist. 
+
+Also, even if two under-20 cM matches both show similar over-20 cM matches on their shared match lists, we still have no information about whether the two under-20 matches match each other.
+
+The under-20 cM matches are _probably_ valid parts of the clusters, and probably would show nice square diagrams if Ancestry provided info about shared matches under 20 cM. But without that info, the diagram doesn't make nice squares for the matches under 20 cM.
