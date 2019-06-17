@@ -95,3 +95,9 @@ The downloading speed does depend on how many matches you have, and how many sha
 People without significant endogamy might typically have fewer than 50,000 matches, and each of those matches might average fewer than a dozen shared matches. It should be possible to perform a complete download of test results without endogamy in a few hours or less, at rates well over 10,000 matches per hour.
 
 People with endogamy have a lot more data. It is normal for test results with heavy endogamy to have over 200,000 matches, where each of those matches has hundreds or even thousands of shared matches. That's a HUGE amount of data, and it could take literally months to download everything. The 'Endogamy special' downloading option is designed to get some useful data downloaded in a reasonable amount of time, even in the presence of endogamy. At a rate near 10,000 matches per hour, it could still take more than a full day to download even a limited amount of data from over 200,000 matches.
+
+### Continue in Cluster tab
+
+![Continue in Cluster tab](download/continue-in-cluster-tab.png)
+
+After the download is complete, the name of the downloaded file will appear at the bottom of the tab, along with a button that will switch to the Cluster tab with the name of the downloaded file already loaded in the Cluster tab.
