@@ -71,7 +71,7 @@ The advanced options are provided to give more control over the similarity behav
 
 The minimum cluster size excludes matches that have very few shared matches. The default value is **3** and generally should not be changed. Increasing the value runs the risk of excluding valid matches. Decreasing the value tends to include a lot of false positives that simply distract from research.
 
-### Open similarityfile(s) when complete
+### Open similarity file(s) when complete
 
 ![Open similarity file(s) when complete](similarity/open-similarity-file.png)
 
