@@ -76,6 +76,12 @@ This value should be used with caution. Most people would be fine have less than
 
 Values below 100 introduce a form of data loss. Data loss is a bad thing... but massive amounts of gray are basically useless, so there's a tradeoff to make.
 
+### Open cluster file(s) when complete
+
+![Open cluster file(s) when complete](cluster/open-cluster-file.png)
+
+When the clustering is complete, the resulting diagram by default will be opened in whatever program you have installed to read .xlsx files, typically Microsoft Excel. You can disable the automatic opening if you plan on viewing the diagram in some other way, for example by using a web-based application such as Google Sheets.
+
 ### Filter Test IDs to
 
 ![Filter Test GUIDs to](cluster/filter-test-guids-to.png)
