@@ -71,6 +71,12 @@ The advanced options are provided to give more control over the similarity behav
 
 The minimum cluster size excludes matches that have very few shared matches. The default value is **3** and generally should not be changed. Increasing the value runs the risk of excluding valid matches. Decreasing the value tends to include a lot of false positives that simply distract from research.
 
+### Open similarityfile(s) when complete
+
+![Open similarity file(s) when complete](similarity/open-similarity-file.png)
+
+When the similarity is complete, the resulting diagram by default will be opened in whatever program you have installed to read .xlsx files, typically Microsoft Excel. You can disable the automatic opening if you plan on viewing the diagram in some other way, for example by using a web-based application such as Google Sheets.
+
 ### Progress bar
 
 ![Progress bar](cluster/progress-bar.png)
