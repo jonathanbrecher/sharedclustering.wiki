@@ -82,6 +82,12 @@ Values below 100 introduce a form of data loss. Data loss is a bad thing... but 
 
 When the clustering is complete, the resulting diagram by default will be opened in whatever program you have installed to read .xlsx files, typically Microsoft Excel. You can disable the automatic opening if you plan on viewing the diagram in some other way, for example by using a web-based application such as Google Sheets.
 
+### Ancestry host name
+
+![Ancestry host name](cluster/ancestry-host-name.png)
+
+The host name used when browsing the Ancestry web site. This will be used in the links that are generated in the cluster diagram. This value defaults to www.ancestry.com; users outside of the United States might want to change it to www.ancestry.com.au, www.ancestry.co.uk, www.ancestry.de, or some other localized Ancestry site.
+
 ### Filter Test IDs to
 
 ![Filter Test GUIDs to](cluster/filter-test-guids-to.png)
