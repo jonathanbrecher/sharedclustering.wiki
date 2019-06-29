@@ -71,6 +71,12 @@ The advanced options are provided to give more control over the similarity behav
 
 The minimum cluster size excludes matches that have very few shared matches. The default value is **3** and generally should not be changed. Increasing the value runs the risk of excluding valid matches. Decreasing the value tends to include a lot of false positives that simply distract from research.
 
+### Ancestry host name
+
+![Ancestry host name](similarity/ancestry-host-name.png)
+
+The host name used when browsing the Ancestry web site. This will be used in the links that are generated in the similarity file. This value defaults to www.ancestry.com; users outside of the United States might want to change it to www.ancestry.com.au, www.ancestry.co.uk, www.ancestry.de, or some other localized Ancestry site.
+
 ### Open similarity file(s) when complete
 
 ![Open similarity file(s) when complete](similarity/open-similarity-file.png)
