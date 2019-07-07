@@ -4,7 +4,7 @@
   * [[Why cluster?|Why cluster]]
   * [[Caveats]]
   * [[System requirements]]
-* [[Quick start]]
+* [[Quick start for clustering]]
 * [[The saved cluster diagram]]
 * [[Tips for researching clusters]]
 * [[Using the Shared Clustering application]]
