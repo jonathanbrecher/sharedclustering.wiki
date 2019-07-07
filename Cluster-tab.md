@@ -54,6 +54,16 @@ The minimum cluster size excludes matches that have very few shared matches. The
 
 The one case where it does make sense to reduce the cluster size is if you are working on a very specific genealogical question, such as trying to break through a brickwall. In a case like that, it might be worth accepting the false positives in order to find every match that might possibly yield the missing clue that you're looking for.
 
+### Maximum gray percentage
+
+![Maximum gray percentage](cluster/maximum-gray-percentage.png)
+
+This value controls the maximum gray percentage in the generated cluster diagram. The gray percentage is measured on a scale of 0...100 where 0 is no gray at all and 100 is a solid gray background. Nobody has a solid gray background, but some people have an awful lot of gray, to the point that so much gray makes it difficult to interpret the more interesting clusters. You can reduce the total amount of gray by reducing this value. The default value is 5, limiting the gray to at most 5% of the background.
+
+This value should be used with caution. Most people would be fine have less than 5% gray to start with, so any value between 5 and 100 would be equivalent for them. The default value is set lower than 100 by default for the benefit of those people who otherwise would have had significant gray and otherwise would get a very difficult diagram to work with.
+
+Values below 100 introduce a form of data loss. Data loss is a bad thing... but massive amounts of gray are basically useless, so there's a tradeoff to make.
+
 ### Lowest centimorgans to cluster
 
 ![Lowest centimorgans to cluster](cluster/lowest-centimorgans-to-cluster.png)
@@ -66,27 +76,19 @@ This value is tied to the options for cluster completeness. As discussed above, 
 
 This value controls which shared matches should be considered when generating clusters, and is also tied to the options for cluster completeness. As discussed above, there are really only two useful values here: 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
 
-### Maximum gray percentage
+### Maximum matches per cluster file
 
-![Maximum gray percentage](cluster/maximum-gray-percentage.png)
+![Maximum matches per cluster file](cluster/max-matches-per-cluster-file.png)
 
-This value controls the maximum gray percentage in the generated cluster diagram. The gray percentage is measured on a scale of 0...100 where 0 is no gray at all and 100 is a solid gray background. Nobody has a solid gray background, but some people have an awful lot of gray, to the point that so much gray makes it difficult to interpret the more interesting clusters. You can reduce the total amount of gray by reducing this value. The default value is 5, limiting the gray to at most 5% of the background.
+The maximum number of matches included per cluster file. If more than this many matches are included in the complete cluster diagram, then the complete diagram will be split across multiple files. Each file will include as many columns as matches specified here, plus a small number of additional header columns at the start of each row. 
 
-This value should be used with caution. Most people would be fine have less than 5% gray to start with, so any value between 5 and 100 would be equivalent for them. The default value is set lower than 100 by default for the benefit of those people who otherwise would have had significant gray and otherwise would get a very difficult diagram to work with.
-
-Values below 100 introduce a form of data loss. Data loss is a bad thing... but massive amounts of gray are basically useless, so there's a tradeoff to make.
+This option is necessarily because while Excel supports up to 16384 columns, other spreadsheet programs such as Google Sheets or Open Office support only 1024 or even as few as 256 columns.
 
 ### Open cluster file(s) when complete
 
 ![Open cluster file(s) when complete](cluster/open-cluster-file.png)
 
 When the clustering is complete, the resulting diagram by default will be opened in whatever program you have installed to read .xlsx files, typically Microsoft Excel. You can disable the automatic opening if you plan on viewing the diagram in some other way, for example by using a web-based application such as Google Sheets.
-
-### Ancestry host name
-
-![Ancestry host name](cluster/ancestry-host-name.png)
-
-The host name used when browsing the Ancestry web site. This will be used in the links that are generated in the cluster diagram. This value defaults to www.ancestry.com; users outside of the United States might want to change it to www.ancestry.com.au, www.ancestry.co.uk, www.ancestry.de, or some other localized Ancestry site.
 
 ### Filter Test IDs to
 
@@ -95,6 +97,12 @@ The host name used when browsing the Ancestry web site. This will be used in the
 This section accepts a list of test IDs, one per line, and creates a cluster diagram that contains only the matches with those IDs. If you're interested in looking at several clusters that are spread out on your main cluster diagram, you can copy the test IDs from your original clusters and paste them here. Reclustering in this way can be somewhat easier (and quicker!) than editing the spreadsheet by hand. 
 
 Filtering the clusters to a smaller number of matches can also be helpful when investigating the under-20 cM matches, so that you are not overwhelmed by the huge number of low-strength matches in areas that you are not currently researching.
+
+### Ancestry host name
+
+![Ancestry host name](cluster/ancestry-host-name.png)
+
+The host name used when browsing the Ancestry web site. This will be used in the links that are generated in the cluster diagram. This value defaults to www.ancestry.com; users outside of the United States might want to change it to www.ancestry.com.au, www.ancestry.co.uk, www.ancestry.de, or some other localized Ancestry site.
 
 ### Progress bar
 
