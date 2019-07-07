@@ -9,7 +9,7 @@ If the previous link doesn't work for you, [click here to download the same thin
   * [[Why cluster?|Why cluster]]
   * [[Caveats]]
   * [[System Requirements]]
-* [[Quick start]]
+* [[Quick start for clustering]]
 * [[The saved cluster diagram]]
 * [[Tips for researching clusters]]
 * [[Using the Shared Clustering application]]
