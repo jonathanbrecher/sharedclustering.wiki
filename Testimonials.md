@@ -4,6 +4,9 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
+* The Shared Clustering tool (combined with GEDmatch) may have helped me open a possible answer to who may be the source of my Western European Y-DNA haplotype. A cluster of autosomal DNA (4th cousins to distant) matches all trace their common ancestry to a French merchant from Lyons... *-R. S.*
+
+* Jim Bartlett has an interesting post in his [segment-ology blog](https://segmentology.org/2019/08/05/ahnentafel-37p-breaking-through-a-brick-wall/) describing how he used clustering to break through one of his brick walls. Although he doesn't mention Shared Clustering specifically, his techniques would apply with Shared Clustering also.
 
 * This is a powerful tool. The best shared-clustering tool I've used. Nice work. *-D. R.*
 
