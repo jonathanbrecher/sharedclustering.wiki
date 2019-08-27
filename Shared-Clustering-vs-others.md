@@ -25,8 +25,8 @@ Since Shared Clustering is Open Source, that list may change. If anyone is writi
 
 ## Shared Clustering weaknesses
 
-* Downloading is currently disabled.
-  * Can only cluster data already downloaded by DNAGedcom in m_*.csv and icw_*.csv files
+* Can only download data from Ancestry
+  * ..but also can cluster data already downloaded foremother sites by DNAGedcom in m_*.csv and icw_*.csv files
 * Windows only
 * Very limited technical support
 
