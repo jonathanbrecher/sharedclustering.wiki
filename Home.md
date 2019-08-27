@@ -46,6 +46,6 @@ Each cluster contains a group of people who are more similar to each other than 
 
 In most cases, a cluster represents a group of people who have some DNA segment shared among them. That makes sense. Clusters are built from the shared match lists reported by Ancestry, and Ancestry builds those lists from the DNA data.
 
-Clusters are displayed visually as red squared in a spreadsheet, along with other identifying information about each match within the cluster:
+Clusters are displayed visually as red squares in a spreadsheet, along with other identifying information about each match within the cluster:
 
 ![Clusters overview](examples/clusters-overview.png)
