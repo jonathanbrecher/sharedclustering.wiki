@@ -58,7 +58,7 @@ For one cluster at a time, copy the corresponding Test IDs from Column C of the 
 
 ### Focus on the highest matches in each Similarity analysis for further research
 
-Each similarity report shows the matches that are most similar to the matches in the cluster that you have identified. The most similar matches could be from _anywhere_ in your overall match list. You could certainly see that some of the highest matches in the similarity report are matches that share less than 20 cM with you, or even less than 10 cM from you. 
+Each similarity report shows the matches that are most similar to the matches in the cluster that you have identified. The most similar matches could be from anywhere in your overall match list. You could certainly see that some of the highest matches in the similarity report are matches that share less than 20 cM with you, or even less than 10 cM with you. 
 
 _You should not ignore weak matches that appear high in your similarity list!_ The fact that they rank high in the similarity report provides extra information beyond the strength of the match itself.
 
