@@ -56,7 +56,7 @@ The 'Check endogamy' button is enabled after you have signed in to Ancestry. It 
 
 or
 
-![Medium endogamy](download/-endogamy-medium.png)
+![Medium endogamy](download/endogamy-medium.png)
 
 or
 
