@@ -62,6 +62,8 @@ First, you should look for any matches that you have already identified. An iden
 
 Second, you should look for any clusters of at least 3-4 matches, even if you have not identified anyone in the cluster yet. Unknown clusters could open up entirely new branches of your tree -- but clearly they can be a lot more difficult to figure out.
 
+![Promising and not promsing clusters](endogamy/promising-not-promising-clusters.png)
+
 ### For each cluster, generate a series Similarity analyses
 
 For one cluster at a time, copy the corresponding Test IDs from Column C of the cluster diagram in Excel, and paste them into the "Test IDs to compare for similarity" field on the Similarity tab of Shared Clustering. Generate a similarity report for that cluster, then repeat for any other clusters that you have identified.
