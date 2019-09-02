@@ -37,6 +37,8 @@ If you can get all of your matches downloaded in a few hours, you should let the
 
 Otherwise, if Shared Clustering predicts that it will take days or weeks to download all of your matches, you have too many matches and shared matches for clustering to be successful. You should cancel the full download by closing the Shared Clustering window, and then continue with a Similarity analysis as below.
 
+![Long download time](endogamy/long-download.png)
+
 ### Download your matches from Ancestry with Shared Clustering using the "Endogamy Special" downloading option
 
 The "Endogamy Special" downloading option will download all of your matches, but it will only download the shared matches over 50 cM for each match. This should limit the download to a reasonable amount of data, while still downloading enough data to enable Similarity analysis.
