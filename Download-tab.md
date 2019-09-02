@@ -46,7 +46,9 @@ The 'Endogamy special' downloading option downloads all matches, just as the sec
 
 Again, this option should not be used in cases where it is possible to download all matches using the second option. But it's a functional backup for tests that simply cannot be downloaded completely in a reasonable amount of time.
 
-If you are unsure whether you should use the 'Endogamy special' downloading option, you can click the 'Check endogamy' button:
+If you are unsure whether you should use the 'Endogamy special' downloading option, you can click the 'Check endogamy' button.
+
+### Check endogamy button
 
 ![Check endogamy](download/check-endogamy.png)
 
