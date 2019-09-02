@@ -1,6 +1,6 @@
 [Endogamy](https://isogg.org/wiki/Endogamy) makes a mess of clustering. Instead of seeing nice solid clusters on a mostly-white background, a test taker with a heritage of endogamy will instead see a very "speckly" background, possibly across their entire cluster diagram. 
 
-![Low endogamy clusters](endogamy/low-endogamy-clusters.png) ![High endogamy clusters](endogamy/high-endogamy-clusters.png)
+![Low endogamy clusters](endogamy/low-endogamy-clusters.png) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![High endogamy clusters](endogamy/high-endogamy-clusters.png)
 
 Test results with endogamy will also show extremely high numbers of matches and shared matches. A test taker without endogamy might have 50,000 matches at Ancestry.com, each of those with a few dozen shared matches. In contrast, a test taker with endogamy could easily have 200,000 matches, each with thousands of shared matches.
 
