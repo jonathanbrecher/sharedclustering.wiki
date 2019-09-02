@@ -16,7 +16,7 @@ In some cases where endogamy makes normal clustering difficult, a combination of
 2. Download your matches from Ancestry with Shared Clustering using the "Endogamy Special" downloading option.
 3. Generate a cluster diagram using only the matches above 50 cM.
 4. Examine the cluster diagram and identify the most promising looking clusters.
-5. For each cluster, generate a series Similarity analyses, limited the similarity to only the test IDs for each cluster in turn.
+5. For each cluster, generate a series of Similarity analyses, limited the similarity to only the test IDs for each cluster in turn.
 6. Focus on the highest matches in each Similarity analysis for further research.
 
 ## Details
