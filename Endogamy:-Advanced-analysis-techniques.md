@@ -12,7 +12,7 @@ In some cases where endogamy makes normal clustering difficult, a combination of
 
 ## Summary
 
-1. Confirm that you truly do have endogamy. If not, use normal clustering for the best results.
+1. Use the [Check endogamy](Download-tab#check-endogamy-button) button to confirm that you truly do have endogamy. If not, use normal clustering for the best results.
 2. Download your matches from Ancestry with Shared Clustering using the "Endogamy Special" downloading option.
 3. Generate a cluster diagram using only the matches above 50 cM.
 4. Examine the cluster diagram and identify the most promising looking clusters.
