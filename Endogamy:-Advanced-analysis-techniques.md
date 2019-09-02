@@ -31,7 +31,7 @@ One of the quickest ways to check if clustering might work for you is to use the
 
 #### Just give it a try
 
-Another option is simply to try it and see. Start downloading all of your matches down to 6 cM, using the "Slow and complete" download option in Shared Clustering. Let the download run for a few minutes and see when it predicts that the download will finish. 
+Another option is simply to try it and see. Start downloading all of your matches down to 6 cM, using the "Slow and complete" download option in Shared Clustering. Let the download run for a few minutes until you get to the "Downloading shared matches" portion of the download and see when it predicts that the download will finish. 
 
 If you can get all of your matches downloaded in a few hours, you should let the full download run to completion and then generate clusters normally. 
 
