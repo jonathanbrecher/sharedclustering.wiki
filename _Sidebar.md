@@ -22,6 +22,7 @@
   * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
+  * [[Endogamy: Advanced analysis techniques]]
   * [[Clusters represent shared segments]]
 * [[Breaking brickwalls]]
 * [[Shared Clustering versus other clustering tools]]
