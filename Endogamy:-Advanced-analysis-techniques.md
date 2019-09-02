@@ -50,6 +50,8 @@ Generate a cluster diagram using the following settings in the Advanced options 
 * Lowest centimorgans to cluster: **50**
 * Lowest centimorgans in shared matches: **50**
 
+![Cluster over 50 cM options](endogamy/cluster-over-50.png)
+
 This will generate a cluster diagram containing your closest matches (but only a tiny percentage of your total matches).
 
 ### Examine the cluster diagram and identify the most promising looking clusters
