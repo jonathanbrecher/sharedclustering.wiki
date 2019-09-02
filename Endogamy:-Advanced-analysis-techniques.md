@@ -66,9 +66,11 @@ Second, you should look for any clusters of at least 3-4 matches, even if you ha
 
 ![Promising and not promsing clusters](endogamy/promising-not-promising-clusters.png)
 
-### For each cluster, generate a series Similarity analyses
+### Generate a Similarity analysis for each cluster
 
 For one cluster at a time, copy the corresponding Test IDs from Column C of the cluster diagram in Excel, and paste them into the "Test IDs to compare for similarity" field on the Similarity tab of Shared Clustering. Generate a similarity report for that cluster, then repeat for any other clusters that you have identified.
+
+![Similarity tab with Test IDs](endogamy/similarity-tab-with-test-ids.png)
 
 ### Focus on the highest matches in each Similarity analysis for further research
 
