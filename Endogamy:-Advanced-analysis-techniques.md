@@ -25,7 +25,13 @@ In some cases where endogamy makes normal clustering difficult, a combination of
 
 Many people who think they have endogamy can generate clusters just fine. Since Clustering will always give better results than Similarity, you shouldn't use Similarity unless you are sure that clustering will not work for you.
 
-One of the quickest ways to check if clustering might work for you is to try to download all of your matches down to 6 cM, using the "Slow and complete" download option in Shared Clustering. Let the download run for a few minutes and see when it predicts that the download will finish. 
+#### Use the Check endogamy button
+
+One of the quickest ways to check if clustering might work for you is to use the [Check endogamy](Download-tab#check-endogamy-button) button on the Download tab. That button should give a very quick, fairly accurate answer that says whether you have enough endogamy to make a difference to the clustering analysis.
+
+#### Just give it a try
+
+Another option is simply to try it and see. Start downloading all of your matches down to 6 cM, using the "Slow and complete" download option in Shared Clustering. Let the download run for a few minutes and see when it predicts that the download will finish. 
 
 If you can get all of your matches downloaded in a few hours, you should let the full download run to completion and then generate clusters normally. 
 
