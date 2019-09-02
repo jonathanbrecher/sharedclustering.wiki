@@ -1,5 +1,7 @@
 [Endogamy](https://isogg.org/wiki/Endogamy) makes a mess of clustering. Instead of seeing nice solid clusters on a mostly-white background, a test taker with a heritage of endogamy will instead see a very "speckly" background, possibly across their entire cluster diagram. 
 
+![Low endogamy clusters](endogamy/low-endogamy-clusters.png) ![High endogamy clusters](endogamy/high-endogamy-clusters.png)
+
 Test results with endogamy will also show extremely high numbers of matches and shared matches. A test taker without endogamy might have 50,000 matches at Ancestry.com, each of those with a few dozen shared matches. In contrast, a test taker with endogamy could easily have 200,000 matches, each with thousands of shared matches.
 
 Test takers with endogamy do not have "more relatives" than those without endogamy. The greater number of matches is simply the way that Ancestry interprets and reports the test results. Some matches over 100 cM may in fact be related only distantly, with their cM values greatly inflated by endogamy. Other matches under 10 cM might indeed be relatively close matches, perhaps downweighted by Ancestry's [Timber algorithm](https://blogs.ancestry.com/ancestry/2015/06/08/filtering-dna-matches-at-ancestrydna-with-timber/). The trick is how to figure out which of the reported matches are the best leads for further research and which are just noise from endogamy.
