@@ -28,7 +28,7 @@ It's also easy to see the the top left cluster is associated only with clusters 
 
 ## Edwards clusters
 
-That leaves a small set of 32 matches in 5 clusters that might give some leads on Mary's parents. These clusters contain five matches with known MCRAs of either Mary and her husband or Mary's daughter Delilah and Delilah's husband.
+That leaves a small set of 32 matches in 7 clusters that might give some leads on Mary's parents. These clusters contain five matches with known MCRAs of either Mary and her husband or Mary's daughter Delilah and Delilah's husband.
 
 ![Edwards and Goodman clusters](examples/goodman-brickwall-clusters-numbered.png) 
 
