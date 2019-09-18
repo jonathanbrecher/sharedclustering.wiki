@@ -4,7 +4,7 @@ Overlap involving gray areas can be more difficult to interpret.
 
 ![Overlapping clusters highlighted by gray background](examples/overlapping-57x57.png)  
 
-Gray background between clusters, or gray background shared between clusters, indicates clusters that are indirectly related. The gray background is also also a very useful part of cluster analysis -- and one of the most annoying because "indirectly related" could mean a lot of things. Small speckles of gray probably don't mean much. Large rectangles as shown here can indicate co-descent in the same way as red overlap.
+Gray background between clusters, or gray background shared between clusters, indicates clusters that are indirectly related. The gray background is also a very useful part of cluster analysis -- and one of the most annoying because "indirectly related" could mean a lot of things. Small speckles of gray probably don't mean much. Large rectangles as shown here can indicate co-descent in the same way as red overlap.
 
 In the example above, there actually is a direct overlap between the two clusters. The match at the overlap shared 33 cM with the test taker, while the other matches shared 20-25 cM. You can see the overlap a little bit, using the gray background as a hint to look for it.
 
