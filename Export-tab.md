@@ -1,6 +1,6 @@
 The Export tab provides way to export your downloaded matches into an Excel file that can be read easily. The Excel file exported from this tab contains no information about clusters or shared matches at all. It simply includes the highest-to-lowest list of all of your shared matches. Otherwise, the data is formatted in the same way as in [[the saved cluster diagram]]. 
 
-![Export default](export/default.png
+![Export default](export/default.png)
 
 ## Ancestry host name
 
