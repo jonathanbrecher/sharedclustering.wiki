@@ -14,6 +14,7 @@
     * [[The saved cluster diagram]]
   * [[Similarity tab]]
     * [[The saved similarity report]]
+  * [[Export tab]]
 * [[Interpreting clusters]]
   * [[Clusters with red overlap|Interpreting clusters with red overlap]]
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
