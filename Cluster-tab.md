@@ -98,7 +98,7 @@ This section accepts a list of test IDs, one per line, and creates a cluster dia
 
 Filtering the clusters to a smaller number of matches can also be helpful when investigating the under-20 cM matches, so that you are not overwhelmed by the huge number of low-strength matches in areas that you are not currently researching.
 
-In the Shared Clustering User Group on Facebook, Brian Schuck offered a good example of when it might be useful to use this field:
+In the [Shared Clustering User Group on Facebook](https://www.facebook.com/groups/1210379019118379), Brian Schuck offered a good example of when it might be useful to use this field:
 
 > Let's say you do a clustering exercise all the way to 6 cm and find 5000 matches that cluster with a minimum cluster size of 4 (which is what happens on my Dad's kit). That's a pretty big spreadsheet that is hard to visualize all at once. But I really want to research just a couple of clusters on a great great grandfather's side. If I've annotated all the close matches - I can identify which clusters might have that information. I then filter the spreadsheet to only contain those clusters and then copy the IDs, paste them in there and re-run the report. Now I have a spreadsheet with just a few hundred matches - and I can actually see what's going on with the clusters all at once. It just makes it more workable. I use this feature a lot for targeted research.
 
