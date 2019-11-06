@@ -2,11 +2,21 @@ The Upload Notes tab provides way to transfer notes from your computer back to t
 
 [[The saved cluster diagram]] includes a column with any notes that you had already entered on the Ancestry web site. As you work with the diagram, you might find more notes that you want to add as you identify more matches in your clusters. Or you might want to edit your existing notes once you see several of them listed next to each other in the spreadsheet. Rather than editing each match one at a time on the Ancestry web site, you can edit them in the spreadsheet and then upload them all at once.
 
+![Upload Notes default](upload-notes/default.png)
+
 ## Upload file format
 
 The Upload Notes tab works with an Excel Worksheet (*.xlsx) file that has at least three columns containing the text "Name", "Test ID", and "Notes" in the first row. Other columns are allowed, but only those three are required. This is the default format for files saved by the [[Cluster tab]]. [[Similarity tab]], and [[Export tab]] so you can edit those files in place and then simply upload the modified versions.
 
-![Upload Notes default](upload-notes/default.png)
+To prevent against accidentally deleting all of your notes, Shared Clustering will only remove a note from the Ancestry web site if you change the content of the note to "DELETE", "REMOVE", or "CLEAR".
+
+![Upload Notes file format](upload-notes/notes-upload-file.png)
+
+## Changed notes log file
+
+After all of the changed notes have been updated, Shared Clustering will save a file on your local computer that documents all of the changes, including the match's name, Test ID, and old and new notes. This file is completely unnecessary, since the new notes are on the Ancestry web site before this file is created. On the other hand, this file is also incredibly useful since it provides a way to undo your changes. If you need to recover your original notes, you can rename the Old Notes column in this file back to simply Notes, and then upload it again to get your old notes back on the Ancestry web site.
+
+![Changed Notes log file format](upload-notes/changed-notes-log-file.png)
 
 ## Username and password
 
