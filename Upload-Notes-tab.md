@@ -8,7 +8,9 @@ The Upload Notes tab provides way to transfer notes from your computer back to t
 
 The Upload Notes tab works with an Excel Worksheet (*.xlsx) file that has at least three columns containing the text "Name", "Test ID", and "Notes" in the first row. Other columns are allowed, but only those three are required. This is the default format for files saved by the [[Cluster tab]]. [[Similarity tab]], and [[Export tab]] so you can edit those files in place and then simply upload the modified versions.
 
-To prevent against accidentally deleting all of your notes, Shared Clustering will only remove a note from the Ancestry web site if you change the content of the note to "DELETE", "REMOVE", or "CLEAR".
+To prevent against accidentally deleting all of your notes, Shared Clustering will only remove a note from the Ancestry web site if you change the content of the note to the single word DELETE.
+
+Shared Clustering will upload all notes present in the file. This can take some time. If are working with a large cluster diagram that has many notes and you know that you changed only some of the notes, you can save some time by copying the changed rows (plus the header row) into a new, smaller file before uploading.
 
 ![Upload Notes file format](upload-notes/notes-upload-file.png)
 
@@ -17,6 +19,10 @@ To prevent against accidentally deleting all of your notes, Shared Clustering wi
 After all of the changed notes have been updated, Shared Clustering will save a file on your local computer that documents all of the changes, including the match's name, Test ID, and old and new notes. This file is completely unnecessary, since the new notes are on the Ancestry web site before this file is created. On the other hand, this file is also incredibly useful since it provides a way to undo your changes. If you need to recover your original notes, you can rename the Old Notes column in this file back to simply Notes, and then upload it again to get your old notes back on the Ancestry web site.
 
 ![Changed Notes log file format](upload-notes/changed-notes-log-file.png)
+
+## Uploading notes to different accounts
+
+It **is** possible to upload notes to a different account! This can be very useful for people who manage tests for several people in the same family, as it provides a way to copy notes from one account to another. It doesn't always make sense to copy notes to different accounts, so this action should be taken with care.
 
 ## Username and password
 
@@ -31,8 +37,6 @@ The username will be saved, and restored if you quit and relaunch the applicatio
 ![Test name](upload-notes/test-name.png)
 
 The test name lets you specify to which test to upload the notes should be uploaded.
-
-It **is** possible to upload notes to a different account! This can be very useful for people who manage tests for several people in the same family, as it provides a way to copy notes from one account to another. It doesn't always make sense to copy notes to different accounts, so this action should be taken with care.
 
 ### Progress bar
 
