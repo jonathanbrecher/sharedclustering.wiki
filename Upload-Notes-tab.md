@@ -42,4 +42,4 @@ The test name lets you specify to which test to upload the notes should be uploa
 
 ![Progress bar](cluster/progress-bar.png)
 
-The progress bar shows the status of the filtering operation.
+The progress bar shows the status of the uploading operation.
