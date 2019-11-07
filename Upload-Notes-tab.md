@@ -14,6 +14,12 @@ Shared Clustering will upload all notes present in the file. This can take some 
 
 ![Upload Notes file format](upload-notes/notes-upload-file.png)
 
+## Updating saved data
+
+Before Shared Clustering uploads new notes to the Ancestry web site, it give you an option to update any existing Shared Clustering data files that you have saved locally. This step is totally optional and does not affect the Ancestry web site at all. The goal is to get the updated notes into the data you have already downloaded, so you don't have to download all of your matches again just to get the updated notes into your future cluster diagrams.
+
+Shared Clustering will update as many local data files as you want, one at a time. To stop updating local data files, choose Cancel in the open file dialog. Once you stop updating the local data files, Shared Clustering will proceed on to uploading the changed notes to the Ancestry web site.
+
 ## Changed notes log file
 
 After all of the changed notes have been updated, Shared Clustering will save a file on your local computer that documents all of the changes, including the match's name, Test ID, and old and new notes. This file is completely unnecessary, since the new notes are on the Ancestry web site before this file is created. On the other hand, this file is also incredibly useful since it provides a way to undo your changes. If you need to recover your original notes, you can rename the Old Notes column in this file back to simply Notes, and then upload it again to get your old notes back on the Ancestry web site.
