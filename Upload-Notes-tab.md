@@ -4,6 +4,11 @@ The Upload Notes tab provides way to transfer notes from your computer back to t
 
 ![Upload Notes default](upload-notes/default.png)
 
+## Quickly downloading all notes for all matches
+
+If you are not interested in generating clusters... well, you're missing out. But if you _really_ are not interested in generating clusters, the Upload Notes tab works well in conjunction with [fast downloads of match data only](https://github.com/jonathanbrecher/sharedclustering/wiki/Download-tab#fast-downloads-of-match-data-only, to generate a spreadsheet that contains all of your primary matches (and their current notes) without taking the time to download the shared match information that is otherwise needed for generating clusters.
+
+
 ## Upload file format
 
 The Upload Notes tab works with an Excel Worksheet (*.xlsx) file that has at least three columns containing the text "Name", "Test ID", and "Notes" in the first row. Other columns are allowed, but only those three are required. This is the default format for files saved by the [[Cluster tab]]. [[Similarity tab]], and [[Export tab]] so you can edit those files in place and then simply upload the modified versions.
