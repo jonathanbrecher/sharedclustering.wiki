@@ -102,6 +102,20 @@ For tests with endogamy, each match may have thousands of shared matches, making
 
 **Recommendation**: Don't adjust this value unless you know for sure that the majority of the test matches have hundreds or thousands of shared matches.
 
+#### Fast downloads of match data only
+
+If you set the 'Lowest centimorgans of shared matches' value greater than the centimorgans of your closest match, then no data about shared matches will be downloaded at all. 
+
+On the one hand, this is a bad idea because clustering is based on shared matches, and if download no information about shared matches then you cannot generate clusters.
+
+On the other hand, downloading information about shared matches is by far the slowest part of downloading information from Ancestry. If you skip all of the shared match information, you can download the rest of the information about your primary matches _very_ quickly. Even people with hundreds of thousands of matches should be able to download information about those primary matches in 5-10 minutes, if they don't download the shared match info.
+
+Information downloaded about primary matches includes name, id, shared centimorgans and segments, common ancestors, and user-entered notes -- basically, everything included in [[the saved cluster diagram]] except the clusters themselves. You can then use the [[Export tab]] to get an easy-to-read spreadsheet with that information for all of your primary matches. You can also use the [[Upload Notes tab]] to edit your notes for each match and upload the updated notes back to the Ancestry web site.
+
+If you want to download only data about your primary matches, you should set the 'Lowest centimorgans of shared matches' higher than the highest of your shared matches:
+
+![No shared matches](download/no-shared-matches.png)
+
 ### Progress bar
 
 ![Progress bar](download/progress-bar.png)
