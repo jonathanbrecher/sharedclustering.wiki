@@ -2,7 +2,7 @@ Shared Clustering saves its similarity output in the first several columns of a 
 
 ![Spreadsheet Overview](similarityoutput/spreadsheet-overview.png)
 
-The results shown her are for a known third cousin of mine, with names changed. Due to severe endogamy, I had downloaded her results using the 'Endogamy special' downloading option: all matches, but only shared matches greater than 50 cM for each match. Denise, Melissa, Bonnie, my father, cgussie, and myself are all confirmed cousins and those are the Test IDs that I used to calculate similarity. Sarah is a first cousin to the test taker; I did not include her in the Test IDs because I'm most interested in more distant matches to the test taker.
+The results shown her are for a known third cousin of mine, with names changed. Due to severe endogamy, I had downloaded her results using the 'Endogamy special' downloading option: all matches, but only top 200 shared matches. Denise, Melissa, Bonnie, my father, cgussie, and myself are all confirmed cousins and those are the Test IDs that I used to calculate similarity. Sarah is a first cousin to the test taker; I did not include her in the Test IDs because I'm most interested in more distant matches to the test taker.
 
 Larry was not among the Test IDs that I provided, but he is indeed also a confirmed cousin, so Shared Clustering was right to find him even with his relatively low shared centimorgans. 
 
