@@ -8,7 +8,7 @@ Shared Clustering is a Windows application. It requires a Windows system to run.
 
 Shared Clustering is distributed using Microsoft [ClickOnce](https://en.wikipedia.org/wiki/ClickOnce) technology. That means that it will connect to the internet when you launch it to check for updates, and it will automatically download an update if it finds one.
 
-### Security warning during installation
+### Security warnings during installation
 
 Because Shared Clustering is not a signed using Windows Authenticode Code Signing, a security warning will be shown during installation. That warning will look something like this (exact content will vary based on your version of Windows):
 
@@ -19,6 +19,18 @@ It would cost [several hundred dollars per year](https://www.google.com/search?q
 Plus, buying the certificate accomplishes _nothing_ beyond turning off the warning. The warning is correct in general. Downloading software from the Internet indeed can potentially harm your computer. That's true whether the installer displays the warning or not. 
 
 I know that I'm trustworthy. If you're technically inclined, you can download the source code and build your own application and bypass the installer completely. For everyone else, if you don't already trust me then you certainly shouldn't trust anything I say that tries to convince you otherwise.
+
+#### A different security warning
+
+One person reported a slightly different security warning:
+
+![Administrator has blocked this application](downloading/administrator-has-blocked.png)
+
+"Your administrator has blocked this application because it potentially poses a security risk to your computer. Your security settings do not allow this application to be installed on your computer."
+
+That user was able to get past the warning by downloading and running the free [Trust Prompt Tool](https://www.gonnalearn.com/your-administrator-has-blocked-this-application-because-it-potentially-poses-a-security-risk-to-your-computer/). I have no experience with that tool, so I am providing that list as a point of information.
+
+This version of the error message is apparently fairly uncommon.
 
 ### What about a Macintosh version? A Linux version?
 
