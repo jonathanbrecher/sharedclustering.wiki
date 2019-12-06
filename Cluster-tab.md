@@ -102,6 +102,16 @@ In the [Shared Clustering User Group on Facebook](https://www.facebook.com/group
 
 > Let's say you do a clustering exercise all the way to 6 cm and find 5000 matches that cluster with a minimum cluster size of 4 (which is what happens on my Dad's kit). That's a pretty big spreadsheet that is hard to visualize all at once. But I really want to research just a couple of clusters on a great great grandfather's side. If I've annotated all the close matches - I can identify which clusters might have that information. I then filter the spreadsheet to only contain those clusters and then copy the IDs, paste them in there and re-run the report. Now I have a spreadsheet with just a few hundred matches - and I can actually see what's going on with the clusters all at once. It just makes it more workable. I use this feature a lot for targeted research.
 
+### Exclude clusters with greater than X members
+
+![Exclude clusters with greater than](cluster/exclude-clusters-with-greater-than.png)
+
+This value is rarely useful. In fact, it is actively harmful for most people and should normally be left blank. As a rule of thumb, this value should remain blank when generating clusters for any test with fewer than 5,000 matches over 20 cM.
+
+For a very few people, however, this value is the only way to get clusters to work at all. This value is designed for people who have mixed ethnicity with part of their heritage from an extremely endogamic ethnic group and part of their heritage from an ethnicity with no endogamy. The non-endogamic matches would generate nice clusters, except that the larger number of endogamic matches totally overwhelm the clustering.
+
+In the rare cases where this value is useful, it should be set to a number larger than the largest likely non-endogamic cluster size. A value of 200 is a reasonable first guess in cases like that, although it may need to be adjusted up or down to get the best results.
+
 ### Ancestry host name
 
 ![Ancestry host name](cluster/ancestry-host-name.png)
