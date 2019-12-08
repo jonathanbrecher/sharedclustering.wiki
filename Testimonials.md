@@ -4,6 +4,8 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
+* This is the biggest most exciting genetic genealogical development I've had since receiving the results of my first DNA test! *-P.S.*
+
 * I am no expert on this subject. I downloaded this tool out of desperation looking for something similar as you. I was extremely intimidated at the thought of it, but felt I needed just jump in an figure it out. And I am sooo thankful I did. *-C.R.*
 
 * The Shared Clustering tool (combined with GEDmatch) may have helped me open a possible answer to who may be the source of my Western European Y-DNA haplotype. A cluster of autosomal DNA (4th cousins to distant) matches all trace their common ancestry to a French merchant from Lyons... *-R. S.*
