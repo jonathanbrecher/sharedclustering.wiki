@@ -4,6 +4,8 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
+* Joel Hartley has written a detailed [blog about using Shared Clustering to analyze his matches](http://www.jmhartley.com/HBlog/2019/12/06/walking-my-clusters-back-jim-bartlett-method/). This is a VERY detailed blog, and possibly not the first thing that a new user of Shared Clustering should dive into. It has a LOT of good tips for an advanced user, though!
+
 * This is the biggest most exciting genetic genealogical development I've had since receiving the results of my first DNA test! *-P.S.*
 
 * I am no expert on this subject. I downloaded this tool out of desperation looking for something similar as you. I was extremely intimidated at the thought of it, but felt I needed just jump in an figure it out. And I am sooo thankful I did. *-C.R.*
