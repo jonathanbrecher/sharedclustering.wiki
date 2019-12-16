@@ -4,7 +4,9 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
-* Joel Hartley has written a detailed [blog about using Shared Clustering to analyze his matches](http://www.jmhartley.com/HBlog/2019/12/06/walking-my-clusters-back-jim-bartlett-method/). This is a VERY detailed blog, and possibly not the first thing that a new user of Shared Clustering should dive into. It has a LOT of good tips for an advanced user, though!
+* Joel Hartley has written a detailed blog about using Shared Clustering to analyze his matches [Walking My Clusters Back – Jim Bartlett Method](http://www.jmhartley.com/HBlog/2019/12/06/walking-my-clusters-back-jim-bartlett-method/). This is a VERY detailed blog, and possibly not the first thing that a new user of Shared Clustering should dive into. It has a LOT of good tips for an advanced user, though!
+
+* Ann Raymont has written a blog about [Automated note updates with Shared Clustering](https://dnasleuth.wordpress.com/2019/12/01/automated-note-updates-with-shared-clustering/). The blog gives a good overview of clustering in general and Shared Clustering in particular, before diving into the narrower topic of automated note updates.
 
 * This is the biggest most exciting genetic genealogical development I've had since receiving the results of my first DNA test! *-P.S.*
 
