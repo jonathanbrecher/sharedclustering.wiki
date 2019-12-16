@@ -8,6 +8,8 @@ Most recent on top.
 
 * Ann Raymont has written a blog about [Automated note updates with Shared Clustering](https://dnasleuth.wordpress.com/2019/12/01/automated-note-updates-with-shared-clustering/). The blog gives a good overview of clustering in general and Shared Clustering in particular, before diving into the narrower topic of automated note updates.
 
+* Jim Bartlett has written a blog [Shared Clustering – A Great Tool!](https://segmentology.org/2019/11/29/shared-clustering-a-great-tool/)
+
 * This is the biggest most exciting genetic genealogical development I've had since receiving the results of my first DNA test! *-P.S.*
 
 * I am no expert on this subject. I downloaded this tool out of desperation looking for something similar as you. I was extremely intimidated at the thought of it, but felt I needed just jump in an figure it out. And I am sooo thankful I did. *-C.R.*
