@@ -28,6 +28,12 @@ Of course, if you copy the test IDs for the maternal matches, you can get a clus
 
 ![Maternal matches only](examples/filtering/maternal-matches-only.png)
 
+## Filtering to grandparents
+
+The process described above for parents will also work for grandparents (and great-grandparents), if you are fortunate enough to have grandparents who have tested at Ancestry DNA.
+
+Finding clusters that match a tested grandparent would be exactly the same. Finding clusters for an untested grandparent is a little bit trickier. If you simply exclude clusters from your maternal grandmother, the clusters that are left might be from your maternal grandfather, or they might be from your paternal side. In a case like that, you might look at clusters that match your mother but don't match your maternal grandmother. Adding you mother as a second filter would eliminate your paternal matches and the remaining clusters in hat case _would_ be limited to just your maternal grandfather.
+
 ## Filtering to more distant matches
 
 The same process can be used to filter your clusters to show for example only the matches that you share with a first cousin or a second cousin. But be careful! 
