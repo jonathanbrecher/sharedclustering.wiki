@@ -21,7 +21,7 @@
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
   * [[Isolated clusters|Interpreting isolated clusters]]
   * [[Close relatives]]
-    * [[Filtering maternal or paternal matches]]
+    * [[Filtering maternal or paternal matches|Filtering matches]]
   * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
