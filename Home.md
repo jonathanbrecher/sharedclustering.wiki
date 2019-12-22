@@ -26,6 +26,7 @@ If the previous link doesn't work for you, [click here to download the same thin
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
   * [[Isolated clusters|Interpreting isolated clusters]]
   * [[Close relatives]]
+    * [[Filtering maternal or paternal matches]]
   * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
