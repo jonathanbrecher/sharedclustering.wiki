@@ -28,4 +28,12 @@ Of course, if you copy the test IDs for the maternal matches, you can get a clus
 
 ![Maternal matches only](examples/filtering/maternal-matches-only.png)
 
+## Filtering to more distant matches
 
+The same process can be used to filter your clusters to show for example only the matches that you share with a first cousin or a second cousin. But be careful! 
+
+If you have a maternal first cousin, you can be fairly confident that all matches shared with that cousin are maternal matches to you. That's good.
+
+You can't assume the opposite, though! In the maternal/paternal example above you could assume that any match that wasn't maternal must be paternal. The same isn't true for relatives beyond your direct ancestors. If a match is not shared with your maternal first cousin, they could still be a maternal match. You have many maternal segments that were not inherited by your maternal first cousin. 
+
+If you exclude the matches shared with your maternal first cousin, you will be left with all of your paternal matches AND some of your maternal matches that happened not to be shared with your cousin. This might still be useful in some cases, as long as you don't assume that everyone "has to be" paternal. Some of them won't be.
