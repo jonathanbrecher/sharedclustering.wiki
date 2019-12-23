@@ -30,7 +30,7 @@ If the previous link doesn't work for you, [click here to download the same thin
   * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
-  * [[Endogamy: Advanced analysis techniques]]
+  * [[Endogamy - Advanced analysis techniques]]
   * [[Clusters represent shared segments]]
 * [[Breaking brickwalls]]
 * [[Caveats]]
