@@ -37,9 +37,9 @@ After all of the changed notes have been updated, Shared Clustering will save a 
 
 ## Uploading notes to different accounts
 
-It **is** possible to upload notes to a different account! This can be very useful for people who manage tests for several people in the same family, as it provides a way to copy notes from one account to another. It doesn't always make sense to copy notes to different accounts, so this action should be taken with care.
+It **is** possible to upload notes, stars and groups to a different account! This can be very useful for people who manage tests for several people in the same family, as it provides a way to copy those values from one account to another (group names must match exactly in the account being updated). It doesn't always make sense to copy notes to different accounts, so this action should be taken with care.
 
-If you upload notes to a different account, the notes will only be updated for people who are matches to both accounts.
+If you upload notes to a different account, the values will only be updated for people who are matches to both accounts.
 
 ## Username and password
 
