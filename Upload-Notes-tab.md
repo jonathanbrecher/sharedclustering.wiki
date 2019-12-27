@@ -1,6 +1,6 @@
-The Upload Notes tab provides way to transfer notes from your computer back to the Ancestry web site.
+The Upload Notes tab provides way to transfer notes from your computer back to the Ancestry web site. You can use the same process to make batch changes to starred matches and to the "colored dots" groups assigned to each match.
 
-[[The saved cluster diagram]] includes a column with any notes that you had already entered on the Ancestry web site. As you work with the diagram, you might find more notes that you want to add as you identify more matches in your clusters. Or you might want to edit your existing notes once you see several of them listed next to each other in the spreadsheet. Rather than editing each match one at a time on the Ancestry web site, you can edit them in the spreadsheet and then upload them all at once.
+[[The saved cluster diagram]] includes a column with any notes that you had already entered on the Ancestry web site, along with columns showing whether the match is starred and the groups assigned to each match. As you work with the diagram, you might find more notes that you want to add as you identify more matches in your clusters. Or you might want to edit your existing notes once you see several of them listed next to each other in the spreadsheet. Rather than editing each match one at a time on the Ancestry web site, you can edit them in the spreadsheet and then upload them all at once.
 
 ![Upload Notes default](upload-notes/default.png)
 
