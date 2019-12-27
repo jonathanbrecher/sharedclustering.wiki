@@ -6,16 +6,20 @@ The Upload Notes tab provides way to transfer notes from your computer back to t
 
 ## Quickly downloading all notes for all matches
 
-If you are not interested in generating clusters... well, you're missing out. But if you _really_ are not interested in generating clusters, the Upload Notes tab works well in conjunction with [fast downloads of match data only](https://github.com/jonathanbrecher/sharedclustering/wiki/Download-tab#fast-downloads-of-match-data-only), to generate a spreadsheet that contains all of your primary matches (and their current notes) without taking the time to download the shared match information that is otherwise needed for generating clusters.
+If you are not interested in generating clusters... well, you're missing out. But if you _really_ are not interested in generating clusters, the Upload Notes tab works well in conjunction with [fast downloads of match data only](https://github.com/jonathanbrecher/sharedclustering/wiki/Download-tab#fast-downloads-of-match-data-only), to generate a spreadsheet that contains all of your primary matches (and their current notes, stars, and groups) without taking the time to download the shared match information that is otherwise needed for generating clusters.
 
 
 ## Upload file format
 
-The Upload Notes tab works with an Excel Worksheet (*.xlsx) file that has at least three columns containing the text "Name", "Test ID", and "Notes" in the first row. Other columns are allowed, but only those three are required. This is the default format for files saved by the [[Cluster tab]]. [[Similarity tab]], and [[Export tab]] so you can edit those files in place and then simply upload the modified versions.
+The Upload Notes tab works with an Excel Worksheet (*.xlsx) file that has at least two columns containing the text "Name", and "Test ID", and at least one other column for "Starred", "Notes", or the name of some group in the first row. Other columns are allowed, but only those are required. This is the default format for files saved by the [[Cluster tab]]. [[Similarity tab]], and [[Export tab]] so you can edit those files in place and then simply upload the modified versions.
 
-To prevent against accidentally deleting all of your notes, Shared Clustering will only remove a note from the Ancestry web site if you change the content of the note to the single word DELETE.
+New notes should be entered with the text of the new note. For stars and groups, it may be convenient to use the word ADD, although any non-blank value will be treated as turning on a star or a group.
 
-Shared Clustering will upload all notes present in the file. This can take some time. If are working with a large cluster diagram that has many notes and you know that you changed only some of the notes, you can save some time by copying the changed rows (plus the header row) into a new, smaller file before uploading.
+To prevent against accidentally deleting all of your notes, stars, and groups, blank cells will always be treated as "no change", preserving whatever values are present on the Ancestry web site.
+
+Shared Clustering will only remove data from the Ancestry web site if you change the content of the cell to the single word DELETE in the Excel cell. The same DELETE word should be used when removing notes, stars, or groups.
+
+Shared Clustering will upload all notes, stars, and groups present in the file. This can take some time. If are working with a large cluster diagram that has many notes and you know that you changed only some of the notes, you can save some time by copying the changed rows (plus the header row) into a new, smaller file before uploading.
 
 ![Upload Notes file format](upload-notes/notes-upload-file.png)
 
