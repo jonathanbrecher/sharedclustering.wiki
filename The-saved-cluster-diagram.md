@@ -85,6 +85,14 @@ Two clusters are correlated (or associated) when you can read horizontally from 
 
 There are lots of reasons that one match might appear in several clusters, and many of the reasons are unhelpful to a genetic genealogist. If one or two members of a cluster are correlated with another cluster, that probably doesn't mean much. Correlated clusters become interesting when many matches are correlated between the same clusters. In the example shown here, cluster 3 appears as a correlated cluster for several matches. That is probably worth some time for a researcher to investigate.
 
+## Groups
+
+![Groups](output/groups.png)
+
+If you used the "colored dots" groups feature on the Ancestry website to attach comments to your matches, the group colors will be repeated here for convenience. This can save a lot of time when interpreting the clusters, since you have easy access to the research you have already completed.
+
+Each group is listed in a separate column, with the group name as the column header. The groups are listed in alphabetical order, using the same colors as on the Ancestry web site. The column widths are very narrow by default, to fit as much as possible on the screen, but can be widened in Excel if you want to read the headers.
+
 ## Note
 
 ![Note](output/note.png)
