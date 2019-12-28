@@ -32,6 +32,20 @@ That user was able to get past the warning by downloading and running the free [
 
 This version of the error message is apparently fairly uncommon.
 
+#### Norton is VERY protective
+
+Recent versions of Norton AntiVirus have become VERY protective, blocking all sorts of stuff. One example message is shown here:
+
+![Norton Download Insight](downloading/norton-download-insight.png)
+
+Norton's message is accurate, as far as it goes. Shared Clustering does indeed have very few users, especially compared to programs like Microsoft Word or Google Chrome. Many types of fresh malware also have very few users. Norton isn't wrong in being conservative here.
+
+On the other hand, there's nothing _automatically_ bad about having few users. Shared Clustering is designed to do one thing and do it well. It will never have millions of users. That's simply not the point of the software.
+
+FWIW, Norton agrees that there isn't necessarily a problem here. It says that the software is "Unproven", not that it's malicious. Norton is being extra careful because they don't know for sure.
+
+Ultimately, it's up to you what to do about this. If it bothers you that Norton can't sign off on Shared Clustering, then you shouldn't use Shared Clustering. If you're comfortable using it, then you should go ahead and use it. If you want to hear from other people who ARE using it, you can check out the [Shared Clustering User Group](https://github.com/jonathanbrecher/sharedclustering/wiki/Technical-support#user-group) on Facebook.
+
 ### What about a Macintosh version? A Linux version?
 
 Right now, Shared Clustering is only available for Windows. Sorry. However, Shared Clustering is also Open Source. I think it would be great if someone would like to take the source code and compile it into a Macintosh or Linux (or any other) version.
