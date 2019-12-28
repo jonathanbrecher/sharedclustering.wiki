@@ -4,4 +4,6 @@ Keep in mind, though, that I have a day job and this isn't it. I created Shared 
 
 ## User group
 
-I've create a [Shared Clustering User Group](https://www.facebook.com/groups/1210379019118379/?ref=group_header) as a forum where users can help each other when I'm doing other silly things such a sleeping.
+I've create a [Shared Clustering User Group](https://www.facebook.com/groups/sharedclustering) as a forum where users can help each other when I'm doing other silly things such a sleeping.
+
+The [Genetic Genealogy Tips & Techniques](https://www.facebook.com/groups/geneticgenealogytipsandtechniques/) also has lots of good advice about clustering and genetic genealogy in general.
