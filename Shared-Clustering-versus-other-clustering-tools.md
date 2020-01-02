@@ -20,7 +20,7 @@ The main limitation is unavoidable. Since Shared Clustering -- and all clusterin
 
 Ancestry does not normally include matches under 20 cM when displaying shared match lists on their web site. They label the under-20 cM matches as "distant", and they are often correct about that. Some of the under-20 cM matches are less distant than others, though.
 
-Shared Clustering can [add the under-20 cM matches to the clusters](Distant-matches} formed from the stronger matches. To do that, it needs a complete download of all of your matches. A complete download can take a very long time, often as long as 12-24 hours. The time is worthwhile, though, as adding the under-20 cM matches will typically _triple_ the size of the clusters. This is another HUGE benefit when doing research!
+Shared Clustering can [add the under-20 cM matches to the clusters](Distant-matches) formed from the stronger matches. To do that, it needs a complete download of all of your matches. A complete download can take a very long time, often as long as 12-24 hours. The time is worthwhile, though, as adding the under-20 cM matches will typically _triple_ the size of the clusters. This is another HUGE benefit when doing research!
 
 ## Association between clusters
 
