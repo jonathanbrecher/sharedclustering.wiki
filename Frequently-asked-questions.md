@@ -1,3 +1,7 @@
+## Is a Macintosh version available?
+
+Shared Clustering is Open Source. That means that anyone can take the code I've written, and run with it. I'd love for someone to contribute a Mac version, while I continue to focus on improving the algorithms themselves...
+
 ## How can I set the maximum / minimum centimorgan limits to cluster?
 
 It's a bad idea to limit the clustering based on some cM cutoff value. Shared Clustering loves data. You won't hurt your results by including more matches, and you will get better clusters if Shared Clustering has more data to work with.
