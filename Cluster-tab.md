@@ -112,6 +112,26 @@ For a very few people, however, this value is the only way to get clusters to wo
 
 In the rare cases where this value is useful, it should be set to a number larger than the largest likely non-endogamic cluster size. A value of 200 is a reasonable first guess in cases like that, although it may need to be adjusted up or down to get the best results.
 
+### Anonymize output
+
+![Anonymize output](cluster/anonymize-output.png)
+
+When the Anonymize Output option is turned on, all personally identifiable information will be randomized in the cluster diagram. The resulting diagram can be safely shared without revealing any personal information about yourself or your matches. This can be useful when sharing cluster diagrams in discussion groups that insist on fully aononymized information.
+
+Specifically, the following data is affected by anonymization:
+
+* The last name of each match is converted to one of the top 5,000 most common last names in the United States. Each name is converted in a consistent but non-reversable manner. That means that you'll get the same names if you create anonymized cluster diagrams several times in a row, but nobody will be able to convert the anonymized names back to the actual names in your match list. First names are not anonymized because they are not identifiable by themselves. The overall formatting of each name (capitalization, spaces, etc.) is preserved as much as possible between the original and anonymized names, so that someone who _does_ know what the original names were might be able to orient themselves even with the anonymized names.
+
+* The Test ID is fully anonymized
+* The Link is non-clickable
+* The Shared Centimorgans and Shared Segments values are not modified. These are just numbers and are not identifiable on their own. Plus, these values can be important when interpreting the rest of the diagram.
+* The Tree link is non-clickable, but the Tree Type and Tree Size values are not modified.
+* Last names of common ancestors are anonymized in the same was as the last names of the matches
+* Colored-dot group names are renamed to Group1, Group2, etc
+* Notes are blanked out
+
+Unlike all of the other settings, this value is not saved. Anonymized output will always be turned off after a fresh launch of Shared Clustering, in order to prevent some very confusing output from forgetting that the setting was turned on.
+
 ### Ancestry host name
 
 ![Ancestry host name](cluster/ancestry-host-name.png)
