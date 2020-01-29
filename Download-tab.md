@@ -54,15 +54,20 @@ If you are unsure whether you should use the 'Endogamy special' downloading opti
 
 The 'Check endogamy' button is enabled after you have signed in to Ancestry. It will examine a few of the matches for the selected test and report whether the test has significant endogamy:
 
-![High endogamy](download/endogamy-high.png)
+![1% shared match frequency](download/endogamy-1-percent.png)
 
 or
 
-![Medium endogamy](download/endogamy-medium.png)
+![10% shared match frequency, partial](download/endogamy-10-percent-partial.png)
+
 
 or
 
-![Low endogamy](download/endogamy-low.png)
+![10% shared match frequency](download/endogamy-10-percent.png)
+
+or
+
+![50% shared match frequency](download/endogamy-50-percent.png)
 
 ### Testing for endogamy? Really?
 
@@ -70,9 +75,15 @@ Well, no, not really. Endogamy is a description of events that happened hundreds
 
 When you click the 'Check endogamy' button, Shared Clustering select 10 matches at roughly the 20 cM match level. The 20 cM level is right at the boundary between what Ancestry calls '4th to 6th cousins' and 'Distant cousins'. In other words, these are distant matches. 
 
-For most people without any endogamy, their 20 cM matches have very few shared matches at all, perhaps a handful of shared matches or a dozen shared matches at most. In contrast, people with heavy endogamy will find that their matches have hundreds or thousands of shared matches, even for matches at the 20 cM level. Shared Clustering uses that difference to make an educated guess about whether the tester has endogamy or not.
+For each of those matches, Shared Clustering counts the number of shared matches and divides that by the total number of matches over 20 cM. Each of those ratios is between 0 (no shared matches at all) and 1 (every single match is a shared match).
 
-That leaves a third possibility. Some people might have endogamy only through one parent or one grandparent. Not surprisingly, those people have an intermediate number of shared matches. Unfortunately, it is hard to predict the results of clustering for people with partial endogamy. Some people get good results, some get poor results. The best that Shared Clustering can do is give a wishy-washy answer for people in this category. These people probably should try normal clustering in hopes that it works well for them, but be prepared to look at similarity if clustering doesn't work well.
+People without endogamy have very few shared matches, on average, for each match. They typically have shared match ratios under 2%. Clustering will work well for test results with very low shared match ratios.
+
+Ashkenazi testers seem to have tens of thousands of matches over 20 cM, where each match has thousands of shared matches. They have shared match ratios around 10%. Clustering can work for these tests, but it does not always work well. The "Endogamy special" downloading option might be needed to deal with the large number of shared matches. 
+
+Some ethnic groups, including those with Pacific Island and New Mexico heritage, have shared match ratios over 50%. Clustering will almost certainly not work for these tests, and Similarity probably won't work either.
+
+There is another possibility. Some people might have endogamy only through one parent or one grandparent. Not surprisingly, those people have an intermediate number of shared matches. Unfortunately, it is hard to predict the results of clustering for people with partial endogamy. Any matches outside of the endogamic groups will probably cluster well. The rest might work well or might give poor results. These people probably should try normal clustering in hopes that it works well for them, but be prepared to look at similarity if clustering doesn't work well.
 
 ## Advanced options
 
