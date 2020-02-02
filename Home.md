@@ -4,7 +4,7 @@ Shared Clustering is a tool that allows an advanced or expert genetic genealogis
 
 If the previous link doesn't work for you, [click here to download the same thing in *.zip format](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.zip). But try the main link first. It seems to work fine for most people.
 
-See also an [[Introductory video]], about 15 minutes long.
+See also an [[introductory video]], about 15 minutes long.
 
 
 * [[Introduction|Home]]
