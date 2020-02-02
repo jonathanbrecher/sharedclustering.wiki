@@ -1,6 +1,7 @@
 **[Click here to download](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)**
 
 * [[Introduction|Home]]
+  * [[Introductory video]]
   * [[Why cluster?|Why cluster]]
   * [[Caveats]]
   * [[System requirements]]
