@@ -20,6 +20,12 @@ Plus, buying the certificate accomplishes _nothing_ beyond turning off the warni
 
 I know that I'm trustworthy. If you're technically inclined, you can download the source code and build your own application and bypass the installer completely. For everyone else, if you don't already trust me then you certainly shouldn't trust anything I say that tries to convince you otherwise.
 
+#### Windows Defender security warning
+
+Here is the corresponding warning from Windows Defender. Clicking on the "More info" link will reveal the option to continue with the installation.
+
+![Windows Defender](downloading/windows-defender.png)
+
 #### A different security warning
 
 One person reported a slightly different security warning:
