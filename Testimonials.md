@@ -4,6 +4,8 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
+* I really love this application. It's the first clustering app that I have been able to make sense of and use to further my research. *-A.B.*
+
 * Joel Hartley has written a detailed blog about using Shared Clustering to analyze his matches [Walking My Clusters Back – Jim Bartlett Method](http://www.jmhartley.com/HBlog/2019/12/06/walking-my-clusters-back-jim-bartlett-method/). This is a VERY detailed blog, and possibly not the first thing that a new user of Shared Clustering should dive into. It has a LOT of good tips for an advanced user, though!
 
 * Jim Bartlett is working on a technique that uses Shared Clustering to analyze progressively more distant matches. [Walking The Clusters Back](https://segmentology.org/2019/12/01/walking-the-clusters-back/). Also followups in [Part II](https://segmentology.org/2019/12/05/walking-the-clusters-back-ii/) and [Part III](https://segmentology.org/2019/12/14/walking-the-clusters-back-iii/).
