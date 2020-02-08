@@ -1,3 +1,6 @@
+* [Is a Macintosh version available?](#is-a-macintosh-version-available)
+* [How can I set the maximum / minimum centimorgan limits to cluster?](#how-can-i-set-the-maximum--minimum-centimorgan-limits-to-cluster)
+
 ## Is a Macintosh version available?
 
 Shared Clustering is Open Source. That means that anyone can take the code I've written, and run with it. I'd love for someone to contribute a Mac version, while I continue to focus on improving the algorithms themselves...
