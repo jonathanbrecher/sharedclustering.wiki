@@ -1,4 +1,5 @@
 * [Is a Macintosh version available?](#is-a-macintosh-version-available)
+* [Can I view the files with something other than Microsoft Excel?](#can-i-view-the-files-with-something-other-than-microsoft-excel)
 * [How can I set the maximum / minimum centimorgan limits to cluster?](#how-can-i-set-the-maximum--minimum-centimorgan-limits-to-cluster)
 
 ## Is a Macintosh version available?
