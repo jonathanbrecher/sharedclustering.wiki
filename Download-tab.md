@@ -14,7 +14,7 @@ The username will be saved, and restored if you quit and relaunch the applicatio
 
 ![Test name](download/test-name.png)
 
-The test name lets you specify which test to download data from.
+The test name lets you specify which test to download data from. The test name(s) will only be populated after you have entered your Ancestry DNA username and password and clicked Sign In.
 
 Some people have access to multiple tests, either because they manage tests for several people or because other tests have been shared with them. If you only have access to one test, that will be the only option. 
 
