@@ -1,4 +1,20 @@
-# Overview for recruiters and hiring managers
+* [Introduction](#introduction)
+* [Problem statement](#problem-statement)
+* [The clustering algorithm](#the-clustering-algorithm)
+* * [Alternate clustering algorithms](#alternate-clustering-algorithms)
+* [Development environment](#development-environment)
+* * [Why not a web application?](#why-not-a-web-application)
+* [Other things recruiters and hiring managers could look at](#other-things-recruiters-and-hiring-managers-could-look-at)
+* * [Solving a real-life problem](#solving-a-real-life-problem)
+* * [Source code and coding style](#source-code-and-coding-style)
+* * * [SOLID principles](#solid-principles)
+* * * [Bug fixes versus new feature development](#recruiters#bug-fixes-versus-new-feature-development)
+* * * [Performance](#performance)
+* * [User interface](#user-interface)
+* * [User documentation](#user-documentation)
+* * [Conclusion](#conclusion)
+
+# Introduction
 
 The Shared Clustering project was born out of a real problem that I thought I could solve, and that I wanted to solve for my own benefit and for others. This is what I most enjoy -- taking a real-world, valuable problem, and working out a solution that nobody else has thought of.
 
@@ -62,7 +78,7 @@ The third issue is the amount of data involved. A typical cluster digram could e
 
 ### Counterpoint: Cross-platform support
 
-In fairness, there is at least one big drawback to a Windows desktop application -- unlike a web application, the desktop application can only be run by people who have Windows. Maybe I'll make a Mac version some day. Maybe someone will contribute a Mac version to this Open Source project before I do it myself.
+There is at least one big drawback to a Windows desktop application -- unlike a web application, the desktop application can only be run by people who have Windows. Maybe I'll make a Mac version some day. Maybe someone will contribute a Mac version to this Open Source project before I do it myself.
 
 # Other things recruiters and hiring managers could look at
 
