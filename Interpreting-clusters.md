@@ -50,7 +50,7 @@ This can be seen visually:
 
 Imagine that person is person Y and has 30 shared matches with the person you are clustering. Imagine also that of those 30 people, X appears in 20 of them. So, 20 out of 30 -- 0.667 -- is the starting point of the calculation, and 1 is added to this because X and Y appear in each others lists. So we end up with 1.667 in the Row for Y and the column for X. 
 
-Now imagine that X has 60 shared matches with the cluster person. As he shares 20 of them with Y, he will get a score of 20/30 = 0.333 initially moving to 1.333 after the extra 1 is added for the direct match. So the row of X and column of Y will have 1.333 and will appear in a lighter tone than the opposite one.
+Now imagine that X has 60 shared matches with the cluster person. As he shares 20 of them with Y, he will get a score of 20/60 = 0.333 initially moving to 1.333 after the extra 1 is added for the direct match. So the row of X and column of Y will have 1.333 and will appear in a lighter tone than the opposite one.
 
 ...but really, there's little point in worrying about this. As discussed above, the red / gray / white colors are important. The exact shades of each color don't matter much at all.
 
