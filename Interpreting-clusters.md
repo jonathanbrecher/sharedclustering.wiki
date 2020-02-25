@@ -46,7 +46,7 @@ This asymmetry can be seen most clearly for [very close relatives](Close-relativ
 
 This can be seen visually:
 
-![Asymmetry](output/asymmetry.jpg)
+![Asymmetry](output/asymmetry.png)
 
 Imagine that person is person Y and has 30 shared matches with the person you are clustering. Imagine also that of those 30 people, X appears in 20 of them. So, 20 out of 30 -- 0.667 -- is the starting point of the calculation, and 1 is added to this because X and Y appear in each others lists. So we end up with 1.667 in the Row for Y and the column for X. 
 
