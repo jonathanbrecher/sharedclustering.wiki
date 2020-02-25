@@ -38,9 +38,19 @@ As a special cases, if Bill shows up on Amy's _own_ shared match list, then the 
 
 The values in the range of 0...1 are shown in shades of gray. The ones in the range of 1...2 are shown in shades of red.
 
-Note that the correlations are not symmetric. Even if every shared match list that includes Amy also includes Bill, that does _not_ guarantee that every shared match list that includes Bill also includes Amy.
+### Asymmetric clusters
+
+The correlations are not symmetric. Even if every shared match list that includes Amy also includes Bill, that does _not_ guarantee that every shared match list that includes Bill also includes Amy.
 
 This asymmetry can be seen most clearly for [very close relatives](Close-relatives) such as parents. If your mother has been tested, then every maternal match also includes your mother in their shared matches. But if Cindy is one of your maternal relatives, then she may be included in only a very small fraction of the match lists that include your mother. This results in very dark vertical red stripes in the columns for close relatives, but very light horizontal stripes for in the rows.
+
+This can be seen visually:
+
+![Asymmetry](output/asymmetry.png)
+
+Imagine that person is person Y and has 30 shared matches with the person you are clustering. Imagine also that of those 30 people, X appears in 20 of them. So, 20 out of 30 -- 0.667 -- is the starting point of the calculation, and 1 is added to this because X and Y appear in each others lists. So we end up with 1.667 in the Row for Y and the column for X. 
+
+Now imagine that X has 60 shared matches with the cluster person. As he shares 20 of them with Y, he will get a score of 20/30 = 0.333 initially moving to 1.333 after the extra 1 is added for the direct match. So the row of X and column of Y will have 1.333 and will appear in a lighter tone than the opposite one.
 
 ### OK, but why those numbers?
 
