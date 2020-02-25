@@ -52,6 +52,8 @@ Imagine that person is person Y and has 30 shared matches with the person you ar
 
 Now imagine that X has 60 shared matches with the cluster person. As he shares 20 of them with Y, he will get a score of 20/30 = 0.333 initially moving to 1.333 after the extra 1 is added for the direct match. So the row of X and column of Y will have 1.333 and will appear in a lighter tone than the opposite one.
 
+...but really, there's little point in worrying about this. As discussed above, the red / gray / white colors are important. The exact shades of each color don't matter much at all.
+
 ### OK, but why those numbers?
 
 Mostly, just "because". I tried a lot of different ways to measure the correlation between matches. I've left some of the failed attempts visible in the source code so that other people can think about different approaches. I went with the approach that produced the clusters that I thought looked the best. 
