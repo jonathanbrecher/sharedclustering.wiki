@@ -13,7 +13,7 @@ I realize that doesn't help the people who only have a Mac right now. Once you d
 Are you sure that's what it says? What message did you get, exactly? Some antivirus software says that Shared Clustering _might_ have a virus. That's true of course. Also not terribly helpful, since any software _might_ have a virus.
 If you have a message that it actually DOES have a virus, that would be a concern -- and also would be unlikely.
 
-See more discussion in the [[system requirements|System-requirements#security-warnings-during-installation]]
+See more discussion in the [[system requirements|System-requirements#security-warnings-during-installation]].
 
 ## Can I view the files with something other than Microsoft Excel?
 
