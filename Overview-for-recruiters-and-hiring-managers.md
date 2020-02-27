@@ -126,7 +126,7 @@ The resulting cluster diagram could easily lead the genealogical researcher to w
 
 ## User interface
 
-In fairness, the user interface of the Shared Clustering application is at best adequate. I'm not going to defend the interface, beyond that it serves its purpose of making the application usable. 
+The user interface of the Shared Clustering application is at best adequate. I'm not going to defend the interface, beyond that it serves its purpose of making the application usable. 
 
 I don't pretend that I'm a great UI designer. If you're looking for a full-time UI designer, you want someone other than me.
 
@@ -134,7 +134,7 @@ I don't pretend that I'm a great UI designer. If you're looking for a full-time 
 
 I think I can safely say that the user documentation is better than average. Software should always be usable even without any documentation, and that is true here also. But having good documentation can be useful.
 
-In this case, I've released the Shared Clustering application to a fairly non-technical user base. The documentation is some measure of self-defense. For every question answered clearly in the documentation, that's one less questions that I have to answer personally. That approach has worked well. I do get questions from time to time, but very few of them are questions that people could have answered for themselves. I enjoy questions that make me think. Some of the best feature enhancements are prompted by external users who ask good questions.
+In this case, I've released the Shared Clustering application to a fairly non-technical user base. The documentation is provided in my own self-defense. For every question answered clearly in the documentation, that's one less question that I have to answer personally. This approach has worked well. I do get questions from time to time, but very few of them are questions that people could have answered for themselves. I enjoy questions that make me think. Some of the best feature enhancements are prompted by external users who ask good questions.
 
 # Conclusion
 
