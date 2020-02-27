@@ -110,7 +110,7 @@ Shared Clustering is intended to be an easily usable, interactive application.
 
 As mentioned above, the initial data download is throttled by Ancestry.com, That's unfortunate. Even though I cannot increase the download speed, I have provided status messages and a progress bar that reports accurately how much time remains.
 
-After the data is complete, the rest of the analysis is performed on the user's local computer. At that point, the rest of the performance is under my control.
+After the download is complete, the rest of the analysis is performed on the user's local computer. At that point, the rest of the performance is under my control.
 
 The generation of a DNA match cluster diagram is fundamentally a version of the travelling salesman problem. As such, an exact solution is NP-complete. Fortunately, knowledge of the domain allows for a number of useful shortcuts.
 
