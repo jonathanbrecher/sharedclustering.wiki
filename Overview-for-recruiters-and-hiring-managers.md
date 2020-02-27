@@ -88,9 +88,9 @@ The Shared Clustering application was created to solve a problem, and it does so
 
 You don't need to take my word for it. A selection of [[testimonials]] are included in the online documentation, many with external links. 
 
-More discussion takes place in the [Shared Clustering User Group](https://www.facebook.com/groups/sharedclustering/). That is a private group due to protect occasional personal information that might be disclosed, but you can ask to join the group and then read the feedback there.
+More discussion takes place in the [Shared Clustering User Group](https://www.facebook.com/groups/sharedclustering/). That is a private group to protect occasional personal information that might be disclosed, but you can ask to join the group and then read the feedback there.
 
-In fact, one of the most interesting parts of the discussion in the User Group is the part that isn't there. If you look at user groups for similar services ([1](https://www.facebook.com/groups/GeneticAffairs/), [2](https://www.facebook.com/groups/DNAGedcomUserGroup/)), a lot of the discussion there focuses on people who are unable to use the other programs. The don't understand how to use the other software, they don't understand how to interpret the results, or they question the accuracy of the results. Those discussions mostly don't happen in the Shared Clustering User Group. Shared Clusering is understandable. It works properly. When software works well, people post praise rather than complaints.
+In fact, one of the most interesting parts of the discussion in the User Group is the part that isn't there. If you look at user groups for similar services ([1](https://www.facebook.com/groups/GeneticAffairs/), [2](https://www.facebook.com/groups/DNAGedcomUserGroup/)), a lot of the discussion there focuses on people who are unable to use the other programs. They don't understand how to use the other software, they don't understand how to interpret the diagram, or they question the accuracy of the results. Those discussions mostly don't happen in the Shared Clustering User Group. Shared Clustering is understandable. It works properly. When software works well, people post praise rather than complaints.
 
 ## Source code and coding style
 
