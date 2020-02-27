@@ -16,7 +16,7 @@
 
 # Introduction
 
-The Shared Clustering project was born out of a real problem that I thought I could solve, and that I wanted to solve for my own benefit and for others. This is what I most enjoy -- taking a real-world, valuable problem, and working out a solution that nobody else has thought of.
+The Shared Clustering project was born out of a real problem that I wanted to solve for my own benefit and for others. This is what I most enjoy -- taking a real-world, valuable problem, and working out a solution that nobody else has thought of.
 
 Shared Clustering was never intended as resume-padding. Still, this project says far more about my skills and interests as a software engineer than any boilerplate I could put in my resume. Since Shared Clustering is Open Source, you can see every aspect of a complete, functional application from source code to end-user documentation. Here are some other ideas of things that you can look at to learn more about me as a software engineer.
 
