@@ -24,7 +24,7 @@ This project says far more about my skills and interests as a software engineer 
 
 Genealogy has been a popular hobby for a long time. In the past 10-15 years, affordable DNA testing has added a new dimension by providing factual data to any person about their own DNA. 
 
-Beyond just a hobby, genealogy also provides incredibly valuable information. For some people, that includes medical data including disease susceptability. For those who were adopted, DNA can be the only lead to the rest of their heritage.
+Beyond just a hobby, genealogy also provides incredibly valuable information. For some people, that includes medical data including disease susceptibility. For those who were adopted, DNA can be the only lead to the rest of their heritage.
 
 In short, a lot of people would find a lot of value if they could get to usable information from their DNA more easily.
 
@@ -44,7 +44,7 @@ The cluster diagram provides a visual display that closely correlates with the u
 
 ## Alternate clustering algorithms
 
-There are many clustering algorithms. Hierarchical agglomerative clustering was not my first choice; it was the most useful of the ones I looked at, in terms of producing accuate, actionable results. 
+There are many clustering algorithms. Hierarchical agglomerative clustering was not my first choice; it was the most useful of the ones I looked at, in terms of producing accurate, actionable results. 
 
 There are also many possible implementations of hierarchical agglomerative clustering, especially in how the hierarchy is defined and the agglomeration is performed. I've preserved some of my discarded experiments [in the code](https://github.com/jonathanbrecher/sharedclustering/tree/master/Models/HierarchicalClustering/Distance) for others to review and possibly improve on.
 
@@ -74,7 +74,7 @@ A second issue is a matter of performance. Ancestry has implemented severe throt
 
 ### Visualization of large data sets
 
-The third issue is the amount of data involved. A typical cluster digram could easily have 5000 x 5000 data points. That much data isn't handled well in a web browser. In fact, most of the web-based spreadsheets -- Google Sheets, OpenOffice, LibreOffice -- are limited to 1024 columns or fewer. The desktop version of Excel can handle that much data easily, so it's a better solution in this case than a web interface.
+The third issue is the amount of data involved. A typical cluster diagram could easily have 5000 x 5000 data points. That much data isn't handled well in a web browser. In fact, most of the web-based spreadsheets -- Google Sheets, OpenOffice, LibreOffice -- are limited to 1024 columns or fewer. The desktop version of Excel can handle that much data easily, so it's a better solution in this case than a web interface.
 
 ### Counterpoint: Cross-platform support
 
@@ -94,7 +94,7 @@ In fact, one of the most interesting parts of the discussion in the User Group i
 
 ## Source code and coding style
 
-The Shared Clustering application is Open Source. All of it is posted publically here on GitHub for anyone to review.
+The Shared Clustering application is Open Source. All of it is posted publicly here on GitHub for anyone to review.
 
 ### SOLID principles
 
