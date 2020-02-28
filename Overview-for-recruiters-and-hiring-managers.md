@@ -16,6 +16,8 @@
 
 # Introduction
 
+I enjoy solving problems. The most important question I have for any potential employer is the same: What problems can I help solve for you?
+
 The Shared Clustering project was born out of a real problem that I wanted to solve for myself and to benefit others. This is what I most enjoy -- taking a real-world, valuable problem, and working out a solution that nobody else has found.
 
 This project says far more about my skills and interests as a software engineer than any boilerplate I could put in my resume. Since Shared Clustering is Open Source, you can see every aspect of a complete, functional application from source code to end-user documentation. Here are ideas for some other things that you can look at to learn more about me as a software engineer.
