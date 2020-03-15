@@ -2,6 +2,8 @@ Finding a birth child using DNA is harder than finding a birth parent. If the ch
 
 Fortunately, many children _are_ looking for their birth parents. That makes your role simple. You need to make it as easy as possible for your child to find you. 
 
+(If you are a child looking for a birth parent, see instead [[Finding a birth parent using DNA, a step by step guide]])
+
 # Get your DNA tested
 
 You can't know where your child will start looking, so you should get your DNA tested on as many sites as possible:
