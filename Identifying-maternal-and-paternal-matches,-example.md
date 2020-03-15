@@ -46,4 +46,6 @@ Clusters are often easy to interpret by themselves. Sometimes they need some ext
 
 Using that band of strongest matches as a hint, I can sort of see some white areas at the top right and bottom left, as seen with the overlapping clusters for the paternal matches. The white areas are nowhere near as clear as on the paternal side. That's a hint that something else is going on here (the lower matches not shown in this diagram suggest some endogamy several generations back). But it still gives enough hint to let me make a hypothesis about the maternal matches also:
 
-![False match](maternalpaternal/example1-over90-maternal-hypothesis.png)
+![Maternal hypothesis](maternalpaternal/example1-over90-maternal-hypothesis.png)
+
+This maternal analysis would have been very difficult without clustering. Possible, yes. There isn't anything that clustering does that couldn't be done by hand. In this case, the close overlap would be hard to spot without the rest of the hints from the cluster diagram. In fact, it would be difficult to perform this analysis even with other clustering techniques. I don't think that the Leeds method would be able to resolve the maternal grandparents here. Credit one for Shared Clustering!
