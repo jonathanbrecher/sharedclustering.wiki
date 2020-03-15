@@ -19,7 +19,7 @@ Ancestry and 23andMe are closed sites. The only way you can get your DNA onto th
 
 Ideally, you should get yourself tested at both Ancestry _and_ 23andMe. If you get tested on one, and your child gets tested on the other, you'll never find each other. It's definitely worth getting tested at both sites.
 
-If money is a concern, you can watch for sales. Both Ancestry and 23andMe traditionally have very good sales at the end of November in conjunction with the American Thanksgiving holiday and leading into the gift-giving season. Ancestry also tends to have lots of other sales during the year, often timed to match up with various family-related holidays (Valentines Day, St. Patrick's Day, Mother's Day, etc. Amazon will usually meet their sale prices, so you can get free shipping if you order from Amazon instead of from their websites. It's the same test; doesn't matter where you get it.
+If money is a concern, you can watch for sales. Both Ancestry and 23andMe traditionally have very good sales at the end of November in conjunction with the American Thanksgiving holiday and leading into the gift-giving season. Ancestry also tends to have lots of other sales during the year, often timed to match up with various family-related holidays sych as Valentines Day, St. Patrick's Day, Mother's Day, etc. Amazon will usually meet their sale prices, so you can get free shipping if you order from Amazon instead of from their websites. It's the same test; doesn't matter where you get it.
 
 Once you get the test, follow their instructions to spit in the tube and mail it back. Your test results will be available online in about a month.
 
