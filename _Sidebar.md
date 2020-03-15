@@ -23,6 +23,7 @@
   * [[Isolated clusters|Interpreting isolated clusters]]
   * [[Close relatives]]
     * [[Filtering maternal or paternal matches|Filtering matches]]
+    * [[Identifying maternal and paternal matches, example]]
   * [[Matches over 90 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
