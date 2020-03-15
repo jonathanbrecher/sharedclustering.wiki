@@ -1,0 +1,1 @@
+If you are a parent looking for a birth child, see instead [[Finding a birth child using DNA, a step by step guide]]
