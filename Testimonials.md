@@ -4,6 +4,8 @@ These are personal opinions of someone else. Your mileage may vary!
 
 Most recent on top.
 
+* I started playing with DNA tests 2 years ago but did not solve any of them. With Shared Clustering, I've solved 3 in 2 weeks. Walking the clusters back was the key. *-K.S.*
+
 * I really love this application. It's the first clustering app that I have been able to make sense of and use to further my research. *-A.B.*
 
 * Joel Hartley has written a detailed blog about using Shared Clustering to analyze his matches [Walking My Clusters Back – Jim Bartlett Method](http://www.jmhartley.com/HBlog/2019/12/06/walking-my-clusters-back-jim-bartlett-method/). This is a VERY detailed blog, and possibly not the first thing that a new user of Shared Clustering should dive into. It has a LOT of good tips for an advanced user, though!
