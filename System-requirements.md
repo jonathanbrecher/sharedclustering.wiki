@@ -55,3 +55,5 @@ Ultimately, it's up to you what to do about this. If it bothers you that Norton 
 ### What about a Macintosh version? A Linux version?
 
 Right now, Shared Clustering is only available for Windows. Sorry. However, Shared Clustering is also Open Source. I think it would be great if someone would like to take the source code and compile it into a Macintosh or Linux (or any other) version.
+
+Ken Spratlin has posted a description of how he is running [Shared Clustering on his Mac using VirtualBox](https://www.kenspratlin.com/sc-hello-im-a-mac/).
