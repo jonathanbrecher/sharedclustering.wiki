@@ -8,6 +8,8 @@ Shared Clustering is Open Source. That means that anyone can take the code I've 
 
 I realize that doesn't help the people who only have a Mac right now. Once you download your data and generate your clusters, the cluster files themselves are normal *.xlsx file that can be _viewed_ just fine in the Macintosh version of Microsoft Excel. The sticking point is getting those files generated in the first place. Maybe you can borrow a Windows laptop overnight from a friend? Maybe your local library has a Windows machine that you can use for a few hours?
 
+Ken Spratlin has posted a description of how he is running [Shared Clustering on his Mac using VirtualBox](https://www.kenspratlin.com/sc-hello-im-a-mac/).
+
 ## My antivirus software says that this has a virus!
 
 Are you sure that's what it says? What message did you get, exactly? Some antivirus software says that Shared Clustering _might_ have a virus. That's true of course. Also not terribly helpful, since any software _might_ have a virus.
