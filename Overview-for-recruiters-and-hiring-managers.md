@@ -18,6 +18,7 @@ This project says far more about my skills and interests as a software engineer 
     * [Bug fixes versus new feature development](#recruiters#bug-fixes-versus-new-feature-development)
     * [Performance](#performance)
   * [User interface](#user-interface)
+  * [Error handling](#error-handling)
   * [User documentation](#user-documentation)
 * [Conclusion](#conclusion)
 
@@ -130,6 +131,20 @@ The resulting cluster diagram could easily lead the genealogical researcher to w
 The user interface of the Shared Clustering application is at best adequate. I'm not going to defend the interface, beyond that it serves its purpose of making the application usable. 
 
 I don't pretend that I'm a great UI designer. If you're looking for a full-time UI designer, you want someone other than me.
+
+## Error handling
+
+The best offense is a good defense, as the saying goes. Well-written code with few errors will rarely need error handling. Unfortunately, "rarely" and "never" are different things. Production code needs error handling.
+
+Much of the error handling in Shared Clustering is simply a matter of basic validation. Any values input by a user must be assumed invalid until confirmed otherwise. Some values can be validated on the fly, such as non-numeric characters in a numeric field. Other values can only be validated by comparison to values calculated later, with error messages presented to the user when necessary.
+
+Similarly, any data downloaded via REST must be tested for format and content, not to mention general error handling around the Internet connection itself.
+
+All of that is important. All of that is insufficient.
+
+The single most important design decision in Shared Clustering is the inclusion of top-level exception handles that handle all uncaught exceptions and write a log file. Software will always have unexpected failures. Shared Clustering is designed for people who may not report any more than "It didn't work!" Even so, most people _can_ find a log file on disk and send it via email. In several cases, having a log file reduced a problem from hours or days of work, down to literally minutes.
+
+Good error handling reduces time spent diagnosing problems. Less time spent on problems makes more time for feature development, and that's the goal after all.
 
 ## User documentation
 
