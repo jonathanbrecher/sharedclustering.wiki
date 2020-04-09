@@ -36,7 +36,7 @@ It's also worth pointing out that this analysis could have been done without clu
 
 # Maternal matches
 
-Although Rachel was focused on researching the paternal side, I also looked at the maternal side a little bit. Clusters generated over 90 cM would normally show matches divided into four groups, one for each grandparent. This diagram has two clusters that I could attribute to paternal grandparents. Why was their only one maternal cluster.
+Although Rachel was focused on researching the paternal side, I also looked at the maternal side a little bit. Clusters generated over 90 cM would normally show matches divided into four groups, one for each grandparent. This diagram has two clusters that I could attribute to paternal grandparents. Why was there only one maternal cluster?
 
 The answer is... not clear.
 
