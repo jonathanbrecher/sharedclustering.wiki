@@ -26,6 +26,7 @@
     * [[Filtering maternal or paternal matches|Filtering matches]]
     * [[Identifying maternal and paternal matches, example]]
   * [[Matches over 90 cM]]
+  * [[Matches over 50 cM]]
   * [[Distant matches]]
   * [[Endogamy]]
   * [[Endogamy - Advanced analysis techniques]]

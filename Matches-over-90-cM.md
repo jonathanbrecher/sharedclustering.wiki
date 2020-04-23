@@ -42,14 +42,4 @@ And sometimes there might even be more than four clusters:
 
 There is certainly no harm in generating cluster diagrams that contain only your closest matches. Just keep in mind that diagrams of this sort tend to be very difficult to interpret, and these very limited diagrams also tend to be very different from cluster diagrams generated from your full set of matches. You shouldn't let yourself get distracted by spending too long looking only at an over-90 cM cluster diagram. There is MUCH more information to be learned when you include the rest of your matches in your clusters.
 
-## Matches over 60 cM
-
-In rare cases, it is possible to lower the cutoff slightly below 90 cM and generate eight clusters that represent great-grandparents instead of four clusters that represent grandparents. 
-
-This approach is very impressive when it works. Unfortunately, it rarely works well. This needs an usual combination of grandparents who came from different geographic areas (or ethnicities), and a good number of relatives from each great-grandparent who happened to get themselves tested.
-
-The example shown here is the clearest that I've seen. This was provided by a member of the Shared Clustering User Group on Facebook. He also shared that his parents met in the military, and originally came from very different areas. His grandparents also came from fairly different areas as well.
-
-The tester here actually identified all 9 of these clusters, representing all 8 of his great-grandparents, plus one great-great-grandparent. I'm impressed!
-
-![Ideal case of eight(ish) great-grandparents](over90/ideal-case-great-grandparents.png)
+Clusters over 90 cM can be generated using the Advanced Options section of the [[Cluster tab]]. The closest clusters that Shared Clustering generates by default are those for [[matches over 50 cM]]
