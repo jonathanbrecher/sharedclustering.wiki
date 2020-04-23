@@ -6,7 +6,7 @@ By default, Shared Clustering will generate clusters that include matches over 5
 
 In this example, the test taker happened to have more matches on their maternal side than on their paternal side, so the two maternal-side clusters are larger than the two on the paternal side. The test-taker also had several maternal half-siblings and first cousins among their matches; those relatives share two grandparents and form a thick band connecting the two clusters of other relatives who shared only one of the test-taker's maternal grandparents.
 
-![Clusters over 50 cM, interpreted](over50/example-1-interpreted.png)
+![Clusters over 50 cM, annotated](over50/example-1-annotated.png)
 
 In rare cases, the clusters over 50 cM may generate eight clusters that represent great-grandparents instead of four clusters that represent grandparents. 
 
