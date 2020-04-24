@@ -1,13 +1,17 @@
-I had two great-great-grandfathers who were brick walls. One, John Paul Jones (b. around 1850), had been studied by my uncle for over 30 years including trips to Wayne Co., KY, where the family came from. I'll use him as an example.
+_Thomas Daniels shared this example in the [Shared Clustering User Group](https://www.facebook.com/groups/sharedclustering/) of how he used Shared Clustering as a guide to breaking a brickwall that had been baffling his family for decades (reposted with permission):_
+
+## Introduction
+
+I had two great-great-grandfathers who were brick walls. One, John Paul Jones (b. around 1850), had been studied by my uncle for over 30 years, including trips to Wayne Co., KY, where the family came from. I'll use him as an example.
 
 I realized that the information in Ancestry.com and other places was not going to yield help directly. My approach was to find all DNA descendants and their associated relatives that I could. Call this the Jones Cousins. I had several sources for these Jones Cousins:
 
 * Ancestry's ThruLines
-* * My John Paul Jones had several descendants in ThruLines
+  * My John Paul Jones had several descendants in ThruLines
 * Clusters associated with John Paul Jones
-* * Of course, the ThruLines suggestions show up in the Common Ancestors column
-* * There were several clusters that had John Paul Jones as well as a few clusters related to those clusters
-* * * All of the folks in these clusters, were considered as part of the Jones Cousins
+  * Of course, the ThruLines suggestions show up in the Common Ancestors column
+  * There were several clusters that had John Paul Jones as well as a few clusters related to those clusters
+    * All of the folks in these clusters, were considered as part of the Jones Cousins
 
 ## Processing through the Jones Cousins
 
