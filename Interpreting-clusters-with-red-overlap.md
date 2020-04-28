@@ -17,3 +17,19 @@ Second, if can can identify the common ancestor for you and the overlapping matc
 Overlapping clusters with a large overlap tend to be much less useful than ones with small overlap. These clusters typically represent a largish segment shared among the matches in the overlap area, with the two non-overlapping clusters representing slightly smaller segments on the "left side" or the "right side" of the larger ones. In the example above, matches in the overlap area had shared centimorgans in the 25-30 cM range, while the rest were in the 20-25 cM range. 
 
 Clusters of this sort likely represent a long period of descent, giving time for the presumed original longer segment to get shorter in various ways on either end. Members of this sort of overlapping cluster likely are related through a single common line of descent. That's a big difference from the clusters with small overlap shown earlier. There may be a large spread of common ancestors for the matches within these clusters, with a single cluster possibly including a mix of third cousins through eighth or even more distant cousins.ons between the three clusters!
+
+## Overlapping clusters with large overlap but only a single segment
+
+![Overlapping clusters with a large overlap but only a single segment](examples/overlapping-clusters-large-overlap-one-segment.png)  
+
+The Shared Segments column can often tell the story. In this example, nearly all of the 57 matches in this diagram share only one segment with the test taker. That includes the matches in the overlap area!
+
+The matches in the overlap region share 23-28 cM with the test taker, while the others share 20-24 cM with the test taker. This has to be an example of a single 28 cM segment that was shortened at one end or the other. When two segments are shortened on either end by just enough, they share less than 20 cM with each other -- below the cutoff point where Ancestry reports that they aren't shared at all.
+
+Of course the next question is 'What does this mean to me?'
+
+In the 'normal' case of two segments, the matches in the overlap area usually indicate more recent relatives to the test taker than the rest.
+
+In this case, since there is definitely only one segment involved, it might mean that the matches in the overlap area indicate more distant matches, following a path of descent where the original longer segment didn't get shortened.
+
+More research is needed in this area. Do you have an example like this in their own clusters, with enough identified matches to say what this sort of cluster means in your case?
