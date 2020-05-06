@@ -9,6 +9,7 @@ Go to the Download tab:
 1. Enter your Ancestry DNA name and password, then click Sign In.
 2. Select the 'Fast but incomplete' option.
 3. Click Get DNA Matches. You will be prompted for a location to save the downloaded data.
+   * Be sure to choose a descriptive name, and remember where you save it on your local computer so that you can reuse it later if you want.
 4. Wait until the progress bar reports that it is Done.
 
 ## Cluster
