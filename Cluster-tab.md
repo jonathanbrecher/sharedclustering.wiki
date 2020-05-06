@@ -10,6 +10,8 @@ The saved data file is the file that you saved previously using the [Download ta
 
 This field will be saved and restored if you relaunch the application.
 
+You can reuse the same saved data file to create many cluster diagrams. In fact, it's a good idea to reuse the same saved data file, since it takes much (much!) longer to download your data than to create clusters from it. You can very easily create many cluster diagrams from the same saved data file, using different settings or filters. There's really no need to make a new download unless you get new matches. New matches arrive slowly. Most people will only need to download new data every few weeks, or even every few months.
+
 ## Cluster output file
 
 ![Cluster output file](cluster/cluster-output-file.png)
