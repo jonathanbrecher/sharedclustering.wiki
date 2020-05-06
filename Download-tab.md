@@ -32,7 +32,9 @@ There are three options for download completeness:
 
 In general, you want to download as much data as possible. But downloading tens of thousands of matches can take a long time. Downloading just the fourth cousin matches is faster than downloading everything.
 
-**Recommendation**: First, download just the fourth cousin matches quickly. Then start a new download to download all matches to a separate file. You can get a lot of information from clustering the fourth cousin matches while waiting for the rest of the data to download, then repeat the clustering when you have all of the data.
+**Recommendation**: First, download just the fourth cousin matches quickly. Then start a new download to download all matches to a separate file with a different name. You can get a lot of information from clustering the fourth cousin matches while waiting for the rest of the data to download, then repeat the clustering when you have all of the data.
+
+You might want to use a file name that includes the minimum centimorgans that are included in the file. It can also be a good idea to include the date when you downloaded the data, to keep track if you do another download in a few weeks or a few months. Make sure that you remember where you save the file on disk, so that you can find it again if you want to generate new a new cluster diagram in a few days. It's must faster to reuse the same download file to create multiple diagrams with different settings, rather than repeating the long download process every time.
 
 **To repeat**: You want as much data as you can get. Really. The clustering cannot be harmed by having more data. The clustering _can_ be harmed by having less data or incomplete data.
 
