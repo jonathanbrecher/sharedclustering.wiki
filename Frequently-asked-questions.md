@@ -1,5 +1,6 @@
 * [Is a Macintosh version available?](#is-a-macintosh-version-available)
 * [Can I view the files with something other than Microsoft Excel?](#can-i-view-the-files-with-something-other-than-microsoft-excel)
+* [Is there any significance to the order of the clusters?](#is-there-any-significance-to-the-order-of-the-clusters)
 * [How can I set the maximum / minimum centimorgan limits to cluster?](#how-can-i-set-the-maximum--minimum-centimorgan-limits-to-cluster)
 
 ## Is a Macintosh version available?
@@ -34,6 +35,13 @@ Excel can display files with over 16000 columns. Most other programs have smalle
 * OpenOffice : 1024 columns
 * Google Sheets: 256 columns
 * Apple Numbers: 255 columns
+
+
+## Is there any significance to the order of the clusters?
+
+Mostly not, sorry. There definitely is no high level ordering that puts all of the maternal clusters and then all the paternal clusters after those. Clusters from the same general area on your tree are often near each other in the diagram, but even that much isn't guaranteed.
+
+In a general sense, there _cannot_ be any ordering of the clusters. Genealogy would be so much simpler if DNA came with labels! There's no way for any software to know _a priori_ what is represented by a given cluster, so there's no way for any software to order the clusters in any significant way. The software can only say that the clusters exist. As a researcher, you need to figure out what the clusters mean to you.
 
 
 ## How can I set the maximum / minimum centimorgan limits to cluster?
