@@ -36,3 +36,6 @@ Clusters containing distant matches may contain matches with a large range of sh
 
 Because clusters containing distant matches tend to represent single DNA segments, these clusters tend not to be very useful for adoptees and other people who are trying to understand their close family. Clusters of this sort may contain matches who are related to the test taker through a variety of different ancestors, for example relatives descended from fourth-, fifth-, sixth-, seventh-, and eighth-great-grandparents along the path of descent followed by the shared DNA segment.
 
+## Clusters containing intermediate matches
+
+There is a physical difference between the close matches that share multiple segments and the distant ones that share only one segment.  The important part of that difference is the number of segments, not the number of centimorgans. The Shared Clustering application uses a 50 cM cutoff by default, but that is only a guess that tends to work well. Some people will need to use a higher cutoff of 60 or 70 cM to get good ancestor-based clusters. Some people will be able to get good ancestor-based clusters all the way down to 40 or 35 cM. It all depends on which relatives have tested, and how many segments they share with the test taker and with each other.
