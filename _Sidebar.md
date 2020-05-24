@@ -25,6 +25,7 @@
   * [[Close relatives]]
     * [[Filtering maternal or paternal matches|Filtering matches]]
     * [[Identifying maternal and paternal matches, example]]
+  * [[What is a cluster]]
   * [[Matches over 90 cM]]
   * [[Matches over 50 cM]]
   * [[Distant matches]]
