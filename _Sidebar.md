@@ -40,6 +40,7 @@
 * [[Administrivia]]
   * [[Shared Clustering versus other clustering tools]]
   * [[Clustering algorithm]]
+  * [[Data privacy]]
   * [[Open Source]]
   * [[Help needed!|Help needed]]
   * [[Technical support / User group|Technical support]]
