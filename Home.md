@@ -46,7 +46,6 @@ See also an [[introductory video]], about 15 minutes long.
 * [[Caveats]]
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
-* [[Shared Clustering vs others]]
 * [[Open Source]]
 * [[Help needed!|Help needed]]
 * [[Technical support / User group|Technical support]]
