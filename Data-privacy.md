@@ -1,4 +1,4 @@
-The Shared Clustering runs on your computer, using your username and password to get information from the Ancestry web site. Your username and password go to Ancestry. Information about your DNA matches comes back to you, and your cluster diagram is generated on your computer. None of your information goes anywhere else.
+The Shared Clustering application runs on your computer, using your username and password to request information from the Ancestry web site. Your username and password go to Ancestry. Information about your DNA matches comes back to you, and your cluster diagram is generated on your computer. None of your information goes anywhere else.
 
 ## Ancestry password
 
@@ -14,9 +14,12 @@ All of the "magic" of clustering comes from rearranging the order of your matche
 
 ## Names of matches
 
-Some people feel that the names of matches constitute private information. That is not the normal definition. Even Ancestry clearly does not feel that names are matches are private information, otherwise they wouldn't have shared those names with you in the first place. 
+Some people feel that the names of matches constitute private information. That is not the normal definition. Even Ancestry clearly does not feel that names are matches are private information, otherwise they wouldn't have shared those names with you in the first place.
 
-There is also the important point that the _names of matches_ shown by Ancestry are not necessarily names of real people. Anyone who tests on Ancestry can choose to display any name that they want, or any initials, or any made-up phrase or display nothing at all. The names shown by Ancestry are names that each person has already chosen that they _want_ to share.
+There is also the important point that the _names of matches_ shown by Ancestry are not necessarily _names of real people_. Anyone who tests on Ancestry can choose to display any name that they want, or any initials, or any made-up phrase, or they can display a name that is totally blank. The names shown by Ancestry are names that each person has already chosen that they _want_ to share.
 
 Despite all of that, some people are still not comfortable sharing cluster diagrams that contain any information about their matches at all. For that reason, the Shared Clustering application allows you to create [[fully anonymized cluster diagrams|Cluster-tab#anonymize-output]] remove or obfuscate any information that might be used to identify your matches even in theory. That includes not only the names of the matches, but also the links to the Ancestry website, any common ancestors, and all user-entered information such as the notes and "colored dot" labels. An anonymized cluster diagram still preserves the overall "shape" of the clusters (the red squares) and the shared centimorgans and shared segments. None of that information can be used to identify any match or the test taker, even in theory.
 
+## Open Source
+
+Since the Shared Clustering is Open Source, that means that there is no private information even in the application itself. Anyone who cares to look at the source code for Shared Clustering can confirm for themselves that nothing secret or surprising is happening to your data, your name, your password, or anything else anywhere in the clustering process.
