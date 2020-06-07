@@ -48,6 +48,7 @@ See also an [[introductory video]], about 15 minutes long.
 * [[Administrivia]]
   * [[Shared Clustering versus other clustering tools]]
   * [[Clustering algorithm]]
+  * [[Data privacy]]
   * [[Open Source]]
   * [[Help needed!|Help needed]]
   * [[Technical support / User group|Technical support]]
