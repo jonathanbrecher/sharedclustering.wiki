@@ -37,7 +37,6 @@
   * [[Example 2 | Breaking brickwalls example 2]]
 * [[Shared Clustering versus other clustering tools]]
 * [[Clustering algorithm]]
-* [[Shared Clustering vs others]]
 * [[Open Source]]
 * [[Help needed!|Help needed]]
 * [[Technical support / User group|Technical support]]
