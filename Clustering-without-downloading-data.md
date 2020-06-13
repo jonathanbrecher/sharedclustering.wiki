@@ -60,7 +60,7 @@ The main benefit, of course, is that approach does work when direct download of 
 
 The approach described here is very similar to the [Leeds method](https://www.danaleeds.com/the-leeds-method/). 
 
-The Leeds Method can be performed by hand using pen and paper, while the approach here does need to produce a *.xlsx file. 
+The Leeds Method can be performed by hand using pen and paper, while the approach here does need you to produce an *.xlsx file on the computer. 
 
 The Leeds Method is also somewhat faster than this manual method, since you would normally only create four columns of data, no matter how many rows you looked at. The approach here requires that you enter one column for every row, which needs a lot more typing.
 
