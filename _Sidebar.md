@@ -13,6 +13,7 @@
   * [[Download tab]]
   * [[Cluster tab]]
     * [[The saved cluster diagram]]
+    * [[Clustering without downloading data]]
   * [[Similarity tab]]
     * [[The saved similarity report]]
   * [[Export tab]]
