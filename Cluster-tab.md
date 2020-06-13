@@ -1,4 +1,4 @@
-The Cluster tab lets you create cluster diagrams using the data that you downloaded from Ancestry.
+The Cluster tab lets you create cluster diagrams using the data that you downloaded using the [[Download tab]], that you [[entered by hand|Clustering without downloading data]], or that you obtained from similar sources.
 
 ![Cluster default](cluster/default.png)
 
