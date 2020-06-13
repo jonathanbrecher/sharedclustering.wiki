@@ -14,9 +14,11 @@ All of the "magic" of clustering comes from rearranging the order of your matche
 
 ## Names of matches
 
-Some people feel that the names of matches constitute private information. That is not the normal definition. Even Ancestry clearly does not feel that names are matches are private information, otherwise they wouldn't have shared those names with you in the first place.
+Some people feel that the names of matches constitute private information. That is not the normal definition. Although Ancestry has not provided an official statement on this matter, they apparently do not themselves feel that names are matches are private information, otherwise they wouldn't have shared those names with you in the first place.  
 
 There is also the important point that the _names of matches_ shown by Ancestry are not necessarily _names of real people_. Anyone who tests on Ancestry can choose to display any name that they want, or any initials, or any made-up phrase, or they can display a name that is totally blank. The names shown by Ancestry are names that each person has already chosen that they _want_ to share.
+
+Ancestry also provides a way for at test taker to keep their results completely private. Those testers do no participate in DNA matching. They do not appear in your match list or among your shared matches when you view your test results on the Ancestry website. Those matches are not available to Shared Clustering. They will not appear in any cluster diagrams produced by Shared Clustering, under any name or in any form at all.
 
 Despite all of that, some people are still not comfortable sharing cluster diagrams that contain any information about their matches at all. For that reason, the Shared Clustering application allows you to create [[fully anonymized cluster diagrams|Cluster-tab#anonymize-output]] remove or obfuscate any information that might be used to identify your matches even in theory. That includes not only the names of the matches, but also the links to the Ancestry website, any common ancestors, and all user-entered information such as the notes and "colored dot" labels. An anonymized cluster diagram still preserves the overall "shape" of the clusters (the red squares) and the shared centimorgans and shared segments. None of that information can be used to identify any match or the test taker, even in theory.
 
