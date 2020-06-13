@@ -54,7 +54,7 @@ The main drawbacks to manual data entry are that it is tedious and error-prone. 
 
 Manually data entry really isn't an option for more than a few hundred matches. A direct download really is the only practical approach when analyzing thousands or tens of thousands of matches at once.
 
-The main benefit, of course, is that approach does work when direct download of data is not an option. Something is better than nothing!
+The main benefit, of course, is that approach does work when direct download of data is not an option, including for sites that Shared Clustering does cannot download from directly.
 
 ### Comparison to the Leeds Method
 
