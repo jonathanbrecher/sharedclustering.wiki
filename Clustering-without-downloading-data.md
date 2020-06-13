@@ -37,3 +37,19 @@ This raw data file technically is already a cluster diagram, even if a very usel
 ### 7. On the Cluster tab of the Shared Clustering application, select the raw data file that you just created
 
 Continue with the normal instructions for using the [[Cluster tab]] to create cluster diagrams.
+
+Your final output might look like this:
+
+![Clustered diagram](\clusteringwithoutdownloading/clustered.png)
+
+## Comparison to downloaded data
+
+Even when working with downloaded data, the Shared Clustering application doesn't know (and doesn't care) where the data came from. The cluster diagrams generated from the method above should be identical to the diagrams created from downloaded data, as long as you entered all of the data properly. 
+
+The main drawbacks to manual data entry are that it is tedious and error-prone. It is very boring to enter lots of data by hand. Still, most people should be able to enter data for their top 100 matches or so in under an hour. Even that much data could be very useful, especially for adoptees who are mainly interested in their closest matches anyway.
+
+Manually data entry really isn't an option for more than a few hundred matches. A direct download really is the only practical approach when analyzing thousands or tens of thousands of matches at once.
+
+The main benefit, of course, is that approach does work when direct download of data is not an option. Something is better than nothing!
+
+### Comparison to the Leeds Method
