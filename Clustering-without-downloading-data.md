@@ -1,4 +1,4 @@
-As a process, clustering (with a lowercase 'c') does nothing more than put similar data together. The data that gets clustered could come from anywhere. That means that you can generate useful cluster diagrams without downloading data directly from any website, as long as you have the patience type in the data by hand.
+As a process, clustering (with a lowercase 'c') does nothing more than put similar data together. The data that gets clustered could come from anywhere. That means that you can generate useful cluster diagrams without downloading data directly from any website, as long as you have the patience type in whatever data you care about by hand.
 
 To enter data by hand that Shared Clustering can cluster, follow these steps:
 
