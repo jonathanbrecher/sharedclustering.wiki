@@ -8,7 +8,7 @@ To enter data by hand that Shared Clustering can cluster, follow these steps:
 
 ### 2. Label the first two cells with the exact text "Name" and "Shared Centimorgans"
 
-![Label cells as Name and Shared Centimorgans](\clusteringwithoutdownloading/step1.png)
+![Label cells as Name and Shared Centimorgans](clusteringwithoutdownloading/step1.png)
 
 ### 3. Underneath those cells enter the name and shared centimorgans for your top several matches. 
 
@@ -16,11 +16,11 @@ You should NOT skip your strongest matches. The strongest matches can add a lot 
 
 The more names that you enter, the better your clusters will be, but it can take a long time to enter the data for many matches. Stopping at 50 cM is a good compromise for many people. Some people may chooses to stop at a higher cutoff such as 90 cM if they have a lot of matches.
 
-![Enter names and shared centimorgans](\clusteringwithoutdownloading/step2.png)
+![Enter names and shared centimorgans](clusteringwithoutdownloading/step2.png)
 
 ### 4. Across the top row, enter the same names that you entered into the first column
 
-![Enter names and shared centimorgans](\clusteringwithoutdownloading/template.png)
+![Enter names and shared centimorgans](clusteringwithoutdownloading/template.png)
 
 ### 5. Enter the shared match data
 
@@ -28,7 +28,7 @@ For each column, look at the shared matches reported for that person. Enter a "1
 
 You might produce a result like this:
 
-![Raw data entry](\clusteringwithoutdownloading/raw.png)
+![Raw data entry](clusteringwithoutdownloading/raw.png)
 
 ### 6. Save your raw data to a .xlsx file
 
@@ -40,7 +40,11 @@ Continue with the normal instructions for using the [[Cluster tab]] to create cl
 
 Your final output might look like this:
 
-![Clustered diagram](\clusteringwithoutdownloading/clustered.png)
+![Clustered diagram](clusteringwithoutdownloading/clustered.png)
+
+## Excel template file
+
+For convenience, a sample Excel template file can be downloaded [here](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx). There is nothing magic about this template file; it simply sets up the rows and columns with convenient sizes, and enters the first two column headers for you. If you don't want to use this template, you can easily get the same effect by creating your own file from scratch.
 
 ## Comparison to downloaded data
 
@@ -53,3 +57,13 @@ Manually data entry really isn't an option for more than a few hundred matches. 
 The main benefit, of course, is that approach does work when direct download of data is not an option. Something is better than nothing!
 
 ### Comparison to the Leeds Method
+
+The approach described here is very similar to the Leeds method. 
+
+The Leeds Method can be performed by hand using pen and paper, while the approach here does need to produce a *.xlsx file. 
+
+The Leeds Method is also somewhat faster than this manual method, since you would normally only create four columns of data, no matter how many rows you looked at. The approach here requires that you enter one column for every row, which needs a lot more typing.
+
+In cases where the Leeds method works well, it is probably best to continue using the Leeds method. The manual approach should generate exactly the same results, while taking more effort to get there.
+
+The main benefit to this manual clustering approach is that it can produce excellent results even in cases where the Leeds Method fails. That could include test data with recent intermarriage or more distant endogamy. The manual approach can also usually generate reasonable clusters down to about 50 cM as long as you have the patience to enter that much data, while the Leeds Method generally has problems below 90 cM.
