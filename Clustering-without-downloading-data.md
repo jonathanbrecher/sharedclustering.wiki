@@ -58,7 +58,7 @@ The main benefit, of course, is that approach does work when direct download of 
 
 ### Comparison to the Leeds Method
 
-The approach described here is very similar to the Leeds method. 
+The approach described here is very similar to the [Leeds method](https://www.danaleeds.com/the-leeds-method/). 
 
 The Leeds Method can be performed by hand using pen and paper, while the approach here does need to produce a *.xlsx file. 
 
