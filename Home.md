@@ -20,6 +20,7 @@ See also an [[introductory video]], about 15 minutes long.
   * [[Download tab]]
   * [[Cluster tab]]
     * [[The saved cluster diagram]]
+    * [[Clustering without downloading data]]
   * [[Similarity tab]]
     * [[The saved similarity report]]
   * [[Export tab]]
