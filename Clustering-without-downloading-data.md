@@ -26,7 +26,7 @@ The more names that you enter, the better your clusters will be, but it can take
 
 For each column, look at the shared matches reported for that person. Enter a "1" into each cell where the person in the row is a shared match to the person in the column, otherwise leave the cell blank.
 
-You might produce a result like this:
+Your hand-entered data might look like this:
 
 ![Raw data entry](clusteringwithoutdownloading/raw.png)
 
