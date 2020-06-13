@@ -14,7 +14,7 @@ All of the "magic" of clustering comes from rearranging the order of your matche
 
 ## Names of matches
 
-Some people feel that the names of matches constitute private information. That is not the normal definition. Although Ancestry has not provided an official statement on this matter, they apparently do not themselves feel that names are matches are private information, otherwise they wouldn't have shared those names with you in the first place.  
+Some people feel that the names of matches constitute private information. That is not the normal definition. Although Ancestry has not provided an official statement on this matter, they apparently do not themselves feel that names of matches are private information, otherwise they wouldn't have shared those names with you in the first place.  
 
 There is also the important point that the _names of matches_ shown by Ancestry are not necessarily _names of real people_. Anyone who tests on Ancestry can choose to display any name that they want, or any initials, or any made-up phrase, or they can display a name that is totally blank. The names shown by Ancestry are names that each person has already chosen that they _want_ to share.
 
