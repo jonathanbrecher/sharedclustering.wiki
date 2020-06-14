@@ -60,9 +60,11 @@ The main benefit, of course, is that approach does work when direct download of 
 
 The approach described here is very similar to the [Leeds method](https://www.danaleeds.com/the-leeds-method/). 
 
-The Leeds Method can be performed by hand using pen and paper, while the approach here does need you to produce an *.xlsx file on the computer. 
+The Leeds Method can be performed by hand using pen and paper, while the approach here does need you to produce a *.xlsx file on the computer. 
 
-The Leeds Method is also somewhat faster than this manual method, since you would normally only create four columns of data, no matter how many rows you looked at. The approach here requires that you enter one column for every row, which needs a lot more typing.
+The Leeds Method is also somewhat faster than this manual method, since you would normally only create four columns of data, no matter how many rows you looked at. The approach here requires that you enter one column for every row, which needs a lot more typing. 
+
+On the plus side, the manual clustering approach is fairly resilient to data entry errors. You should usually get reasonable clusters even if you make a few mistakes when typing in the raw data. This resilience to errors is an important part of any sort of DNA match clustering.
 
 In cases where the Leeds method works well, it is probably best to continue using the Leeds method. The manual approach should generate exactly the same results, while taking more effort to get there.
 
