@@ -44,7 +44,13 @@ Your final output might look like this:
 
 ## Excel template file
 
-For convenience, a sample Excel template file can be downloaded [here](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx). The template file here will copy the row headers to the column headers for you automatically, if you enter the rows first. It also shrinks the columns to convenient sizes, and freezes the panes so that the top row and left columns stay visible as you scroll. There is nothing magic about this template file; you can easily get the same effect by creating your own file from scratch. 
+For convenience, a sample Excel template file can be downloaded [here](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx). The template file here will copy the row headers to the column headers for you automatically, if you enter the rows first. It also shrinks the columns to convenient sizes, and freezes the panes so that the top row and left columns stay visible as you scroll. There is nothing magic about this template file; you can easily get the same effect by creating your own file from scratch.
+
+## Saving a bit of typing
+
+Several sites -- including 23andMe, MyHeritage, and FamilyTreeDNA -- allow you to download all of your matches to your computer in a separate file. That file only contains data about your matches, while Shared Clustering needs your matches _and_ your shared matches. So you cannot generate cluster diagrams from that file directly.
+
+What you can do is copy the list of match names and shared centimorgans from that file into the template above, and use that list as a starting point for entering the rest of the shared match data. Less typing is a good thing, even if not a complete solution.
 
 ## Comparison to downloaded data
 
