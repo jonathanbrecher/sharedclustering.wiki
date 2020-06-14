@@ -44,7 +44,7 @@ Your final output might look like this:
 
 ## Excel template file
 
-For convenience, a sample Excel template file can be downloaded [here](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx). The template file here will copy the column headers for you automatically, if you enter the rows first. It also sets up the rows and columns with convenient sizes, and freezes the panes so that the top row and left columns stay visible as you scroll. There is nothing magic about this template file; you can easily get the same effect by creating your own file from scratch. 
+For convenience, a sample Excel template file can be downloaded [here](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx). The template file here will copy the row headers to the column headers for you automatically, if you enter the rows first. It also shrinks the columns to convenient sizes, and freezes the panes so that the top row and left columns stay visible as you scroll. There is nothing magic about this template file; you can easily get the same effect by creating your own file from scratch. 
 
 ## Comparison to downloaded data
 
