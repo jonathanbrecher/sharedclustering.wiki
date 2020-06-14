@@ -52,7 +52,7 @@ Even when working with downloaded data, the Shared Clustering application doesn'
 
 The main drawbacks to manual data entry are that it is tedious and error-prone. It is very boring to enter lots of data by hand. Still, most people should be able to enter data for their top 100 matches or so in under an hour. Even that much data could be very useful, especially for adoptees who are mainly interested in their closest matches anyway.
 
-Manually data entry really isn't an option for more than a few hundred matches. A direct download really is the only practical approach when analyzing thousands or tens of thousands of matches at once.
+Manual data entry really isn't an option for more than a few hundred matches. A direct download really is the only practical approach when analyzing thousands or tens of thousands of matches at once.
 
 On the plus side, the manual clustering approach is fairly resilient to data entry errors. You should usually get reasonable clusters even if you make a few mistakes when typing in the raw data. This resilience to errors is an important part of any sort of DNA match clustering.
 
