@@ -69,3 +69,5 @@ The Leeds Method is also somewhat faster than this manual method, since you woul
 In cases where the Leeds method works well, it is probably best to continue using the Leeds method. The manual approach should generate exactly the same results, while taking more effort to get there.
 
 The main benefit to this manual clustering approach is that it can produce excellent results even in cases where the Leeds Method fails. That could include test data with recent intermarriage or more distant endogamy. The manual approach can also usually generate reasonable clusters down to about 50 cM as long as you have the patience to enter that much data, while the Leeds Method generally has problems below 90 cM.
+
+The manual clustering approach also provides richer information in some cases. That is especially true for people who have many matches above 400 cM, which would normally be excluded by the Leeds Method. This approach can often isolate great-grandparent clusters for people who take the time to enter data below 90 cM, while it is much more difficult to get beyond grandparent-level data using the Leeds Method alone.
