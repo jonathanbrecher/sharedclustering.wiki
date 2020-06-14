@@ -14,7 +14,7 @@ To enter data by hand that Shared Clustering can cluster, follow these steps:
 
 You should NOT skip your strongest matches. The strongest matches can add a lot of information to a cluster diagram, and should be included.
 
-The more names that you enter, the better your clusters will be, but it can take a long time to enter the data for many matches. Stopping at 50 cM is a good compromise for many people. Some people may chooses to stop at a higher cutoff such as 90 cM if they have a lot of matches.
+The more names that you enter, the better your clusters will be, but it can take a long time to enter the data for many matches. Stopping at 50 cM is a good compromise for many people. Some people may choose to stop at a higher cutoff such as 90 cM if they have a lot of matches.
 
 ![Enter names and shared centimorgans](clusteringwithoutdownloading/step2.png)
 
