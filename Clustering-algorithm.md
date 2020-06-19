@@ -27,7 +27,7 @@ A clustering algorithm would put Alice and Bobby in one cluster because they are
 
 The first step in a clustering algorithm is converting the textual shared match lists into something that a computer can deal with more easily.
 
-Shared Clustering creates its correlation matrix by taking each shared match in order, starting with the strongest match, and assigning each match a sequential index in the range 0 . . . _n_, where _n_ is the number of matches.
+Shared Clustering creates its correlation matrix by taking each shared match in order, starting with the strongest match, and assigning each match a sequential index in the range 0 . . . _n - 1_, where _n_ is the number of matches.
 
 Each match is then assigned an _n_-dimensional array representing some information about each of the other matches.
 
