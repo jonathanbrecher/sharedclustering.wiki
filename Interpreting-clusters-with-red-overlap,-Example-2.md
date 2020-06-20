@@ -12,9 +12,9 @@ The most important detail is that in the entire cluster, almost all of the match
 
 It is true that some of the matches share more than one segment. That's OK. That means that those people share this segment and some other(s) elsewhere. The important part is that _this_ cluster can be explained as tied to only a single segment. In fact, if you can exclude all of the matches that share more than one segments, the cluster containing only the remaining single-segment matches looks essentially unchanged from the original:
 
-![Full example](examples/overlapping-48-cM-complex-subclusters.png)
+![Single-segment matches](examples/overlapping-48-cM-complex-subclusters.png)
 
-2) If you look at the long, thick band near the bottom, those matches ALSO share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
+The matches in the long, thick band near the bottom, those matches ALSO share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
 3) Ancestry only reports a shared match when all three people (the test taker, the match, and the shared match) share at least 20 cM. If any pair of those people share less than 20 cM, that pair is reported as "not a match".
 That all leads to some interesting results.
 Obviously, if one person shares the first 20 cM of a 48 cM segment, and another shares the last 20 cM, those people don't have anything in common and won't match at all.
