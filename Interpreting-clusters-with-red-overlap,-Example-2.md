@@ -40,7 +40,7 @@ That all means that it is easily possible to have a collection of segments that 
 
 You can now go back to the original cluster diagram and draw some conclusions based on the subclusters that are visible:
 
-![Boxed subclusters](examples/overlapping-48-cM-complex-subclusters.png)
+![Boxed subclusters](examples/overlapping-48-cM-complex-subclusters-annotated.png)
 
 Based on the largest single segments within the _non-overlapping_ parts of the subclusters, it is likely that this cluster diagram represents a single segment of 48 cM, with smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM.
 
