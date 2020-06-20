@@ -34,5 +34,9 @@ Less obviously, if one person shares the first 20 cM of a 48 cM segment, and som
 
 ![Largest single-segment match](examples/overlapping-48-cM-complex-20-cM-no-match2.png)
 
+That all means that it is easily possible to have a collection of segments that all overlap a single larger segment of 48 cM, while the matches with the smaller segments might or might not be reported as being shared matches with each other.
+
+## Analysis
+
 So what you have here is a single segment of 48 cM, and smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM (and maybe a few others) that do or don't overlap each other along that larger 48 cM segment in ways that produce the pattern that you see in the cluster diagram.
 I can't tell from the cluster diagram how those segments are tied to your tree. That's the hard part. If you figure out some of those details, I'd love to hear.
