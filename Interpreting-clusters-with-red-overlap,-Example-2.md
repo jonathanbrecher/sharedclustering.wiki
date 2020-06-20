@@ -14,7 +14,7 @@ The most important detail is that in the entire cluster, almost all of the match
 
 It is true that some of the matches share more than one segment. That's OK. That means that those people share this segment and some other(s) elsewhere. The important part is that _this_ cluster can be explained as tied to only a single segment. In fact, if you can exclude all of the matches that share more than one segments, the cluster containing only the remaining single-segment matches looks essentially unchanged from the original:
 
-![Single-segment matches](examples/overlapping-48-cM-complex-subclusters.png)
+![Single-segment matches](examples/overlapping-48-cM-complex-single-segment.png)
 
 The matches in the long, thick band near the bottom, those matches ALSO share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
 
@@ -38,5 +38,26 @@ That all means that it is easily possible to have a collection of segments that 
 
 ## Analysis
 
-So what you have here is a single segment of 48 cM, and smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM (and maybe a few others) that do or don't overlap each other along that larger 48 cM segment in ways that produce the pattern that you see in the cluster diagram.
-I can't tell from the cluster diagram how those segments are tied to your tree. That's the hard part. If you figure out some of those details, I'd love to hear.
+You can now go back to the original cluster diagram and draw some conclusions based on the subclusters that are visible:
+
+![Boxed subclusters](examples/overlapping-48-cM-complex-subclusters.png)
+
+Based on the largest single segments within the _non-ovverlapping_ parts of the subclusters, it is likely that this cluster diagram represents a single segment of 48 cM, with smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM.
+
+You can also make predictions by looking at which parts of the subclusters overlap with which other subclusters. For example, The top left subcluster (A) includes matches that do not overlap with any other subcluster. This subcluster is likely at one of the two ends of the overall 48 cM segment.
+
+The second subcluster (B) overlaps (A) and (C) and (F), but it does _not_ overlap with (D) or (E).
+
+This analysis can be continued, eventually predicting that these matches actually represents portions of the chromosome like this:
+
+![Arrangement of subclusters](examples/overlapping-48-cM-complex-arrangement.png)
+
+Of course, this is just a prediction. The actual results could be confirmed exactly, if all of the matches were will to transfer their results to a site with a chromosome browser.
+
+## Conclusion
+
+Unfortunately, there are few conclusions that can be made from the cluster diagram itself. 
+
+With 4 matches sharing over 40 cM with the test taker, it is very likely that that large segment came from some specific shared ancestor. In this case, the large size of the segment suggests that the shared ancestor might be recent enough to be easily traceable.
+
+As for the other matches, the only certain information is that they don't share the full 48 cM segment. Somewhere along their path of descent, this segment recombined and only shorter lengths remain shared with the test taker. This _might_ be a clue leading to other conclusions. For example, it's possible that some distant common ancestor shared the full 48.0 segment and each of their children inherited a slightly smaller piece of that segment. So each subcluster _might_ contain groups of people who are more closely related to each other than they are to the test taker. This cannot be proved from the cluster diagram alone. The cluster diagram simply reports what segments are present now, with no knowledge of how those segments got to be there in the first place. The rest needs to be confirmed by the test taker, using traditional sources to confirm or disprove what the clusters suggest.
