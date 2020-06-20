@@ -16,7 +16,7 @@ It is true that some of the matches share more than one segment. That's OK. That
 
 ![Single-segment matches](examples/overlapping-48-cM-complex-single-segment.png)
 
-The matches in the long, thick band near the bottom, those matches ALSO share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
+The matches in the long, thick band near the bottom _also_ share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
 
 ![Largest single-segment match](examples/overlapping-48-cM-complex-largest-single-segment.png)
 
@@ -42,7 +42,7 @@ You can now go back to the original cluster diagram and draw some conclusions ba
 
 ![Boxed subclusters](examples/overlapping-48-cM-complex-subclusters.png)
 
-Based on the largest single segments within the _non-ovverlapping_ parts of the subclusters, it is likely that this cluster diagram represents a single segment of 48 cM, with smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM.
+Based on the largest single segments within the _non-overlapping_ parts of the subclusters, it is likely that this cluster diagram represents a single segment of 48 cM, with smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM.
 
 You can also make predictions by looking at which parts of the subclusters overlap with which other subclusters. For example, The top left subcluster (A) includes matches that do not overlap with any other subcluster. This subcluster is likely at one of the two ends of the overall 48 cM segment.
 
