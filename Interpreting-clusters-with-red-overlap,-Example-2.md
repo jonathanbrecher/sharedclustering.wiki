@@ -5,3 +5,19 @@ This is another example that might look like a very complex cluster, very scary 
 (The examples here are very large. You can right-click on these images and expand them at full size in a new window, or you can [download the original Excel data](examples/overlapping-48-cM-complex.xlsx).
 
 ![Full example](examples/overlapping-48-cM-complex.png)
+
+There are several important details here, all tied together.
+
+The most important detail is that in the entire cluster, almost all of the matches (85 out of 125) share only a single segment with the test taker. Without access to a chromosome browser we don't know which segment is represented by this cluster, but we know that we're talking about only one segment, somewhere. 
+
+It is true that some of the matches share more than one segment. That's OK. That means that those people share this segment and some other(s) elsewhere. The important part is that _this_ cluster can be explained as tied to only a single segment. In fact, if you can exclude all of the matches that share more than one segments, the cluster containing only the remaining single-segment matches looks essentially unchanged from the original:
+
+![Full example](examples/overlapping-48-cM-complex-subclusters.png)
+
+2) If you look at the long, thick band near the bottom, those matches ALSO share only a single segment with the test taker. The largest of those is 48.0 cM. So we know that everything here is coming from a single, large 48.0 cM segment.
+3) Ancestry only reports a shared match when all three people (the test taker, the match, and the shared match) share at least 20 cM. If any pair of those people share less than 20 cM, that pair is reported as "not a match".
+That all leads to some interesting results.
+Obviously, if one person shares the first 20 cM of a 48 cM segment, and another shares the last 20 cM, those people don't have anything in common and won't match at all.
+Less obviously, if one person shares the first 20 cM of a 48 cM segment, and someone skips the first 2 cM and then shares from the 2 cM - 22 cM positions, those people won't show a match either. They DO match, with an overlap of 18 cM. But Ancestry reports an 18 cM match as "not a match" when it comes to shared matches.
+So what you have here is a single segment of 48 cM, and smaller segments of roughly 26.6, 34.7, 26.7, and 21.3 cM (and maybe a few others) that do or don't overlap each other along that larger 48 cM segment in ways that produce the pattern that you see in the cluster diagram.
+I can't tell from the cluster diagram how those segments are tied to your tree. That's the hard part. If you figure out some of those details, I'd love to hear.
