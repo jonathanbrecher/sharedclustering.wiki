@@ -1,4 +1,4 @@
-Here is an excellent example showing red overlap between clusters. This was provided by a member of the Shared Clustering User Group, reposted with permission.
+Here is an excellent example showing red overlap between clusters. This was provided by a member of the [Shared Clustering User Group](https://www.facebook.com/groups/sharedclustering), reposted with permission.
 
 At first glance, this might look like a very complex cluster, very scary to try to analyze. Actually, there is a lot of very useful information that can be gleaned directly from the cluster diagram.
 
