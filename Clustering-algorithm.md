@@ -49,7 +49,7 @@ Shared Clustering creates its correlation matrix by taking each shared match in 
 
 Each match is then assigned an _n_-dimensional array representing some information about each of the other matches.
 
-One simple approach would be to populate the _x_-th position array with a value of 1 if the _x_-th match is included in the shared match list, and 0 otherwise. Shared Clustering does not use this approach.
+One simple approach would be to populate the _x_-th position array with a value of 1 if the _x_-th match is included in the shared match list, and 0 otherwise. Shared Clustering does not use this approach, but this alternate algorithm is [preserved in the code](https://github.com/jonathanbrecher/sharedclustering/blob/master/src/SharedClustering.HierarchicalClustering/MatrixBuilders/CountBasedMatrixBuilder.cs) as reference if anyone wants to review the results.
 
 Shared Clustering works by looking at the _frequency_ of how often each pair of matches appear together in the same match list. The vector is populated with that frequency, on scale from 0 to 1. 
 
@@ -63,7 +63,7 @@ There are many other ways to build a correlation matrix. Several alternate appro
 
 As there are many ways to build a correlation matrix, so are there many ways to compare _n_-dimensional arrays. These are most often considered as distance measures, where two vectors have the greatest similarity when the distance between them is smallest. Common distance measures include the [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance), the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry), and many others.
 
-Shared Clustering uses a modified version of Euclidean distance, considering only those values in the range 1 . . . 2, but downweighted by the total overlap between the vectors including all values. This builds clusters that maximize members that are present in the same shared match lists (values in the range 1 . . . 2) while simultaneously encouraging clusters that are as large as possible.
+Shared Clustering uses a modified version of Euclidean distance, considering only those values in the range 1 . . . 2, but downweighted by the total overlap between the vectors including all values. This builds clusters that maximize members that are present in the same shared match lists (values in the range 1 . . . 2) while simultaneously encouraging clusters that are as large as possible. As with the matrix builders, several discarded distance metrics are [preserved in the code](https://github.com/jonathanbrecher/sharedclustering/tree/master/src/SharedClustering.HierarchicalClustering/Distance) for easy comparison if anyone is interested.
 
 ## Clustering
 
