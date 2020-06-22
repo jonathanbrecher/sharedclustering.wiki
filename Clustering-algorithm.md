@@ -23,6 +23,24 @@ The shared match list for Charlie is different. Compared to the lists for Alice 
 
 A clustering algorithm would put Alice and Bobby in one cluster because they are similar, and would put Charlie in a different cluster, possibly with other people whose match lists also included Quentin, Rachel, and Scott.
 
+## The data being clustered
+
+The Shared Clustering application builds clusters based on three types of information:
+
+* The ID of each match
+* The shared centimorgans of each match
+* For each match, the list of IDs of each of its shared matches.
+
+...and that's it. The clustering process uses absolutely no information that is private -- or even identifiable -- in any way.
+
+Within the clustering process, each match is identified by a zero-based unique integer index that is independent of any identifiers provided by the testing company itself. Each match also contains a list of its shared matches, identified by the corresponding integer indexes of those shared matches.
+
+The centimorgan values are used in two ways. First, the matches are ordered by descending centimorgan values. This ordering provides an easy way to limit the clustering to the highest _n_ matches, by selecting that many matches from the front of the list. It also provides some stability to the algorithm across runs, which simplifies debugging.
+
+In some cases, the centimorgan values provide information about the expected clustering behavior. Matches with higher centimorgan values represent closer relatives. Those matches can be expected to have a greater number of shared matches than others, which can be important in the presence of endogamy where the endogamy can also lead to very large numbers of shared matches. Ancestry also treat matches under 20 cM specially, excluding them from shared match lists. That special behavior by Ancestry can be considered when building clusters.
+
+The output of the Shared Clustering application includes several other fields, including the match name, common ancestors, notes, and much more. None of that information contributes to the clustering process. The extra information is added to the output file at the very end, simply copying it from the original input file to the corresponding row in the final cluster diagram.
+
 ## Correlation matrix
 
 The first step in a clustering algorithm is converting the textual shared match lists into something that a computer can deal with more easily.
