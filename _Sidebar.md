@@ -1,4 +1,4 @@
-**[Click here to download](https://github.com/jonathanbrecher/sharedclustering/raw/master/publish/setup.exe)**
+**[Click here to download](https://github.com/jonathanbrecher/sharedclustering/wiki/May-2020-status-update)**
 
 * [[Introduction|Home]]
   * [[Introductory video]]
