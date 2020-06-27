@@ -70,13 +70,17 @@ Values below 100 introduce a form of data loss. Data loss is a bad thing... but 
 
 ![Lowest centimorgans to cluster](cluster/lowest-centimorgans-to-cluster.png)
 
-This value is tied to the options for cluster completeness. As discussed above, there are really only two useful values here: 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
+This value is tied to the options for cluster completeness. As discussed above, there are really only a few useful values here: 50 cM to include all close matches, 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
+
+This value determines the number of rows in the final digram. There will be one row for each match that share at least as many centimorgans as the value you enter in this field.
 
 ### Lowest centimorgans in shared matches
 
 ![Lowest centimorgans in shared matches](cluster/lowest-centimorgans-in-shared-matches.png)
 
 This value controls which shared matches should be considered when generating clusters, and is also tied to the options for cluster completeness. As discussed above, there are really only two useful values here: 20 cM to include the shared matches visible on the Ancestry website, and 6 cM to include everything (assuming that you have downloaded the low-strength matches in the first place). You _can_ specify other values, but you probably shouldn't. Clusters work best with as much data as possible.
+
+This value determines the number of columns in the final digram. There will be one column for each match that share at least as many centimorgans as the value you enter in this field.
 
 ### Maximum matches per cluster file
 
