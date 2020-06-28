@@ -4,6 +4,8 @@ To enter data by hand that Shared Clustering can cluster, follow these steps:
 
 ## Instructions
 
+## [Click here to download a helpful Excel template that will simplify several of the steps below](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx)
+
 ### 1. Using Microsoft Excel, create a new spreadsheet
 
 ### 2. Label the first two cells with the exact text "Name" and "Shared Centimorgans"
