@@ -6,9 +6,9 @@ To enter data by hand that Shared Clustering can cluster, follow these steps:
 
 ## [Click here to download a helpful Excel template that will simplify several of the steps below](clusteringwithoutdownloading/raw-matches-data-entry-template.xltx)
 
-### 1. Using nearly any(*) spreadsheet application, create a new spreadsheet
+### 1. Using nearly any spreadsheet application, create a new spreadsheet
 
-(*) The spreadsheet application must be able to save .xlsx files, also known as Microsoft Excel files. Pretty much every spreadsheet application can save files in that format, including LibreOffice, OpenOffice, Goole Sheets, Apple Numbers, etc.
+The spreadsheet application must be able to save .xlsx files, also known as Microsoft Excel files. Pretty much every spreadsheet application can save files in that format, including LibreOffice, OpenOffice, Goole Sheets, Apple Numbers, etc.
 
 ### 2. Label the first two cells with the exact text "Name" and "Shared Centimorgans"
 
