@@ -30,6 +30,7 @@ See also an [[introductory video]], about 15 minutes long.
   * [[Clusters with red overlap|Interpreting clusters with red overlap]]
     * [[Example 1|Interpreting clusters with red overlap, Example 1]]
   * [[Clusters with gray overlap|Interpreting clusters with gray overlap]]
+  * [[Clusters with dark areas off of the diagonal|Interpreting clusters with dark areas off of the diagonal]] 
   * [[Isolated clusters|Interpreting isolated clusters]]
   * [[Close relatives]]
     * [[Filtering maternal or paternal matches|Filtering matches]]
