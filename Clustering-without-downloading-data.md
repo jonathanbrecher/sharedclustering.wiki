@@ -56,6 +56,14 @@ Several sites -- including 23andMe, MyHeritage, and FamilyTreeDNA -- allow you t
 
 What you can do is copy the list of match names and shared centimorgans from that file into the template above, and use that list as a starting point for entering the rest of the shared match data. Less typing is a good thing, even if not a complete solution.
 
+## Extending an existing cluster diagram
+
+The Shared Clustering application can read its own output files. That means that if you have an existing cluster diagram, you can add new rows and columns to the bottom and right of the existing clusters, and then use the modified file as the starting point to produce an updated cluster diagram.
+
+![Clustered diagram with added matches](clusteringwithoutdownloading/clustered-with-added.png)
+
+The opposite is also true. If you have a large cluster diagram that has more information than you care to look at, you can delete the rows and columns for the matches you are not interested in, and then use the reduced diagram as the basis for further research.
+
 ## Comparison to downloaded data
 
 Even when working with downloaded data, the Shared Clustering application doesn't know (and doesn't care) where the data came from. The cluster diagrams generated from the method above should be identical to the diagrams created from downloaded data, as long as you enter all of the data properly. 
